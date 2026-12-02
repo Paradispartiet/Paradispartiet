@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "docs/paradisdb-inventory.json",
   "metadata_only": true,
-  "generated_at": "2026-11-30T19:27:21.685Z",
+  "generated_at": "2026-12-02T02:24:08.475Z",
   "provider_checks": {
     "DB-01": {
       "provider": "supabase",
@@ -19,13 +19,13 @@
     "DB-03": {
       "provider": "supabase",
       "result": "verified",
-      "checked_at": "2026-11-30T19:27:21.685Z",
+      "checked_at": "2026-12-02T02:24:08.475Z",
       "observed_status": "ACTIVE_HEALTHY"
     },
     "DB-04": {
       "provider": "supabase",
       "result": "verified",
-      "checked_at": "2026-11-30T19:27:21.685Z",
+      "checked_at": "2026-12-02T02:24:08.475Z",
       "observed_status": "ACTIVE_HEALTHY"
     },
     "DB-05": {
