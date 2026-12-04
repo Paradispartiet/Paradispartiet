@@ -185,6 +185,50 @@ Før en pilot kan starte: avklar lovgrunnlag, frivillighet og rettighetsvern, ei
 | Offentlig teknologi og data | Teknologi | Forskning, demokrati, justis, sektoransvarlige |
 | Pilotmåling og uavhengig evaluering | Forskning | Fagområder og uavhengige kontrollorganer |
 
+## Felles overgangsplan – fra rettighet til faktisk levering
+
+Fasene nedenfor er foreslått arbeidsrekkefølge, ikke vedtatte tidsfrister. Flere utredninger kan gjennomføres parallelt. En sektor kan ikke utvide sitt tilbud på bekostning av en annen sektors nødvendige kapasitet. Ingen pilot skal oppheve eksisterende rettigheter eller ytelser.
+
+| Fase | Felles leveranse | Samordningsansvar | Før neste fase |
+| --- | --- | --- | --- |
+| A. Nullmåling | Kartlegging av eksisterende tjenester, behov, personell, areal, energi og finansiering | Økonomi og statsminister | Datakilder, dekningsgrad og usikkerhet er dokumentert |
+| B. Gjennomføringsalternativer | Sammenlign eksisterende ordninger med foreslåtte BasicMarked-, arbeidstids- og ressursregnskapsmekanismer | Alle fagministre, økonomi og forskning | Rettslig vurdering, kapasitet, rettighetsvern og realistiske alternativer |
+| C. Avgrensede piloter | Frivillige, lokalt forankrede forsøk med avklart ansvar og finansiering | Relevant fagminister og lokale samarbeidspartnere | Forsvarlig drift, godkjent evalueringsopplegg og klageordning |
+| D. Uavhengig evaluering | Sammenlign faktisk levering, kvalitet, ressursbruk og utilsiktede virkninger mot nullmåling | Uavhengig evaluator; forskning tilrettelegger | Offentlig resultatrapport og behandling av avvik |
+| E. Gradvis utvidelse | Revidert gjennomføringsplan, budsjettgrunnlag og kapasitetsplan | Statsminister, økonomi og berørte fagministre | Demokratisk beslutning om hvert utvidelsestrinn; ved vesentlige avvik revideres mekanismen |
+
+### Første samordnede arbeidsstrømmer
+
+| ID | Arbeidsstrøm | Første etterprøvbare produkt | Primæransvar | Avhengigheter |
+| --- | --- | --- | --- | --- |
+| G01 | Ressurs- og finansieringsregnskap | Felles nullmåling og regneark med kilder, enheter, intervaller og scenarioer | Økonomi | Alle sektorer |
+| G02 | Mat og grunnforsyning | Forsyningskart, behovsprofil, lager- og distribusjonsplan | BasicMarked | Mat, energi, samferdsel, samfunnsarbeid |
+| G03 | Bolig og areal | Kildebasert arealbehov, eksisterende kapasitet og alternative leveringsløp | Bolig | Natur, byutvikling, energi, økonomi |
+| G04 | Samfunnsinnsats og NAV | Oppgave- og kompetansekart, frivillig timeføringsforsøk og vurdering av reformalternativer | Samfunnsarbeid | Helse, utdanning, økonomi, justis |
+| G05 | Digitale alternativer | Kravspesifikasjon for tilgjengelighet, interoperabilitet, sikkerhet og vedlikehold | Teknologi | BasicMarked, forskning, demokrati, justis |
+| G06 | Evaluering og rettighetsvern | Felles pilotprotokoll, risikoregister og prosedyre for uavhengig klage og evaluering | Forskning, med uavhengige evaluatorer | Justis, demokrati, alle fagområder |
+| G07 | Helse og læring | Kapasitetskart for behandling, omsorg, forebygging, undervisning og åpne læringsarenaer | Helse og utdanning, hver for sin sektor | Folkehelse, kultur, samfunnsarbeid, økonomi |
+| G08 | Lokalmiljø, mobilitet og beredskap | Stedsanalyse av tjenester, tilgjengelighet, grønne korridorer og reserveforsyning | Byutvikling | Samferdsel, natur, energi, kultur, justis, utenriks og sikkerhet |
+
+Arbeidsstrømmene er samordningsforslag, ikke nye departementer. FriMarked-ministeren deltar i G01, G02 og G05 for å bevare reelle private alternativer og forholdsmessige krav. Statsministeren samordner G01–G08, men kan ikke overstyre uavhengig kontroll. Kilde- og kompetansebehov kartlegges før noen konkret leverandør, kommune eller forskningspartner omtales som deltaker.
+
+### Målkonflikter som må avklares
+
+| Målkonflikt | Dokumentasjon som kreves | Ansvar |
+| --- | --- | --- |
+| Boligrett og økologiske grenser | Egnet areal, samlet naturpåvirkning, eksisterende bygg og netto boligtilvekst | Bolig og natur |
+| 10–15 timers samfunnsinnsats og nødvendig tjenestekapasitet | Kompetansebehov, tilgjengelige timer, omsorgsbelastning, teknologiens faktiske bidrag og bemanningsalternativer | Samfunnsarbeid og økonomi |
+| Universell tilgang og knapphet | Tilgjengelighet, forsyningsgrad, faglige prioriteringskriterier og klagevei | BasicMarked og fagdepartementer |
+| Åpent ressursregnskap og privatliv | Dataminimering, aggregeringsnivå, tilgangsstyring og uavhengig revisjon | Teknologi, demokrati og justis |
+| Offentlig kvalitetstilbud og fri næringsvirksomhet | Kostnadsgrunnlag, valgmuligheter, risikoavhengige krav og juridisk vurdering | BasicMarked, FriMarked og økonomi |
+| Beredskap og frihet | Forsynings- og sikkerhetsbehov, rettslige grenser og uavhengig kontroll | Justis, utenriks og sikkerhet, energi |
+
+Avvik skal føre til bedre organisering, kapasitet, finansiering eller tekniske løsninger, ikke til at manifestets rettigheter omdefineres. Hvis kapasiteten ennå ikke finnes, må gjennomføringsplanen vise mangelen åpent og beskrive tiltak uten å fremstille rettigheten som allerede oppfylt.
+
+### Felles rapportering
+
+Hver arbeidsstrøm rapporterer: ansvarlig fagområde, leveranse, kildegrunnlag, måleenhet, nullverdi, målt verdi, datadato, usikkerhet, avhengigheter, finansiering, rettighets- og naturkontroll, risiko, neste beslutning og status. Ukjent verdi merkes «ikke kartlagt», aldri null. Statusene er **utredning**, **klar for beslutning**, **pilot godkjent**, **pilot i drift**, **evaluert** og **utvidelse besluttet**. Alle åtte arbeidsstrømmene står foreløpig på utredningsnivå som forslag; ingen pilot er igangsatt gjennom dette dokumentet.
+
 ## Grunnlagsdokumenter
 
 - [Manifest](../manifest.html): normativt grunnlag, særlig kap. 10–25 og 37–50.
