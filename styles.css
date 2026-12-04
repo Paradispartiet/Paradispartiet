@@ -637,7 +637,7 @@ a:hover { text-decoration: none; }
 #scrollTopBtn { background:var(--accent); color:#0b0e0c; box-shadow:0 8px 24px rgba(0,0,0,.24); }
 #scrollTopBtn:hover { box-shadow:0 8px 30px rgba(245,212,71,.25); }
 
-@media (max-width: 1040px) {
+@media (max-width: 1160px) {
   .site-header { padding:0 18px; }
   .header-inner { min-height:70px; }
   .brand img { width:34px; height:34px; }
@@ -646,6 +646,8 @@ a:hover { text-decoration: none; }
   .site-nav { position:absolute; top:calc(100% + 8px); left:18px; right:18px; display:none; flex-direction:column; align-items:stretch; gap:4px; margin:0; padding:12px; background:#171c1b; border:1px solid #3d453f; border-radius:16px; box-shadow:0 25px 55px rgba(0,0,0,.45); max-height: min(70vh,550px); overflow-y:auto; }
   .site-nav.is-open { display:flex; }
   .site-nav a { min-height:50px; padding:13px 16px; font-size:1rem; }
+}
+@media (max-width: 1040px) {
   .hero { grid-template-columns:minmax(0,1fr) 260px; }
   .hero-aside { min-height:270px; }
   .hero-aside::before { width:230px; box-shadow:0 0 0 26px rgba(245,212,71,.027),0 0 0 52px rgba(245,212,71,.015); }
