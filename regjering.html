@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regjering – Paradispartiet</title>
+  <meta name="description" content="Utkast til ministerposter, ansvarsområder og status for kandidater.">
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .page--regjering .minister-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    .page--regjering .minister-card { border:1px solid rgba(160,195,215,.25); border-radius:14px; padding:20px; background:rgba(135,170,190,.06); min-width:0; }
+    .page--regjering .minister-card h3 { margin:0 0 8px; font-size:1.15rem; overflow-wrap:anywhere; }
+    .page--regjering .minister-card p { margin:0 0 12px; }
+    .page--regjering .minister-card .minister-status { color:#b9c8cf; font-size:.85rem; margin:0; }
+    .page--regjering .minister-group { margin:36px 0; }
+    .page--regjering .minister-group h2 { margin-bottom:14px; }
+    .page--regjering .minister-note { border-left:3px solid var(--accent,#e8cf54); padding:8px 16px; margin:24px 0; }
+    .page--regjering .minister-index { display:flex; flex-wrap:wrap; gap:8px 18px; margin:22px 0; }
+    .page--regjering .minister-index a { padding:6px 0; }
+    @media(max-width:600px) { .page--regjering .minister-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body class="page--regjering">
+<a class="skip-link" href="#main-content">Hopp til innhold</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Paradispartiet – forsiden">
+      <img src="assets/logo.svg" alt="" width="38" height="38">
+      <span>Paradispartiet</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" aria-label="Åpne meny">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="main-navigation" aria-label="Hovedmeny">
+      <a href="index.html">Hjem</a>
+      <a href="politikk.html">Politikk</a>
+      <a href="regjering.html" class="active" aria-current="page">Regjering</a>
+      <a href="manifest.html">Manifest</a>
+      <a href="grunnlag.html">Grunnlag</a>
+      <a href="prosjekter.html">Prosjekter</a>
+      <a href="om.html">Om</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+    <a class="header-cta" href="kontakt.html#meld-deg-inn">Bli med <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main-content" class="content">
+  <div class="policy-intro">
+    <p class="eyebrow">Paradispartiet · Regjering</p>
+    <h1>Paradisregjeringen</h1>
+    <p class="lead">En oversikt over foreslåtte ministerposter, ansvarsområder og kandidatstatus.</p>
+  </div>
+  <p class="minister-note"><strong>Arbeidsutkast:</strong> 20 foreslåtte ministerposter. Dette er ikke en utnevnt regjering eller en liste over personer som har akseptert kandidatur. Ingen kandidater er bekreftet i denne oversikten.</p>
+  <nav class="minister-index" aria-label="Ministerområder">
+    <a href="#statsminister">Statsminister</a>
+    <a href="#omraade-1">Økonomi og grunntrygghet</a>
+    <a href="#omraade-2">Mennesket og kunnskapen</a>
+    <a href="#omraade-3">Natur og samfunn</a>
+    <a href="#omraade-4">Demokrati og sikkerhet</a>
+    <a href="#kandidater">Kandidater</a>
+  </nav>
+  <section class="minister-group" id="statsminister" aria-labelledby="statsminister-t">
+    <h2 id="statsminister-t">Regjeringsledelse</h2>
+    <article class="minister-card"><h3>Statsminister</h3><p>Samordning av regjeringens arbeid og overordnet ansvar.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+  </section>
+  <section class="minister-group" id="omraade-1" aria-labelledby="omraade-1-t">
+    <h2 id="omraade-1-t">Økonomi og grunntrygghet</h2>
+    <div class="minister-grid">
+      <article class="minister-card"><h3>Økonomiminister</h3><p>Økonomisk styring, budsjett og ressursregnskap.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+      <article class="minister-card"><h3>BasicMarked-minister</h3><p>Organisering og forsyning av grunnleggende varer og tjenester.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+      <article class="minister-card"><h3>FriMarked-minister</h3><p>Næringsliv, konkurranse og entreprenørskap.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+      <article class="minister-card"><h3>Boligminister</h3><p>Boligpolitikk, bygging og boligforvaltning.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+      <article class="minister-card"><h3>Samfunnsarbeidsminister</h3><p>Arbeidsorganisering, inkludering og arbeidsvilkår.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+      <article class="minister-card"><h3>Matminister</h3><p>Matproduksjon, landbruk og matberedskap.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+    </div>
+  </section>
+  <section class="minister-group" id="omraade-2" aria-labelledby="omraade-2-t">
+    <h2 id="omraade-2-t">Mennesket og kunnskapen</h2>
+    <div class="minister-grid">
+      <article class="minister-card"><h3>Helseminister</h3><p>Helsetjenester, omsorg og pasientrettigheter.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+      <article class="minister-card"><h3>Folkehelseminister</h3><p>Forebygging, folkehelse og helseforskjeller.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+      <article class="minister-card"><h3>Utdanningsminister</h3><p>Skole, opplæring og livslang læring.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+      <article class="minister-card"><h3>Kulturminister</h3><p>Kunst, språk, kulturarv og kulturinstitusjoner.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+      <article class="minister-card"><h3>Forskningsminister</h3><p>Forskning, forskningsfinansiering og kunnskapsforvaltning.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+      <article class="minister-card"><h3>Teknologiminister</h3><p>Digital infrastruktur, teknologi og informasjonssikkerhet.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+    </div>
+  </section>
+  <section class="minister-group" id="omraade-3" aria-labelledby="omraade-3-t">
+    <h2 id="omraade-3-t">Natur og samfunn</h2>
+    <div class="minister-grid">
+      <article class="minister-card"><h3>Naturminister</h3><p>Naturforvaltning, økosystemer og miljø.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+      <article class="minister-card"><h3>Energiminister</h3><p>Energiforsyning og energisystemer.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+      <article class="minister-card"><h3>Byutviklingsminister</h3><p>Arealplanlegging, byrom og bosetting.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+      <article class="minister-card"><h3>Samferdselsminister</h3><p>Transport, kollektivtrafikk og infrastruktur.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+    </div>
+  </section>
+  <section class="minister-group" id="omraade-4" aria-labelledby="omraade-4-t">
+    <h2 id="omraade-4-t">Demokrati og sikkerhet</h2>
+    <div class="minister-grid">
+      <article class="minister-card"><h3>Demokratiminister</h3><p>Demokratisk medvirkning og offentlig forvaltning.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+      <article class="minister-card"><h3>Justisminister</h3><p>Rettsvesen, rettssikkerhet og beredskap.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+      <article class="minister-card"><h3>Utenriks- og sikkerhetsminister</h3><p>Diplomati, internasjonalt samarbeid og sikkerhet.</p><p class="minister-status">Ingen bekreftet kandidat</p></article>
+    </div>
+  </section>
+  <section id="kandidater" class="minister-group" aria-labelledby="kandidater-t">
+    <h2 id="kandidater-t">Kandidatbibliotek</h2>
+    <p>Ingen bekreftede kandidater er registrert ennå. Ved registrering skal offentlig fagbakgrunn, relevante kilder og kandidatens bekreftelse fremgå. En fagpersons offentlige arbeid er ikke i seg selv uttrykk for partitilhørighet eller interesse for en ministerpost.</p>
+  </section>
+</main>
+<footer class="site-footer"><p>© <span data-year>2026</span> Paradispartiet</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
