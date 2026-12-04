@@ -8,6 +8,7 @@
   <link rel="icon" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <style>
+    .page--regjering .content { min-width:0; overflow-wrap:anywhere; }
     .page--regjering .minister-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
     .page--regjering .minister-card { border:1px solid rgba(160,195,215,.25); border-radius:14px; padding:20px; background:rgba(135,170,190,.06); min-width:0; }
     .page--regjering .minister-card h3 { margin:0 0 8px; font-size:1.15rem; overflow-wrap:anywhere; }
@@ -18,8 +19,8 @@
     .page--regjering .minister-note { border-left:3px solid var(--accent,#e8cf54); padding:8px 16px; margin:24px 0; }
     .page--regjering .minister-index { display:flex; flex-wrap:wrap; gap:8px 18px; margin:22px 0; }
     .page--regjering .minister-index a { padding:6px 0; }
-    .page--regjering .minister-tools { display:grid; gap:8px; margin:24px 0; }
-    .page--regjering .minister-tools input { width:100%; min-height:44px; box-sizing:border-box; padding:12px; font:inherit; color:inherit; background:rgba(135,170,190,.10); border:1px solid rgba(160,195,215,.45); border-radius:10px; }
+    .page--regjering .minister-tools { display:grid; grid-template-columns:minmax(0,1fr); min-width:0; gap:8px; margin:24px 0; }
+    .page--regjering .minister-tools input { width:100%; min-width:0; max-width:100%; min-height:44px; box-sizing:border-box; padding:12px; font:inherit; color:inherit; background:rgba(135,170,190,.10); border:1px solid rgba(160,195,215,.45); border-radius:10px; }
     .page--regjering .minister-tools input:focus-visible { outline:2px solid var(--accent,#e8cf54); outline-offset:3px; }
     .page--regjering [hidden] { display:none!important; }
     .page--regjering .minister-profile { display:grid; grid-template-columns:minmax(0,1fr); gap:8px; margin:14px 0; }
