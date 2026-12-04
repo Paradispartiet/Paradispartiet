@@ -31,6 +31,14 @@ for (const [engine, launcher, sizes] of [
       await waitStatus(page,"Ingen bekreftede kandidater");
       assert.equal(await page.locator("[data-minister-role]:visible").count(),20);
       assert.equal(await page.locator(".site-nav [aria-current=page]").textContent(),"Regjering");
+      assert.equal(await page.locator("#kompetanse .selection-card:visible").count(),6);
+      assert.equal(await page.locator("#kompetanse .selection-sources li:visible").count(),10);
+      assert.equal(await page.locator(".minister-index a[href='#kompetanse']").count(),1);
+      assert.match(await page.locator('[data-minister-role="helse"]').textContent(),/Sykepleie/);
+      assert.match(await page.locator('[data-minister-role="frimarked"]').textContent(),/Gründererfaring/);
+      assert.match(await page.locator('[data-minister-role="mat"]').textContent(),/Bønder, kokker/);
+      assert.match(await page.locator('[data-minister-role="folkehelse"]').textContent(),/psykisk helse, idrett/);
+      assert.equal(await page.locator(".minister-profile").count(),0);
       const overflow = await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
       if(overflow>3) {
         const overflowing = await page.evaluate(()=>[...document.querySelectorAll("body *")].filter(el=>{
