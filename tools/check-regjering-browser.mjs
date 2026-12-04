@@ -32,6 +32,12 @@ for (const [engine, launcher, sizes] of [
       assert.equal(await page.locator("[data-minister-role]:visible").count(),20);
       assert.equal(await page.locator(".site-nav [aria-current=page]").textContent(),"Regjering");
       const overflow = await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
+      if(overflow>3) {
+        const overflowing = await page.evaluate(()=>[...document.querySelectorAll("body *")].filter(el=>{
+          const r=el.getBoundingClientRect(); return r.width>0 && r.right>innerWidth+3;
+        }).map(el=>({tag:el.tagName,id:el.id,className:el.getAttribute("class"),right:Math.round(el.getBoundingClientRect().right)})).slice(0,25));
+        console.error("Overflow elements",JSON.stringify(overflowing));
+      }
       assert.ok(overflow<=3,engine+" "+width+" overflow "+overflow);
       const search = page.locator("#minister-search");
       await search.fill("Boligminister");
