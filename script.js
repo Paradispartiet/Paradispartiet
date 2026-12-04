@@ -301,7 +301,7 @@ function initNavigation() {
     if (event.key === "Escape" && nav.classList.contains("is-open")) closeMenu(true);
   });
   window.addEventListener("resize", () => {
-    if (window.innerWidth > 1040) closeMenu();
+    if (window.innerWidth > 1160) closeMenu();
   });
 }
 
