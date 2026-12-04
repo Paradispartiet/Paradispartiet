@@ -91,6 +91,7 @@
       if (data.version !== 1 || !Array.isArray(data.profiles) || !data.profiles.every(valid)) throw Error("Invalid registry");
       const ids = new Set(data.profiles.map(profile => profile.id));
       if (ids.size !== data.profiles.length) throw Error("Duplicate profiles");
+      for (const card of cards) card.querySelector(".minister-status").textContent = "Ingen bekreftet kandidat";
       const profiles = [...data.profiles].sort((a,b) => a.name.localeCompare(b.name, "nb-NO"));
       for (const profile of profiles) {
         const card = byRole.get(profile.role);
@@ -103,6 +104,7 @@
       error.hidden = false;
       summary.textContent = "Kandidatstatus er utilgjengelig.";
       for (const card of cards) card.querySelector(".minister-status").textContent = "Kandidatstatus utilgjengelig";
+      filter();
     }
   }
   load();
