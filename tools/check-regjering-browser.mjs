@@ -6,7 +6,7 @@ const profilesUrl = "**/regjering-kandidater.json";
 const empty = {version:1, profiles:[]};
 // Synthetic fixture only, never written into the public registry.
 const fixture = {id:"test-fixture",role:"bolig",status:"confirmed",name:"Testprofil (syntetisk)",
-  biography:"Testbiografi",background:"Testbakgrunn",confirmedOn:"2026-01-01",
+  biography:"Testbiografi",background:"Testbakgrunn",confirmedOn:"2026-01-01",publicationApproved:true,
   confirmationUrl:"https://example.org/test-confirmation",
   sources:[{label:"Testkilde",url:"https://example.org/test-source"}]};
 async function waitStatus(page, text) {
@@ -68,6 +68,10 @@ for (const [engine, launcher, sizes] of [
     await page.unroute(profilesUrl);
     for(const invalid of [
       {version:1,profiles:[{...fixture,status:"unconfirmed"}]},
+      {version:1,profiles:[{...fixture,publicationApproved:false}]},
+      {version:1,profiles:[{...fixture,publicationApproved:undefined}]},
+      {version:1,profiles:[{...fixture,confirmedOn:"2026-02-30"}]},
+      {version:1,profiles:[{...fixture,confirmedOn:"2999-01-01"}]},
       {version:1,profiles:[{...fixture,confirmationUrl:"javascript:alert(1)"}]},
       {version:1,profiles:[fixture,fixture]}
     ]) {
