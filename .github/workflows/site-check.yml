@@ -45,3 +45,24 @@ jobs:
           name: illustrasjoner-mobil-ipad-desktop
           path: illustration-screenshots/
           if-no-files-found: ignore
+
+  regjering-browser:
+    if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'feat/regjering')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Installer testnettlesere
+        run: |
+          npm init --yes >/dev/null
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium webkit
+      - name: Start lokal testserver
+        run: |
+          python3 -m http.server 8765 --directory .. --bind 127.0.0.1 > /tmp/regjering-http.log 2>&1 &
+          sleep 2
+      - name: Kontroller regjering på mobil, iPad og desktop
+        run: node tools/check-regjering-browser.mjs

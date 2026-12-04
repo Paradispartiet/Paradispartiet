@@ -260,6 +260,20 @@ function initNavigation() {
   const button = header?.querySelector(".nav-toggle");
   const nav = header?.querySelector(".site-nav");
   if (!header || !button || !nav) return;
+  // Keep the government entry consistent on root and nested pages.
+  const politics = [...nav.querySelectorAll("a")].find(link =>
+    new URL(link.href).pathname.endsWith("/politikk.html"));
+  if (politics && ![...nav.querySelectorAll("a")].some(link =>
+    new URL(link.href).pathname.endsWith("/regjering.html"))) {
+    const government = document.createElement("a");
+    government.href = new URL("regjering.html", politics.href).href;
+    government.textContent = "Regjering";
+    if (new URL(government.href).pathname === location.pathname) {
+      government.classList.add("active");
+      government.setAttribute("aria-current", "page");
+    }
+    politics.after(government);
+  }
 
   function closeMenu(returnFocus = false) {
     button.setAttribute("aria-expanded", "false");
@@ -287,7 +301,7 @@ function initNavigation() {
     if (event.key === "Escape" && nav.classList.contains("is-open")) closeMenu(true);
   });
   window.addEventListener("resize", () => {
-    if (window.innerWidth > 1040) closeMenu();
+    if (window.innerWidth > 1160) closeMenu();
   });
 }
 
