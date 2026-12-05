@@ -29,4 +29,8 @@ s.delivery.projects.housing.other='1';assert.ok(projectInputs(defaults,s).proble
 s.delivery.projects.housing.other='0';s.delivery.projects.housing.dependencies=['food'];assert.equal(calculateDelivery(defaults,s).status,'invalid');
 assert.deepEqual(cleanScope(s).delivery.projects.housing.dependencies,['food']);
 assert.equal(cleanScope(s).delivery.caps.cost,'100');
-console.log('26 gjennomføringskontroller bestått');
+s.delivery.projects.housing.dependencies=[];s.delivery.boundary='annet';
+assert.equal(calculateDelivery(defaults,s).status,'invalid');
+s.delivery.boundary='test';s.delivery.confirmed=false;
+assert.equal(calculateDelivery(defaults,s).status,'invalid');
+console.log('28 gjennomføringskontroller bestått');

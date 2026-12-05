@@ -23,7 +23,7 @@ export function projectInputs(input,scope){
  }
  const caps=Object.fromEntries(resources.map(([id])=>[id,q(plan.caps?.[id])]));
  if(!resources.every(([id])=>valid(caps[id])))problems.push('Oppgi alle fem månedlige kapasitetsgrenser, også eksplisitte nuller.');
- if(!plan.boundary?.trim()||plan.confirmed!==true)problems.push('Oppgi felles prisår, geografi og analyseperiode, og bekreft at kapasitet er netto etter ordinær drift og ikke overlapper.');
+ if(!plan.boundary?.trim()||plan.boundary.trim()!==scope.build?.housing?.period?.trim()||plan.confirmed!==true)problems.push('Bruk identisk felles prisår, geografi og analyseperiode som V6, og bekreft at kapasitet er netto etter ordinær drift og ikke overlapper.');
  return {projects,caps,problems,build,uncovered:build.detail.filter(x=>x.gap!==null&&x.gap>0).map(x=>x.name)};
 }
 export function scheduleProjects(projects,caps,horizon=120){
