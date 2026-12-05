@@ -22,4 +22,4 @@ Object.assign(target,{basic:'30',otherOps:'6',taxChange:'-18',otherRevenue:'0'})
 assert.throws(()=>cleanState({version:3}),Error);
 memory.set(storageKey,'broken');assert.ok(openScenarioStore(storage).issue);
 assert.ok(openScenarioStore(null).issue);assert.equal(openScenarioStore(null).save(),false);
-console.log('24 kontroller av felles scenarioregister bestått');
+console.log('26 kontroller av felles scenarioregister bestått');

@@ -4,11 +4,11 @@ import {calculateWorkforce} from './tools/paradis-workforce.mjs';
 const byId=id=>document.getElementById(id);
 const fmt=(n,d=0)=>n.toLocaleString('nb-NO',{maximumFractionDigits:d});
 const put=(id,value)=>{byId(id).textContent=value;};
-function draw(){
+function draw(save=true){
   try{
     const input=Object.fromEntries(Object.keys(defaults).map(k=>[k,Number(byId(k).value)]));
     const x=scenario(input);
-    shared.input=input;persist();
+    shared.input=input;if(save)persist();else showShared();
     for(const k of Object.keys(defaults))put(k+'-value',fmt(input[k],1)+byId(k).dataset.suffix);
     put('annual',fmt(x.annualHours));put('area',fmt(x.area));put('food',fmt(x.foodKcal/1e6,2));put('energy-result',fmt(x.homeEnergyKwh/1e6,2));
     const container=byId('allocation');container.replaceChildren();
@@ -30,5 +30,5 @@ for(const k of Object.keys(defaults)){byId(k).value=shared.input[k];byId(k).addE
 showShared();
 byId('skill').addEventListener('input',demo);
 byId('reset').addEventListener('click',()=>{for(const [k,v] of Object.entries(defaults))byId(k).value=v;byId('skill').value=100;draw();demo();});
-draw();demo();
+draw(false);demo();
 fetch('docs/REGJERING-OPPGAVEREGISTER-1000.json').then(r=>{if(!r.ok)throw Error('register');return r.json();}).then(register=>{const result=calculateWorkforce(register,null);put('register-state',register.tasks.length+' oppgavekategorier · '+(result.completedRows??0)+' med beregningsgrunnlag · ingen samlet kapasitetskonklusjon.');}).catch(()=>put('register-state','Oppgaveregisteret kunne ikke lastes. Ingen samlet kapasitetskonklusjon.'));
