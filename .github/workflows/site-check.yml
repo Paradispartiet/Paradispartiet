@@ -31,6 +31,8 @@ jobs:
         run: node tests/paradis-reality.test.mjs
       - name: Kontroller byggesimulatorens kapasitet og prosjektinnsats
         run: node tests/paradis-build.test.mjs
+      - name: Kontroller gjennomføringsmotorens avhengigheter og kapasitet
+        run: node tests/paradis-delivery.test.mjs
 
   illustration-browser:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'design/illustrasj')

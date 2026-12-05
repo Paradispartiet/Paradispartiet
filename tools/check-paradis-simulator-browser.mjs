@@ -97,6 +97,13 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.locator('#b-rehabQty').fill('20000');await page.reload();await page.waitForFunction(()=>document.querySelector('#build-ready').textContent==='1 / 7');
    await page.locator('#reset-build').click();assert.equal(await page.locator('#build-ready').textContent(),'0 / 7');
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'build overflow '+engine+' '+width);assert.deepEqual(errors,[]);
+   await page.locator('a[href="paradis-delivery.html"]').click();await page.waitForURL('**/paradis-delivery.html');
+   await page.waitForFunction(()=>document.querySelector('#delivery-status').textContent.includes('Ingen samlet plan'));
+   await page.locator('#cap-cost').fill('1000');await page.locator('#project-duration').fill('4');await page.locator('#dep-energy').check();
+   await page.reload();await page.waitForFunction(()=>document.querySelector('#project-duration').value==='4');
+   assert.equal(await page.locator('#cap-cost').inputValue(),'1000');assert.ok(await page.locator('#dep-energy').isChecked());
+   await page.locator('#delivery-reset').click();assert.equal(await page.locator('#project-duration').inputValue(),'');assert.ok(!(await page.locator('#dep-energy').isChecked()));
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'delivery overflow '+engine+' '+width);assert.deepEqual(errors,[]);
    await page.close();console.log('PASS simulator',engine,width,height);
   }
  }finally{await browser.close();}
