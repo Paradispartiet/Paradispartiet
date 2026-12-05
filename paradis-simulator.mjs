@@ -1,4 +1,5 @@
 import {scenario,defaults} from './paradis-scenario.mjs';
+import {shared,persist,showShared} from './paradis-shared-browser.mjs';
 import {calculateWorkforce} from './tools/paradis-workforce.mjs';
 const byId=id=>document.getElementById(id);
 const fmt=(n,d=0)=>n.toLocaleString('nb-NO',{maximumFractionDigits:d});
@@ -7,6 +8,7 @@ function draw(){
   try{
     const input=Object.fromEntries(Object.keys(defaults).map(k=>[k,Number(byId(k).value)]));
     const x=scenario(input);
+    shared.input=input;persist();
     for(const k of Object.keys(defaults))put(k+'-value',fmt(input[k],1)+byId(k).dataset.suffix);
     put('annual',fmt(x.annualHours));put('area',fmt(x.area));put('food',fmt(x.foodKcal/1e6,2));put('energy-result',fmt(x.homeEnergyKwh/1e6,2));
     const container=byId('allocation');container.replaceChildren();
@@ -24,7 +26,8 @@ function demo(){
   const result=calculateWorkforce({rules:{aggregationAllowed:true},tasks},{period,basis:'scenario',disjointPoolsVerified:true,netOfCreditsAndReserve:true,workBoundariesVerified:true,pools});
   for(const [id,key] of [['covered','allocatedHours'],['uncovered','uncoveredHours'],['unused','unusedHours']])put(id,typeof result[key]==='number'?fmt(result[key])+' t':'ikke beregnet');
 }
-for(const k of Object.keys(defaults))byId(k).addEventListener('input',draw);
+for(const k of Object.keys(defaults)){byId(k).value=shared.input[k];byId(k).addEventListener('input',draw);}
+showShared();
 byId('skill').addEventListener('input',demo);
 byId('reset').addEventListener('click',()=>{for(const [k,v] of Object.entries(defaults))byId(k).value=v;byId('skill').value=100;draw();demo();});
 draw();demo();

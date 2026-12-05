@@ -24,16 +24,33 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.ok(!(await page.locator('#sim-error').isVisible()));
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'overflow '+engine+' '+width);
    assert.deepEqual(errors,[]);
+   await page.locator('#population').fill('2000');
    await page.locator('a[href="paradis-economy.html"]').click();
    await page.waitForURL('**/paradis-economy.html');
    await page.waitForFunction(()=>document.querySelector('#complete').textContent==='0 / 9');
    assert.equal(await page.locator('#year-gap').textContent(),'–');
+   assert.ok((await page.locator('#shared-population').textContent()).replace(/\s/g,'').includes('2000innbyggere'));
    for(const id of ['health','education','housing','food','transport','energy','technology','welfare','other']){
     await page.locator('#sector').selectOption(id);
     for(const [key,value] of Object.entries({baseline:'10',retained:'8',newOps:'4',transition:'1',investment:'5',revenueChange:'-2',newRecurring:'1',newCapital:'2'}))await page.locator('#econ-'+key).fill(value);
    }
    assert.equal(await page.locator('#complete').textContent(),'9 / 9');
    assert.equal(await page.locator('#year-gap').textContent(),'63');
+   await page.reload();await page.waitForFunction(()=>document.querySelector('#complete').textContent==='9 / 9');
+   await page.locator('a[href="paradis-transition.html"]').click();await page.waitForURL('**/paradis-transition.html');
+   await page.locator('#import-v2').click();
+   assert.equal(await page.locator('#tr-baseline').inputValue(),'90');assert.equal(await page.locator('#tr-basic').inputValue(),'');
+   assert.equal(await page.locator('#tr-taxChange').inputValue(),'');assert.equal(await page.locator('#tr-hoursAvailable').inputValue(),'');
+   assert.equal(await page.locator('#total').textContent(),'–');
+   await page.locator('#clear').click();
+   await page.locator('a[href="paradis-economy.html"]').click();await page.waitForURL('**/paradis-economy.html');
+   await page.waitForFunction(()=>document.querySelector('#complete').textContent==='9 / 9');
+   await page.locator('a[href="paradis-simulator.html"]').click();await page.waitForURL('**/paradis-simulator.html');
+   await page.locator('#population').fill('1000');
+   await page.locator('a[href="paradis-economy.html"]').click();await page.waitForURL('**/paradis-economy.html');await page.waitForFunction(()=>document.querySelector('#complete').textContent==='0 / 9');
+   await page.locator('a[href="paradis-simulator.html"]').click();await page.waitForURL('**/paradis-simulator.html');await page.locator('#population').fill('2000');
+   await page.locator('a[href="paradis-economy.html"]').click();await page.waitForURL('**/paradis-economy.html');await page.waitForFunction(()=>document.querySelector('#complete').textContent==='9 / 9');
+   await page.locator('#sector').selectOption('other');
    await page.locator('#econ-baseline').fill('');assert.equal(await page.locator('#year-gap').textContent(),'–');
    await page.locator('#clear').click();assert.equal(await page.locator('#complete').textContent(),'0 / 9');
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'economy overflow '+engine+' '+width);
