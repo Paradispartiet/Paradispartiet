@@ -38,6 +38,24 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.locator('#clear').click();assert.equal(await page.locator('#complete').textContent(),'0 / 9');
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'economy overflow '+engine+' '+width);
    assert.deepEqual(errors,[]);
+   await page.locator('a[href="paradis-transition.html"]').click();
+   await page.waitForURL('**/paradis-transition.html');
+   await page.waitForFunction(()=>document.querySelector('#complete').textContent==='0 / 5');
+   await page.locator('#duration').selectOption('2');
+   for(const year of ['1','2']){
+    await page.locator('#year').selectOption(year);
+    const values={baseline:'10',retained:'8',basic:'3',otherOps:'1',transition:year==='1'?'1':'0',investment:year==='1'?'5':'0',taxChange:'-2',otherRevenue:'0',newRecurring:'1',newCapital:year==='1'?'2':'0',draw:year==='1'?'3':'0',repay:year==='1'?'0':'1',hoursAvailable:'403000',hoursRequired:'380000'};
+    for(const [key,value] of Object.entries(values))await page.locator('#tr-'+key).fill(value);
+    await page.locator('#protection').check();
+   }
+   assert.equal(await page.locator('#complete').textContent(),'2 / 2');
+   assert.equal(await page.locator('#total').textContent(),'8 mill. kr');
+   assert.equal(await page.locator('#debt').textContent(),'2 mill. kr');
+   assert.ok((await page.locator('#gate').textContent()).includes('Grunnkontroll bestått'));
+   await page.locator('#tr-repay').fill('4');assert.equal(await page.locator('#total').textContent(),'–');
+   await page.locator('#clear').click();assert.equal(await page.locator('#complete').textContent(),'0 / 5');
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'transition overflow '+engine+' '+width);
+   assert.deepEqual(errors,[]);
    await page.close();console.log('PASS simulator',engine,width,height);
   }
  }finally{await browser.close();}
