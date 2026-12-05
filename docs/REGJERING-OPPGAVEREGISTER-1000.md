@@ -40,6 +40,18 @@ Tallene nedenfor er uttrykkelig hypotetiske, ikke lokale observasjoner, anbefalt
 
 Eksempel: dersom 45 minutter per omsorgsbesøk bare er direkte brukertid, må faktisk reisetid og dokumentasjon avstemmes separat. Bibliotekets åpningstid krever ikke automatisk identisk bemanning i hver time. Regnestykkene skal ikke summeres som samlet ressursbehov: de er uavhengige metodeeksempler.
 
+## Beregningsmotor V1
+
+[Motoren](../tools/paradis-workforce.mjs) tar oppgaveregister og et separat kapasitetsgrunnlag som input. [Regresjonstester](../tests/paradis-workforce.test.mjs) kjøres med `node tests/paradis-workforce.test.mjs` fra repositoriets rot. 16 tester ble kjørt i en JavaScript-runtime ved implementering; CI-kjøring er en separat kontroll.
+
+Inndata for hver tjenesteoppgave: calculationMethod (volume, coverage eller measured), respektive tids- og mengdefelter, additionalSupportHours, source, period, measurementBoundary og workComponentIds. Støttetid og regional andel skal ha eksplisitt verdi; manglende verdi er ikke null timer. For regionale og eksterne oppgaver er attributableShare en faktor mellom 0 og 1. Lokal andel er 1. Omsorg som er særskilt vurdert krever careClassification (serviceDelivery eller separateCredit). Godskrevet opplæring og separat omsorg rapporteres utenfor leverte fagtimer. Eventuell overlapping mellom godskrevne aktiviteter må avstemmes før innmelding.
+
+Kapasitetsgrunnlag: basis (scenario eller observed), felles period, pools (liste med id, scope, availableHours, eligibleTaskIds, source og period), samt disjointPoolsVerified, netOfCreditsAndReserve og workBoundariesVerified. Disse tre flaggene krever dokumentert avstemming, ikke bare at de settes til true. Hver person eller disponibel time skal høre til én kapasitetspulje i perioden. eligibleTaskIds må bygge på dokumentert kompetanse og relevant tjenestenivå. Kapasitet fra regional tjenesteprodusent er ikke det samme som lokal samfunnsinnsats. Ikke registrer personopplysninger.
+
+Motoren bruker maksimal flyt i et nettverk fra kapasitetspuljer til kvalifiserte oppgaver. Den samme kapasitetstimen kan ikke fordeles flere ganger. Identiske arbeidskomponent-ID-er avvises. Semantisk overlapp mellom forskjellige ID-er, overlapping i godskrevne timer og faktisk kvalifikasjon må kontrolleres faglig utenfor motoren. Resultatene viser avstemt timebehov, tildelte timer, udekkede timer, ubenyttede timer og separat godskrevet innsats. Fordelingen ved underskudd er ikke en anbefaling om prioritering av tjenester. Modellen beregner årsvolum, ikke skift, samtidighet i turnus, finansiering eller kvalitet. En status coveredInModel er bare dekning innenfor modellens inndata; den er ikke en godkjenning av en pilot.
+
+Det faktiske 49-oppgaveregisteret har fortsatt aggregationAllowed=false og ukjente tall. Motoren gir incomplete og ingen totalsum. Konstruerte testsituasjoner må holdes adskilt fra observerte verdier.
+
 ## 4. Første nullmåling
 
 1. Kartlegg husholdninger og aldersfordeling aggregert, eksisterende boliger, tjenestebruk, behov og tilgjengelighet.
