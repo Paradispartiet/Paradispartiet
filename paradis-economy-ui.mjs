@@ -1,11 +1,14 @@
 import {sectors,fields,calculateEconomy,parseMillions} from './paradis-economy.mjs';
+import {scopeFor} from './paradis-shared.mjs';
+import {shared,persist,showShared} from './paradis-shared-browser.mjs';
 const el=id=>document.getElementById(id);
 const fmt=n=>n===null?'–':(n/1e6).toLocaleString('nb-NO',{maximumFractionDigits:3});
-const rows=Object.fromEntries(sectors.map(([id])=>[id,{}]));
-const notes={};let active=sectors[0][0];
+const scope=scopeFor(shared);
+const rows=scope.economy;
+const notes=scope.economyNotes;let active=sectors[0][0];
 const controls=new Map();
 for(const [id,name] of sectors){const option=document.createElement('option');option.value=id;option.textContent=name;el('sector').append(option);}
-for(const [key,label] of fields){const wrapper=document.createElement('label');wrapper.textContent=label;const input=document.createElement('input');input.type='text';input.inputMode='decimal';input.id='econ-'+key;input.autocomplete='off';input.placeholder='Ukjent';wrapper.append(input);el('fields').append(wrapper);controls.set(key,input);input.addEventListener('input',()=>{rows[active][key]=input.value;render();});}
+for(const [key,label] of fields){const wrapper=document.createElement('label');wrapper.textContent=label;const input=document.createElement('input');input.type='text';input.inputMode='decimal';input.id='econ-'+key;input.autocomplete='off';input.placeholder='Ukjent';wrapper.append(input);el('fields').append(wrapper);controls.set(key,input);input.addEventListener('input',()=>{rows[active][key]=input.value;persist();render();});}
 function numeric(){return Object.fromEntries(sectors.map(([id])=>[id,Object.fromEntries(fields.map(([key])=>[key,parseMillions(rows[id][key]??'')]))]));}
 function render(){
  const state=calculateEconomy(numeric());const chosen=state.detail.find(row=>row.id===active);
@@ -17,6 +20,7 @@ function render(){
  el('result-status').textContent=state.totals?'Alle sektorer er utfylt. Beregnet scenario, ikke dokumentert finansiering.':'Samlet merbehov kan ikke beregnes: '+(sectors.length-state.complete)+' sektorer mangler gyldige tall.';
 }
 function select(id){active=id;el('sector').value=id;for(const [key,input] of controls)input.value=rows[id][key]??'';el('notes').value=notes[id]??'';render();}
-el('sector').addEventListener('change',()=>select(el('sector').value));el('notes').addEventListener('input',()=>{notes[active]=el('notes').value;});
-el('clear').addEventListener('click',()=>{for(const [id] of sectors){rows[id]={};delete notes[id];}select(sectors[0][0]);});
+el('sector').addEventListener('change',()=>select(el('sector').value));el('notes').addEventListener('input',()=>{notes[active]=el('notes').value;persist();});
+el('clear').addEventListener('click',()=>{for(const [id] of sectors){rows[id]={};delete notes[id];}persist();select(sectors[0][0]);});
+showShared();
 select(active);
