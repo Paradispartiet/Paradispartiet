@@ -21,6 +21,8 @@ jobs:
         run: node tests/paradis-workforce.test.mjs
       - name: Kontroller samfunnssimulatorens scenarioer
         run: node tests/paradis-scenario.test.mjs
+      - name: Kontroller økonomisimulatorens avstemming
+        run: node tests/paradis-economy.test.mjs
 
   illustration-browser:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'design/illustrasj')
