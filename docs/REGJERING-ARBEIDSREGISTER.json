@@ -1,0 +1,436 @@
+{
+  "version": 1,
+  "asOf": "2026-12-05",
+  "status": "arbeidsutkast",
+  "purpose": "Samordnet beslutningsgrunnlag. Arbeidsstrømmer overlapper faglig og kan ikke summeres som økonomiske enheter.",
+  "unitDefinitions": {
+    "money": "NOK per år, drift, med felles prisår",
+    "investment": "NOK samlet investering per avgrenset prosjekt og periode",
+    "hours": "utførte timer per år, deduplisert",
+    "energy": "kWh per år, definert systemgrense",
+    "area": "m² netto relevant areal, definert systemgrense"
+  },
+  "aggregation": {
+    "allowed": false,
+    "reason": "Arbeidsstrømmene overlapper; konsoliderte kostnadsposter og målegrenser mangler. Ukjent verdi er JSON null, aldri numerisk 0. Total finansiering og netto ressursbehov skal ikke beregnes før avstemming."
+  },
+  "streams": [
+    {
+      "id": "G01",
+      "name": "Ressurs- og finansieringsregnskap",
+      "owners": [
+        "okonomi",
+        "statsminister"
+      ],
+      "documents": [
+        "REGJERING-RESSURSREGNSKAP.md",
+        "REGJERING-NULLMAALING-NORGE.md",
+        "REGJERING-FINANSIERING-OVERGANG.md",
+        "REGJERING-INDUSTRI-MATERIALREGNSKAP.md"
+      ],
+      "dependencies": [
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08"
+      ],
+      "status": "utredning",
+      "financialAndResourceData": {
+        "annualBaselineNok": null,
+        "annualReformNok": null,
+        "annualTransitionNok": null,
+        "annualRevenueChangeNok": null,
+        "investmentNok": null,
+        "annualHours": null,
+        "annualEnergyKwh": null,
+        "netAreaM2": null,
+        "priceYear": null,
+        "period": null,
+        "scope": null,
+        "source": null
+      },
+      "gate": {
+        "legalBasis": null,
+        "funding": null,
+        "capacity": null,
+        "rightsAndNature": null,
+        "independentEvaluation": null
+      },
+      "missingEvidence": [
+        "Sammenlignbar tjenestevis nullmåling",
+        "Konsolidert offentlig drifts- og investeringsbudsjett",
+        "Skatteproveny og finansiering",
+        "Import- og leverandøravhengighet"
+      ],
+      "participants": [
+        "frimarked"
+      ]
+    },
+    {
+      "id": "G02",
+      "name": "Mat og grunnforsyning",
+      "owners": [
+        "basicmarked",
+        "mat"
+      ],
+      "documents": [
+        "REGJERING-MATFORSYNING.md",
+        "REGJERING-INDUSTRI-MATERIALREGNSKAP.md"
+      ],
+      "dependencies": [
+        "G01",
+        "G03",
+        "G04",
+        "G05",
+        "G07",
+        "G08"
+      ],
+      "status": "utredning",
+      "financialAndResourceData": {
+        "annualBaselineNok": null,
+        "annualReformNok": null,
+        "annualTransitionNok": null,
+        "annualRevenueChangeNok": null,
+        "investmentNok": null,
+        "annualHours": null,
+        "annualEnergyKwh": null,
+        "netAreaM2": null,
+        "priceYear": null,
+        "period": null,
+        "scope": null,
+        "source": null
+      },
+      "gate": {
+        "legalBasis": null,
+        "funding": null,
+        "capacity": null,
+        "rightsAndNature": null,
+        "independentEvaluation": null
+      },
+      "missingEvidence": [
+        "Varevis matbalanse og fullverdig sortiment",
+        "Spiselig utbytte, produksjon, import og lager",
+        "Arbeids- og kostnadsbehov for grunnsortiment",
+        "Kvalitet og faktisk leveringssikkerhet"
+      ],
+      "participants": [
+        "frimarked"
+      ]
+    },
+    {
+      "id": "G03",
+      "name": "Bolig og areal",
+      "owners": [
+        "bolig",
+        "natur"
+      ],
+      "documents": [
+        "REGJERING-NATUR-AREALREGNSKAP.md",
+        "REGJERING-RESSURSREGNSKAP.md"
+      ],
+      "dependencies": [
+        "G01",
+        "G04",
+        "G06",
+        "G08"
+      ],
+      "status": "utredning",
+      "financialAndResourceData": {
+        "annualBaselineNok": null,
+        "annualReformNok": null,
+        "annualTransitionNok": null,
+        "annualRevenueChangeNok": null,
+        "investmentNok": null,
+        "annualHours": null,
+        "annualEnergyKwh": null,
+        "netAreaM2": null,
+        "priceYear": null,
+        "period": null,
+        "scope": null,
+        "source": null
+      },
+      "gate": {
+        "legalBasis": null,
+        "funding": null,
+        "capacity": null,
+        "rightsAndNature": null,
+        "independentEvaluation": null
+      },
+      "missingEvidence": [
+        "Sammenlignbar faktisk tilgjengelig boligflate",
+        "Husholdningsfordelt rettighetsgap",
+        "Økologisk og rettslig avklart bosettingsareal",
+        "Netto ny boligflate og investeringsbehov"
+      ],
+      "participants": []
+    },
+    {
+      "id": "G04",
+      "name": "Samfunnsinnsats og NAV",
+      "owners": [
+        "samfunnsarbeid"
+      ],
+      "documents": [
+        "REGJERING-ARBEIDSKAPASITET.md",
+        "REGJERING-HELSEKAPASITET.md",
+        "REGJERING-UTDANNINGSKAPASITET.md"
+      ],
+      "dependencies": [
+        "G01",
+        "G02",
+        "G03",
+        "G05",
+        "G06",
+        "G07",
+        "G08"
+      ],
+      "status": "utredning",
+      "financialAndResourceData": {
+        "annualBaselineNok": null,
+        "annualReformNok": null,
+        "annualTransitionNok": null,
+        "annualRevenueChangeNok": null,
+        "investmentNok": null,
+        "annualHours": null,
+        "annualEnergyKwh": null,
+        "netAreaM2": null,
+        "priceYear": null,
+        "period": null,
+        "scope": null,
+        "source": null
+      },
+      "gate": {
+        "legalBasis": null,
+        "funding": null,
+        "capacity": null,
+        "rightsAndNature": null,
+        "independentEvaluation": null
+      },
+      "missingEvidence": [
+        "Faktisk tilgjengelige timer etter evne og kompetanse",
+        "Oppgavebasert behov og overlapp med lønnsarbeid",
+        "Ubetalt omsorg og opplæring",
+        "NAV-reform: kostnad, drift og lovgrunnlag"
+      ],
+      "participants": []
+    },
+    {
+      "id": "G05",
+      "name": "Offentlige digitale alternativer",
+      "owners": [
+        "teknologi"
+      ],
+      "documents": [
+        "REGJERING-DIGITAL-SELVSTENDIGHET.md",
+        "REGJERING-INDUSTRI-MATERIALREGNSKAP.md"
+      ],
+      "dependencies": [
+        "G01",
+        "G02",
+        "G04",
+        "G06",
+        "G07",
+        "G08"
+      ],
+      "status": "utredning",
+      "financialAndResourceData": {
+        "annualBaselineNok": null,
+        "annualReformNok": null,
+        "annualTransitionNok": null,
+        "annualRevenueChangeNok": null,
+        "investmentNok": null,
+        "annualHours": null,
+        "annualEnergyKwh": null,
+        "netAreaM2": null,
+        "priceYear": null,
+        "period": null,
+        "scope": null,
+        "source": null
+      },
+      "gate": {
+        "legalBasis": null,
+        "funding": null,
+        "capacity": null,
+        "rightsAndNature": null,
+        "independentEvaluation": null
+      },
+      "missingEvidence": [
+        "Faktisk driftskostnad, energi og arbeidsbehov",
+        "AHA teknisk sikkerhets- og personvernrevisjon",
+        "Leverandørbytte og gjenoppretting",
+        "Behov og produktvalg"
+      ],
+      "participants": [
+        "frimarked"
+      ]
+    },
+    {
+      "id": "G06",
+      "name": "Evaluering og rettighetsvern",
+      "owners": [
+        "forskning",
+        "demokrati",
+        "justis"
+      ],
+      "documents": [
+        "REGJERING-HANDLINGSPROGRAM.md",
+        "REGJERING-FINANSIERING-OVERGANG.md"
+      ],
+      "dependencies": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G07",
+        "G08"
+      ],
+      "status": "utredning",
+      "financialAndResourceData": {
+        "annualBaselineNok": null,
+        "annualReformNok": null,
+        "annualTransitionNok": null,
+        "annualRevenueChangeNok": null,
+        "investmentNok": null,
+        "annualHours": null,
+        "annualEnergyKwh": null,
+        "netAreaM2": null,
+        "priceYear": null,
+        "period": null,
+        "scope": null,
+        "source": null
+      },
+      "gate": {
+        "legalBasis": null,
+        "funding": null,
+        "capacity": null,
+        "rightsAndNature": null,
+        "independentEvaluation": null
+      },
+      "missingEvidence": [
+        "Uavhengig evalueringsprotokoll og klageordning",
+        "Rettslig vurdering før piloter",
+        "Rettighets- og naturkontroll",
+        "Sikker avslutning ved avvik"
+      ],
+      "participants": []
+    },
+    {
+      "id": "G07",
+      "name": "Helse og læring",
+      "owners": [
+        "helse",
+        "utdanning",
+        "folkehelse",
+        "kultur"
+      ],
+      "documents": [
+        "REGJERING-HELSEKAPASITET.md",
+        "REGJERING-UTDANNINGSKAPASITET.md"
+      ],
+      "dependencies": [
+        "G01",
+        "G04",
+        "G05",
+        "G06",
+        "G08"
+      ],
+      "status": "utredning",
+      "financialAndResourceData": {
+        "annualBaselineNok": null,
+        "annualReformNok": null,
+        "annualTransitionNok": null,
+        "annualRevenueChangeNok": null,
+        "investmentNok": null,
+        "annualHours": null,
+        "annualEnergyKwh": null,
+        "netAreaM2": null,
+        "priceYear": null,
+        "period": null,
+        "scope": null,
+        "source": null
+      },
+      "gate": {
+        "legalBasis": null,
+        "funding": null,
+        "capacity": null,
+        "rightsAndNature": null,
+        "independentEvaluation": null
+      },
+      "missingEvidence": [
+        "Sammenlignbar tjenestevis kostnad og faktisk oppgavefordeling",
+        "Kompetanse, turnus og døgnkapasitet",
+        "Faglig vurdert tilgang og kvalitet",
+        "Faktisk kostnad for utvidede læringstilbud"
+      ],
+      "participants": []
+    },
+    {
+      "id": "G08",
+      "name": "Lokalmiljø, mobilitet og beredskap",
+      "owners": [
+        "byutvikling",
+        "samferdsel",
+        "energi",
+        "utenriks-sikkerhet"
+      ],
+      "documents": [
+        "REGJERING-TRANSPORTREGNSKAP.md",
+        "REGJERING-ENERGIREGNSKAP.md",
+        "REGJERING-NATUR-AREALREGNSKAP.md"
+      ],
+      "dependencies": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07"
+      ],
+      "status": "utredning",
+      "financialAndResourceData": {
+        "annualBaselineNok": null,
+        "annualReformNok": null,
+        "annualTransitionNok": null,
+        "annualRevenueChangeNok": null,
+        "investmentNok": null,
+        "annualHours": null,
+        "annualEnergyKwh": null,
+        "netAreaM2": null,
+        "priceYear": null,
+        "period": null,
+        "scope": null,
+        "source": null
+      },
+      "gate": {
+        "legalBasis": null,
+        "funding": null,
+        "capacity": null,
+        "rightsAndNature": null,
+        "independentEvaluation": null
+      },
+      "missingEvidence": [
+        "Lokal rutekapasitet og vareflyt",
+        "Timebasert effektbehov og nettkapasitet",
+        "Natur, beredskap og tilgjengelighet",
+        "Investering, drift og vedlikehold"
+      ],
+      "participants": []
+    }
+  ],
+  "consolidated": {
+    "annualBaselineNok": null,
+    "annualReformNok": null,
+    "annualNetChangeNok": null,
+    "annualRevenueChangeNok": null,
+    "investmentNok": null,
+    "annualHours": null,
+    "priceYear": null,
+    "period": null,
+    "method": null
+  }
+}
