@@ -240,6 +240,10 @@ Alle åtte arbeidsstrømmene er samlet i [arbeidsregisteret](REGJERING-ARBEIDSRE
 
 Alle arbeidsstrømmer står fortsatt på utredningsnivå. Registeret lister 32 prioriterte dokumentasjonsmangler. Ingen piloter er godkjent eller finansiert gjennom dette arbeidet. Tidligere scenarioer beholdes for sporbarhet; de skal ikke summeres til et ferdig budsjett. Neste faglige leveranse: utred sammenlignbart boliggrunnlag, sektorvise faktiske kostnader og oppgavefordelt arbeidstid før et pilotbudsjett kan beregnes.
 
+## Felles lokalsamfunnsscenario
+
+[Paradis-samfunn med 1 000 innbyggere](REGJERING-PARADISSAMFUNN-1000.md) samler de åtte arbeidsstrømmene i én fysisk behovsoversikt, arbeidsstresstest, økonomisk avstemming og avhengighetsmatrise. Scenarioet forutsetter ingen geografisk lokasjon eller målte lokale kapasiteter. Neste leveranse er en lokal nullmålingsmal og oppgavebasert arbeids- og kostnadsregnskap; ingen pilot er besluttet.
+
 ## Grunnlagsdokumenter
 
 - [Manifest](../manifest.html): normativt grunnlag, særlig kap. 10–25 og 37–50.
