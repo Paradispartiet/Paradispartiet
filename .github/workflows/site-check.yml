@@ -19,6 +19,8 @@ jobs:
         run: node tools/check-illustrations.mjs
       - name: Kontroller Paradismodellens kapasitetsmotor
         run: node tests/paradis-workforce.test.mjs
+      - name: Kontroller samfunnssimulatorens scenarioer
+        run: node tests/paradis-scenario.test.mjs
 
   illustration-browser:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'design/illustrasj')
