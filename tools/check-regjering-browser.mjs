@@ -99,6 +99,17 @@ for (const [engine, launcher, sizes] of [
     await page.locator("#minister-search").fill(fixture.name);
     assert.equal(await page.locator("[data-minister-role]:visible").count(),1);
     await page.unroute(profilesUrl);
+    // A missing portrait must not hide a confirmed candidate's biography.
+    await page.unroute("**/"+portraitPath);
+    await page.route("**/"+portraitPath,route=>route.fulfill({status:404}));
+    await page.route(profilesUrl,route=>route.fulfill({json:{version:1,profiles:[{...fixture,photo}]}}));
+    await page.reload();
+    await waitStatus(page,"1 bekreftet kandidatprofil");
+    await card.scrollIntoViewIfNeeded();
+    await card.locator(".profile-portrait").waitFor({state:"detached"});
+    assert.equal(await card.locator(".profile-biography").count(),1);
+    await page.unroute(profilesUrl);
+    await page.unroute("**/"+portraitPath);
     const {evidence,...legacy}=fixture;
     await page.route(profilesUrl,route=>route.fulfill({json:{version:1,profiles:[legacy]}}));
     await page.reload();
