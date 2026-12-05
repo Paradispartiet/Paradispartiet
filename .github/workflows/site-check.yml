@@ -27,6 +27,8 @@ jobs:
         run: node tests/paradis-transition.test.mjs
       - name: Kontroller felles scenarioregister
         run: node tests/paradis-shared.test.mjs
+      - name: Kontroller virkelighetsmodellens referanser og gap
+        run: node tests/paradis-reality.test.mjs
 
   illustration-browser:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'design/illustrasj')
