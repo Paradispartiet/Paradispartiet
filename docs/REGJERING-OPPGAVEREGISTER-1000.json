@@ -58,7 +58,8 @@
     "coverage": "Beregn årlige funksjonstimer × samtidig bemanning; ikke legg til oppgavevolum som allerede dekkes av samme vakttid.",
     "volume": "Årsvolum × minutter per enhet / 60; legg kun til særskilt støtte som ikke inngår.",
     "regional": "Fordel faktisk målt produksjon og kostnad med dokumentert andel; ikke tell samme leveranse hos bestiller og produsent.",
-    "credit": "Godskrevet innsats, inkludert opplæring og omsorg, må avstemmes separat fra leverte fagfunksjoner."
+    "credit": "Godskrevet innsats, inkludert opplæring og omsorg, må avstemmes separat fra leverte fagfunksjoner.",
+    "workComponentIds": "Unike ID-er for avstemte arbeidskomponenter i leveranseregnskapet. Samme ID i flere tjenesteoppgaver avvises. Ulike ID-er alene beviser ikke at oppgavene er avstemt."
   },
   "tasks": [
     {
@@ -86,7 +87,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "BOL-02",
@@ -113,7 +115,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "BOL-03",
@@ -140,7 +143,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "BOL-04",
@@ -167,7 +171,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "BOL-05",
@@ -194,7 +199,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "MAT-01",
@@ -221,7 +227,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "MAT-02",
@@ -248,7 +255,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "MAT-03",
@@ -275,7 +283,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "MAT-04",
@@ -302,7 +311,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "MAT-05",
@@ -329,7 +339,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "MAT-06",
@@ -356,7 +367,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "MAT-07",
@@ -383,7 +395,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "HEL-01",
@@ -410,7 +423,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "HEL-02",
@@ -437,7 +451,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "HEL-03",
@@ -464,7 +479,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "HEL-04",
@@ -491,7 +507,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "HEL-05",
@@ -518,7 +535,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "HEL-06",
@@ -545,7 +563,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "HEL-07",
@@ -572,7 +591,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "HEL-08",
@@ -599,7 +619,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "UTD-01",
@@ -626,7 +647,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "UTD-02",
@@ -653,7 +675,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "UTD-03",
@@ -680,7 +703,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "UTD-04",
@@ -707,7 +731,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "UTD-05",
@@ -734,7 +759,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "UTD-06",
@@ -761,7 +787,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "ENE-01",
@@ -788,7 +815,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "ENE-02",
@@ -815,7 +843,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "ENE-03",
@@ -842,7 +871,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "ENE-04",
@@ -869,7 +899,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "TRA-01",
@@ -896,7 +927,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "TRA-02",
@@ -923,7 +955,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "TRA-03",
@@ -950,7 +983,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "TRA-04",
@@ -977,7 +1011,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "DIG-01",
@@ -1004,7 +1039,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "DIG-02",
@@ -1031,7 +1067,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "DIG-03",
@@ -1058,7 +1095,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "DIG-04",
@@ -1085,7 +1123,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "DIG-05",
@@ -1112,7 +1151,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "SAM-01",
@@ -1139,7 +1179,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "SAM-02",
@@ -1166,7 +1207,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "SAM-03",
@@ -1193,7 +1235,9 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null,
+      "careClassification": null
     },
     {
       "id": "SAM-04",
@@ -1220,7 +1264,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "SAM-05",
@@ -1247,7 +1292,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "VER-01",
@@ -1274,7 +1320,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "VER-02",
@@ -1301,7 +1348,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "VER-03",
@@ -1328,7 +1376,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "VER-04",
@@ -1355,7 +1404,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     },
     {
       "id": "VER-05",
@@ -1382,7 +1432,8 @@
       "source": null,
       "measurementBoundary": null,
       "sharedCostId": null,
-      "status": "ikke kartlagt"
+      "status": "ikke kartlagt",
+      "workComponentIds": null
     }
   ],
   "totals": {
