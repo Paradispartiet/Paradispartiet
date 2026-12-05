@@ -64,6 +64,9 @@
         "Konsolidert offentlig drifts- og investeringsbudsjett",
         "Skatteproveny og finansiering",
         "Import- og leverandøravhengighet"
+      ],
+      "participants": [
+        "frimarked"
       ]
     },
     {
@@ -112,6 +115,9 @@
         "Spiselig utbytte, produksjon, import og lager",
         "Arbeids- og kostnadsbehov for grunnsortiment",
         "Kvalitet og faktisk leveringssikkerhet"
+      ],
+      "participants": [
+        "frimarked"
       ]
     },
     {
@@ -158,7 +164,8 @@
         "Husholdningsfordelt rettighetsgap",
         "Økologisk og rettslig avklart bosettingsareal",
         "Netto ny boligflate og investeringsbehov"
-      ]
+      ],
+      "participants": []
     },
     {
       "id": "G04",
@@ -207,7 +214,8 @@
         "Oppgavebasert behov og overlapp med lønnsarbeid",
         "Ubetalt omsorg og opplæring",
         "NAV-reform: kostnad, drift og lovgrunnlag"
-      ]
+      ],
+      "participants": []
     },
     {
       "id": "G05",
@@ -254,6 +262,9 @@
         "AHA teknisk sikkerhets- og personvernrevisjon",
         "Leverandørbytte og gjenoppretting",
         "Behov og produktvalg"
+      ],
+      "participants": [
+        "frimarked"
       ]
     },
     {
@@ -304,7 +315,8 @@
         "Rettslig vurdering før piloter",
         "Rettighets- og naturkontroll",
         "Sikker avslutning ved avvik"
-      ]
+      ],
+      "participants": []
     },
     {
       "id": "G07",
@@ -353,7 +365,8 @@
         "Kompetanse, turnus og døgnkapasitet",
         "Faglig vurdert tilgang og kvalitet",
         "Faktisk kostnad for utvidede læringstilbud"
-      ]
+      ],
+      "participants": []
     },
     {
       "id": "G08",
@@ -405,7 +418,8 @@
         "Timebasert effektbehov og nettkapasitet",
         "Natur, beredskap og tilgjengelighet",
         "Investering, drift og vedlikehold"
-      ]
+      ],
+      "participants": []
     }
   ],
   "consolidated": {
