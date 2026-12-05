@@ -87,6 +87,16 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.locator('#clear-local').click();assert.equal(await page.locator('#local-count').textContent(),'0 / 4');
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'reality overflow '+engine+' '+width);
    assert.deepEqual(errors,[]);
+   await page.locator('#housing-available').fill('100000');await page.locator('#housing-period').fill('Testår');await page.locator('#housing-source').fill('Test');await page.locator('#housing-comparable').check();
+   await page.locator('a[href="paradis-build.html"]').click();await page.waitForURL('**/paradis-build.html');
+   await page.waitForFunction(()=>document.querySelector('#build-ready').textContent==='0 / 7');
+   for(const [key,value] of Object.entries({loss:'2000',reuseQty:'50000',rehabQty:'20000',convertQty:'5000',buildQty:'17000'}))await page.locator('#b-'+key).fill(value);
+   await page.locator('#build-period').fill('Testår');await page.locator('#build-source').fill('Test');await page.locator('#build-comparable').check();
+   assert.equal(await page.locator('#build-ready').textContent(),'1 / 7');assert.equal(await page.locator('#build-gap').textContent(),'0 m² rettighetsareal');
+   await page.locator('#b-rehabQty').fill('60000');assert.equal(await page.locator('#build-ready').textContent(),'0 / 7');
+   await page.locator('#b-rehabQty').fill('20000');await page.reload();await page.waitForFunction(()=>document.querySelector('#build-ready').textContent==='1 / 7');
+   await page.locator('#reset-build').click();assert.equal(await page.locator('#build-ready').textContent(),'0 / 7');
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'build overflow '+engine+' '+width);assert.deepEqual(errors,[]);
    await page.close();console.log('PASS simulator',engine,width,height);
   }
  }finally{await browser.close();}

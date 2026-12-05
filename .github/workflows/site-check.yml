@@ -29,6 +29,8 @@ jobs:
         run: node tests/paradis-shared.test.mjs
       - name: Kontroller virkelighetsmodellens referanser og gap
         run: node tests/paradis-reality.test.mjs
+      - name: Kontroller byggesimulatorens kapasitet og prosjektinnsats
+        run: node tests/paradis-build.test.mjs
 
   illustration-browser:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'design/illustrasj')
