@@ -100,7 +100,7 @@
     identity.append(date);
     const portrait = profile.photo;
     if (portrait && typeof portrait.path === "string" &&
-        /^assets\\/kandidater\\/[a-z0-9_-]+\\.(?:webp|jpg|jpeg|png)$/i.test(portrait.path) &&
+        /^assets\/kandidater\/[a-z0-9_-]+\.(?:webp|jpg|jpeg|png)$/i.test(portrait.path) &&
         nonempty(portrait.credit)) {
       const figure = element("figure");
       figure.className = "profile-portrait";
