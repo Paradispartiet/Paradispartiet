@@ -97,6 +97,38 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.locator('#b-rehabQty').fill('20000');await page.reload();await page.waitForFunction(()=>document.querySelector('#build-ready').textContent==='1 / 7');
    await page.locator('#reset-build').click();assert.equal(await page.locator('#build-ready').textContent(),'0 / 7');
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'build overflow '+engine+' '+width);assert.deepEqual(errors,[]);
+   await page.locator('a[href="paradis-delivery.html"]').click();await page.waitForURL('**/paradis-delivery.html');
+   await page.waitForFunction(()=>document.querySelector('#delivery-status').textContent.includes('Ingen samlet plan'));
+   await page.locator('#cap-cost').fill('1000');await page.locator('#project-duration').fill('4');await page.locator('#dep-energy').check();
+   await page.reload();await page.waitForFunction(()=>document.querySelector('#project-duration').value==='4');
+   assert.equal(await page.locator('#cap-cost').inputValue(),'1000');assert.ok(await page.locator('#dep-energy').isChecked());
+   await page.locator('#delivery-reset').click();assert.equal(await page.locator('#project-duration').inputValue(),'');assert.ok(!(await page.locator('#dep-energy').isChecked()));
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'delivery overflow '+engine+' '+width);assert.deepEqual(errors,[]);
+   await page.evaluate(()=>{
+    const key='paradispartiet.simulators.v4',state=JSON.parse(sessionStorage.getItem(key)),scope=state.scopes[String(state.input.population)];
+    const zero={need:'0',existing:'0',loss:'0',reuseQty:'0',rehabQty:'0',convertQty:'0',buildQty:'0',source:'Syntetisk test',period:'Test',comparable:true};
+    scope.build=Object.fromEntries(['housing','food','energy','water','education','health','community'].map(id=>[id,{...zero}]));
+    scope.reality.housing={available:'120000',source:'Syntetisk test',period:'Test',comparable:true};
+    for(const id of ['housing','energy'])Object.assign(scope.build[id],{buildQty:'100',buildCost:'2',buildHours:'0,5',buildMaterial:'0,1'});
+    sessionStorage.setItem(key,JSON.stringify(state));
+   });
+   await page.reload();
+   for(const [key,value] of Object.entries({cost:'200',material:'10',construction:'40',technical:'10',other:'0'}))await page.locator('#cap-'+key).fill(value);
+   await page.locator('#delivery-boundary').fill('Test');await page.locator('#delivery-confirmed').check();
+   for(const id of ['housing','energy']){
+    await page.locator('#delivery-sector').selectOption(id);
+    for(const [key,value] of Object.entries({duration:'2',construction:'40',technical:'10',other:'0'}))await page.locator('#project-'+key).fill(value);
+    await page.locator('#delivery-source').fill('Syntetisk test');
+   }
+   assert.equal(await page.locator('#delivery-count').textContent(),'2 / 2');
+   assert.equal(await page.locator('#delivery-finish').textContent(),'2');
+   assert.equal(await page.locator('#delivery-parallel').textContent(),'2');
+   await page.locator('#dep-housing').check();assert.equal(await page.locator('#delivery-finish').textContent(),'4');
+   await page.locator('#cap-cost').fill('50');assert.equal(await page.locator('#delivery-blocked').textContent(),'2');
+   await page.locator('#cap-cost').fill('200');await page.locator('#delivery-sector').selectOption('housing');await page.locator('#dep-energy').check();
+   assert.ok((await page.locator('#delivery-problems').textContent()).includes('Sirkulære'));
+   await page.locator('#delivery-reset').click();
+   assert.deepEqual(errors,[]);
    await page.close();console.log('PASS simulator',engine,width,height);
   }
  }finally{await browser.close();}
