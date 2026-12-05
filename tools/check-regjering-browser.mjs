@@ -8,7 +8,15 @@ const empty = {version:1, profiles:[]};
 const fixture = {id:"test-fixture",role:"bolig",status:"confirmed",name:"Testprofil (syntetisk)",
   biography:"Testbiografi",background:"Testbakgrunn",confirmedOn:"2026-01-01",publicationApproved:true,
   confirmationUrl:"https://example.org/test-confirmation",
-  sources:[{label:"Testkilde",url:"https://example.org/test-source"}]};
+  sources:[{label:"Testkilde",url:"https://example.org/test-source"},{label:"Testkilde 2",url:"https://example.org/test-source-2"}],
+  evidence:[
+    {category:"values",text:"Syntetisk offentlig uttalelse",sourceIndexes:[1]},
+    {category:"expertise",text:"Syntetisk fagkompetanse",sourceIndexes:[1]},
+    {category:"leadership",text:"Syntetisk ledererfaring",sourceIndexes:[2]},
+    {category:"delivery",text:"Unikt prosjektresultat",sourceIndexes:[1,2]},
+    {category:"communication",text:"Syntetisk formidling",sourceIndexes:[2]},
+    {category:"initiative",text:"Syntetisk initiativ",sourceIndexes:[1]}
+  ]};
 async function waitStatus(page, text) {
   await page.waitForFunction(value => document.querySelector("#candidate-summary")?.textContent.includes(value),text);
 }
@@ -64,15 +72,50 @@ for (const [engine, launcher, sizes] of [
       await page.close();
       console.log("PASS navigation, search, empty state",engine,width,height);
     }
-    const page = await browser.newPage({serviceWorkers:"block"});
-    await page.route(profilesUrl,route=>route.fulfill({json:{version:1,profiles:[fixture]}}));
+    const page = await browser.newPage({serviceWorkers:"block",viewport:{width:390,height:844}});
+    const portraitPath = "assets/kandidater/test-fixture.png";
+    const photo = {path:portraitPath,credit:"Syntetisk testfoto",license:"Testlisens",licenseUrl:"https://example.org/test-license"};
+    const png = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j0ZkAAAAASUVORK5CYII=","base64");
+    await page.route("**/"+portraitPath,route=>route.fulfill({contentType:"image/png",body:png}));
+    await page.route(profilesUrl,route=>route.fulfill({json:{version:1,profiles:[{...fixture,photo}]}}));
     await page.goto(base+"regjering.html");
-    await waitStatus(page,"1 bekreftede kandidatprofiler");
+    await waitStatus(page,"1 bekreftet kandidatprofil");
     const card=page.locator('[data-minister-role="bolig"]');
     assert.equal(await card.locator(".minister-profile h4").textContent(),fixture.name);
-    assert.equal(await card.locator("a[href='https://example.org/test-source']").count(),1);
+    assert.equal(await card.locator(".profile-sources a[href='https://example.org/test-source']").count(),1);
+    assert.equal(await card.locator(".profile-biography h5").textContent(),"Biografi");
+    assert.equal(await card.locator(".profile-portrait img").getAttribute("alt"),"Portrett av "+fixture.name);
+    assert.equal(await card.locator(".profile-portrait a").getAttribute("href"),photo.licenseUrl);
+    assert.equal(await card.locator("[data-evidence-category]").count(),6);
+    assert.equal(await card.locator(".profile-evidence").getAttribute("open"),null);
+    await card.locator(".profile-evidence summary").click();
+    assert.ok(await card.locator('[data-evidence-category="delivery"]').isVisible());
+    assert.equal(await card.locator('[data-evidence-category="delivery"] a').count(),2);
+    await card.locator(".profile-evidence summary").click();
+    await page.locator("#minister-search").fill("Unikt prosjektresultat");
+    assert.equal(await page.locator("[data-minister-role]:visible").count(),1);
+    assert.ok(await card.locator('[data-evidence-category="delivery"]').isVisible());
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3));
     await page.locator("#minister-search").fill(fixture.name);
     assert.equal(await page.locator("[data-minister-role]:visible").count(),1);
+    await page.unroute(profilesUrl);
+    // A missing portrait must not hide a confirmed candidate's biography.
+    await page.unroute("**/"+portraitPath);
+    await page.route("**/"+portraitPath,route=>route.fulfill({status:404}));
+    await page.route(profilesUrl,route=>route.fulfill({json:{version:1,profiles:[{...fixture,photo}]}}));
+    await page.reload();
+    await waitStatus(page,"1 bekreftet kandidatprofil");
+    await card.scrollIntoViewIfNeeded();
+    await card.locator(".profile-portrait").waitFor({state:"detached"});
+    assert.equal(await card.locator(".profile-biography").count(),1);
+    await page.unroute(profilesUrl);
+    await page.unroute("**/"+portraitPath);
+    const {evidence,...legacy}=fixture;
+    await page.route(profilesUrl,route=>route.fulfill({json:{version:1,profiles:[legacy]}}));
+    await page.reload();
+    await waitStatus(page,"1 bekreftet kandidatprofil");
+    assert.equal(await card.locator(".profile-evidence").count(),0);
+    assert.equal(await card.locator(".profile-sources").count(),1);
     await page.unroute(profilesUrl);
     for(const invalid of [
       {version:1,profiles:[{...fixture,status:"unconfirmed"}]},
@@ -81,6 +124,14 @@ for (const [engine, launcher, sizes] of [
       {version:1,profiles:[{...fixture,confirmedOn:"2026-02-30"}]},
       {version:1,profiles:[{...fixture,confirmedOn:"2999-01-01"}]},
       {version:1,profiles:[{...fixture,confirmationUrl:"javascript:alert(1)"}]},
+      {version:1,profiles:[{...fixture,evidence:null}]},
+      {version:1,profiles:[{...fixture,evidence:[{category:"unknown",text:"Test",sourceIndexes:[1]}]}]},
+      {version:1,profiles:[{...fixture,evidence:[{category:"delivery",text:" ",sourceIndexes:[1]}]}]},
+      {version:1,profiles:[{...fixture,evidence:[{category:"delivery",text:"Test",sourceIndexes:[]}]}]},
+      {version:1,profiles:[{...fixture,evidence:[{category:"delivery",text:"Test",sourceIndexes:[3]}]}]},
+      {version:1,profiles:[{...fixture,evidence:[{category:"delivery",text:"Test",sourceIndexes:[1,1]}]}]},
+      {version:1,profiles:[{...fixture,evidence:[{category:"delivery",text:"Test",sourceIndexes:["1"]}]}]},
+      {version:1,profiles:[{...fixture,sources:[{label:"Test",url:"https://example.org@other.example.org/"}]}]},
       {version:1,profiles:[fixture,fixture]}
     ]) {
       await page.route(profilesUrl,route=>route.fulfill({json:invalid}));

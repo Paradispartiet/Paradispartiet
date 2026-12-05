@@ -23,10 +23,23 @@
     .page--regjering .minister-tools input { width:100%; min-width:0; max-width:100%; min-height:44px; box-sizing:border-box; padding:12px; font:inherit; color:inherit; background:rgba(135,170,190,.10); border:1px solid rgba(160,195,215,.45); border-radius:10px; }
     .page--regjering .minister-tools input:focus-visible { outline:2px solid var(--accent,#e8cf54); outline-offset:3px; }
     .page--regjering [hidden] { display:none!important; }
-    .page--regjering .minister-profile { display:grid; grid-template-columns:minmax(0,1fr); gap:8px; margin:14px 0; }
-    .page--regjering .minister-profile img { width:88px; height:110px; object-fit:cover; border-radius:8px; }
-    .page--regjering .minister-profile h4 { margin:0; }
-    .page--regjering .minister-profile ul { margin:0; padding-left:20px; overflow-wrap:anywhere; }
+    .page--regjering .minister-profile { display:grid; grid-template-columns:minmax(0,1fr); gap:12px; margin:16px 0 0; padding:15px 0 0; border-top:1px solid rgba(160,195,215,.25); min-width:0; }
+    .page--regjering .profile-header { display:flex; gap:14px; align-items:flex-start; min-width:0; }
+    .page--regjering .profile-identity { flex:1; min-width:0; }
+    .page--regjering .profile-identity > span { display:block; font-size:.76rem; color:var(--muted); margin-bottom:4px; }
+    .page--regjering .profile-portrait { margin:0; flex:0 0 90px; min-width:0; }
+    .page--regjering .profile-portrait img { display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; border-radius:8px; }
+    .page--regjering .profile-portrait figcaption { margin-top:4px; font-size:.7rem; line-height:1.35; color:var(--muted); overflow-wrap:anywhere; }
+    .page--regjering .minister-profile h4 { margin:0 0 4px; font-size:1.15rem; }
+    .page--regjering .minister-profile h5 { margin:0 0 5px; font-size:.93rem; color:var(--fg); }
+    .page--regjering .minister-profile p { margin:0 0 6px; font-size:.92rem; }
+    .page--regjering .minister-profile .profile-confirmation { font-size:.8rem; color:var(--muted); }
+    .page--regjering .profile-details { margin:0; padding:0 12px; border:1px solid rgba(160,195,215,.22); border-radius:9px; background:rgba(135,170,190,.045); min-width:0; }
+    .page--regjering .profile-details summary { padding:10px 0; cursor:pointer; font-size:.9rem; }
+    .page--regjering .profile-evidence-group { margin:4px 0 14px; padding-top:10px; border-top:1px solid rgba(160,195,215,.17); }
+    .page--regjering .minister-profile ul,.page--regjering .minister-profile ol { margin:0 0 12px; padding-left:20px; overflow-wrap:anywhere; font-size:.87rem; }
+    .page--regjering .profile-references { color:var(--muted); font-size:.8rem; }
+    @media(max-width:380px) { .page--regjering .profile-header { flex-direction:column; } .page--regjering .profile-portrait { flex:none; width:90px; } }
     .page--regjering .selection-panel { margin:30px 0 36px; padding:clamp(16px,3vw,26px); border:1px solid rgba(160,195,215,.3); border-radius:16px; background:rgba(135,170,190,.045); }
     .page--regjering .selection-panel h2 { margin:0 0 12px; }
     .page--regjering .selection-panel h3 { margin:0 0 6px; font-size:1.05rem; }
@@ -149,7 +162,7 @@
   <section id="kandidater" class="minister-group" aria-labelledby="kandidater-t">
     <h2 id="kandidater-t">Kandidatbibliotek</h2>
     <p id="candidate-summary" role="status" aria-live="polite">Kandidatstatus ikke lastet.</p>
-    <p>Bekreftede profiler viser dokumentert fagbakgrunn, en kort biografi, kilder og dato for bekreftelse. En fagpersons offentlige arbeid er ikke i seg selv uttrykk for partitilhørighet eller interesse for en ministerpost. Forslag til fagpersoner behandles separat og er ikke offentlige kandidaturer. En profil publiseres først etter uttrykkelig bekreftelse på den konkrete ministerposten og tillatelse til offentliggjøring.</p>
+    <p>Bekreftede profiler viser fagbakgrunn, biografi, kilder og dato for bekreftelse. Der det finnes publiserbar dokumentasjon, vises også portrett, praktiske resultater, ledererfaring, offentlige standpunkter og andre dokumenterte erfaringer. Kildene er knyttet til de enkelte opplysningene. En fagpersons offentlige arbeid er ikke i seg selv uttrykk for partitilhørighet eller interesse for en ministerpost. Forslag til fagpersoner behandles separat og er ikke offentlige kandidaturer. En profil publiseres først etter uttrykkelig bekreftelse på den konkrete ministerposten og tillatelse til offentliggjøring.</p>
     <p id="candidate-load-error" hidden>Kandidatregisteret kunne ikke lastes. Status på ministerkortene kan derfor ikke bekreftes akkurat nå.</p>
   </section>
 </main>
