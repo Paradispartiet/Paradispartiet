@@ -229,6 +229,17 @@ Avvik skal føre til bedre organisering, kapasitet, finansiering eller tekniske 
 
 Hver arbeidsstrøm rapporterer: ansvarlig fagområde, leveranse, kildegrunnlag, måleenhet, nullverdi, målt verdi, datadato, usikkerhet, avhengigheter, finansiering, rettighets- og naturkontroll, risiko, neste beslutning og status. Ukjent verdi merkes «ikke kartlagt», aldri null. Statusene er **utredning**, **klar for beslutning**, **pilot godkjent**, **pilot i drift**, **evaluert** og **utvidelse besluttet**. Alle åtte arbeidsstrømmene står foreløpig på utredningsnivå som forslag; ingen pilot er igangsatt gjennom dette dokumentet.
 
+## Samlet arbeidsregister og faggrunnlag (5. desember 2026)
+
+Alle åtte arbeidsstrømmene er samlet i [arbeidsregisteret](REGJERING-ARBEIDSREGISTER.json). Registeret skiller ansvar, deltakelse, dokumentasjon, avhengigheter, manglende bevis og beslutningsporter. Ukjente tall er representert som JSON-verdien null, aldri tallet 0. Arbeidsstrømmene har faglig overlapp og kan ikke summeres som separate økonomiske enheter.
+
+- [Samlet finansiering og overgang](REGJERING-FINANSIERING-OVERGANG.md): avstemming av offentlig økonomi, skattebase, helse og overgangsregnskap.
+- [Ressursregnskap](REGJERING-RESSURSREGNSKAP.md) og [nasjonal nullmåling](REGJERING-NULLMAALING-NORGE.md): felles målemetode og nasjonale grunndata.
+- [Arbeidskapasitet](REGJERING-ARBEIDSKAPASITET.md): sammenligning av timeverk og illustrativ samfunnsinnsats.
+- [Helse](REGJERING-HELSEKAPASITET.md), [utdanning](REGJERING-UTDANNINGSKAPASITET.md), [mat](REGJERING-MATFORSYNING.md), [energi](REGJERING-ENERGIREGNSKAP.md), [natur og areal](REGJERING-NATUR-AREALREGNSKAP.md), [transport](REGJERING-TRANSPORTREGNSKAP.md), [industri og materialer](REGJERING-INDUSTRI-MATERIALREGNSKAP.md) og [digital selvstendighet](REGJERING-DIGITAL-SELVSTENDIGHET.md): sektorvise nullmålinger og scenarioregning.
+
+Alle arbeidsstrømmer står fortsatt på utredningsnivå. Registeret lister 32 prioriterte dokumentasjonsmangler. Ingen piloter er godkjent eller finansiert gjennom dette arbeidet. Tidligere scenarioer beholdes for sporbarhet; de skal ikke summeres til et ferdig budsjett. Neste faglige leveranse: utred sammenlignbart boliggrunnlag, sektorvise faktiske kostnader og oppgavefordelt arbeidstid før et pilotbudsjett kan beregnes.
+
 ## Grunnlagsdokumenter
 
 - [Manifest](../manifest.html): normativt grunnlag, særlig kap. 10–25 og 37–50.
