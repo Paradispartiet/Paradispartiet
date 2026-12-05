@@ -21,4 +21,12 @@ assert.equal(calculateBuild(defaults,s).detail[0].gap,0);assert.equal(calculateB
 assert.equal(calculateBuild({...defaults,population:2000},s).detail[0].gap,60000);
 assert.equal(cleanScope(s).build.housing.buildQty,'8000');
 assert.equal(cleanScope(s).build.housing.comparable,true);
-console.log('21 byggesimulatorkontroller bestått');
+const zero={need:'0',existing:'0',loss:'0',reuseQty:'0',rehabQty:'0',convertQty:'0',buildQty:'0',source:'test',period:'test',comparable:true};
+for(const id of ['food','energy','water','education','health','community'])s.build[id]={...zero};
+assert.equal(calculateBuild(defaults,s).cost,4200000);
+s.build.food.period='annet';
+assert.equal(calculateBuild(defaults,s).cost,null);
+s.build.food.period='test';s.build.food.need='';
+assert.equal(calculateBuild(defaults,s).cost,null);
+assert.equal(calculateArea({...row,need:'',rehabQty:'30000'}).cost,null);
+console.log('25 byggesimulatorkontroller bestått');

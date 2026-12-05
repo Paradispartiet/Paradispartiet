@@ -12,6 +12,7 @@ for(const [id,name] of modes){const section=document.createElement('section');se
 function render(){
  const x=calculateBuild(shared.input,scope),s=x.detail.find(d=>d.id===active);
  el('build-ready').textContent=x.ready+' / '+areas.length;
+ el('build-total-status').textContent=x.ready!==areas.length?'Samlet prosjektinnsats avventer alle kapasitetsregnskap.':!x.commonBoundary?'Samlet prosjektinnsats avventer identisk felles geografi, periode og prisår.':'Felles avgrensning oppgitt; ukjente innsatsfaktorer blokkerer fortsatt den aktuelle summen.';
  for(const [id,key,unit] of [['build-cost','cost','kr'],['build-hours','hours','t'],['build-material','material','tonn']])el(id).textContent=fmt(x[key],unit);
  for(const [id,key,unit] of [['build-need','need',s.unit],['build-existing','existing',s.unit],['build-final','final',s.unit],['build-gap','gap',s.unit],['sector-cost','cost','kr'],['sector-hours','hours','t'],['sector-material','material','tonn']])el(id).textContent=fmt(s[key],unit);
  el('build-warning').textContent=s.overlap?'Tap, gjenbruk og rehabilitering overstiger eksisterende kapasitet.':s.gap===null?'Kapasitetsgap ukjent: fyll ut mengder, kilde, periode og avgrensning.':s.gap>0?'Behov gjenstår etter tiltak.':'Beregnet kapasitet dekker modellbehovet; faktisk tilgang og kvalitet er ikke dokumentert.';

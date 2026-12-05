@@ -17,7 +17,7 @@ export function calculateArea(row={},housingRef=null){
  const numbers=[need,existing,loss,...Object.values(amounts)];
  const metadata=Boolean(row.source?.trim()&&row.period?.trim()&&row.comparable===true);
  const capacityValid=numbers.every(valid)&&metadata;
- const overlap=capacityValid&&(loss+amounts.reuse+amounts.rehab>existing);
+ const overlap=[existing,loss,amounts.reuse,amounts.rehab].every(valid)&&(loss+amounts.reuse+amounts.rehab>existing);
  const final=capacityValid&&!overlap?existing-loss+amounts.convert+amounts.build:null;
  // Reuse and rehabilitation preserve capacity already in existing. Conversion is net gain only.
  const outcomes={};
@@ -37,6 +37,9 @@ export function calculateArea(row={},housingRef=null){
 export function calculateBuild(input,scope){
  const housing=buildingReference(input,scope.reality);
  const detail=areas.map(([id,name,unit])=>({id,name,unit,...calculateArea(scope.build?.[id],id==='housing'?housing:null)}));
- const aggregate=key=>detail.every(x=>x[key]!==null)?detail.reduce((s,x)=>s+x[key],0):null;
- return {detail,ready:detail.filter(x=>x.gap!==null).length,cost:aggregate('cost'),hours:aggregate('hours'),material:aggregate('material')};
+ const ready=detail.filter(x=>x.gap!==null).length;
+ const boundaries=areas.map(([id])=>scope.build?.[id]?.period?.trim()??'');
+ const commonBoundary=boundaries.every(b=>b&&b===boundaries[0]);
+ const aggregate=key=>{if(ready!==areas.length||!commonBoundary||detail.some(x=>x[key]===null))return null;const sum=detail.reduce((s,x)=>s+x[key],0);return Number.isFinite(sum)&&sum<=Number.MAX_SAFE_INTEGER?sum:null;};
+ return {detail,ready,commonBoundary,cost:aggregate('cost'),hours:aggregate('hours'),material:aggregate('material')};
 }
