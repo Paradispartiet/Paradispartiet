@@ -27,7 +27,18 @@
     .page--regjering .minister-profile img { width:88px; height:110px; object-fit:cover; border-radius:8px; }
     .page--regjering .minister-profile h4 { margin:0; }
     .page--regjering .minister-profile ul { margin:0; padding-left:20px; overflow-wrap:anywhere; }
+    .page--regjering .selection-panel { margin:30px 0 36px; padding:clamp(16px,3vw,26px); border:1px solid rgba(160,195,215,.3); border-radius:16px; background:rgba(135,170,190,.045); }
+    .page--regjering .selection-panel h2 { margin:0 0 12px; }
+    .page--regjering .selection-panel h3 { margin:0 0 6px; font-size:1.05rem; }
+    .page--regjering .selection-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:20px 0; }
+    .page--regjering .selection-card { min-width:0; padding:14px; border:1px solid rgba(160,195,215,.22); border-radius:10px; background:rgba(135,170,190,.05); }
+    .page--regjering .selection-card p { margin:0; font-size:.92rem; }
+    .page--regjering .selection-sources { display:flex; flex-wrap:wrap; gap:7px; list-style:none; padding:0; margin:12px 0 18px; }
+    .page--regjering .selection-sources li { margin:0; padding:4px 10px; border:1px solid rgba(160,195,215,.25); border-radius:7px; font-size:.85rem; }
+    .page--regjering .selection-footnote { color:var(--muted); font-size:.9rem; margin-bottom:0; }
+    @media(max-width:760px) { .page--regjering .selection-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
     @media(max-width:600px) { .page--regjering .minister-grid { grid-template-columns:1fr; } }
+    @media(max-width:380px) { .page--regjering .selection-grid { grid-template-columns:1fr; } }
   </style>
 </head>
 <body class="page--regjering">
@@ -62,6 +73,7 @@
   </div>
   <p class="minister-note"><strong>Arbeidsutkast:</strong> 20 foreslåtte ministerposter med foreløpige ansvarsområder og eksempler på ønsket fagbakgrunn. Dette er ikke en utnevnt regjering. Fagbakgrunnene er forslag, ikke formelle kvalifikasjonskrav. Bekreftede kandidaturer vises særskilt under den aktuelle ministerposten.</p>
   <nav class="minister-index" aria-label="Ministerområder">
+    <a href="#kompetanse">Kompetanse og erfaring</a>
     <a href="#statsminister">Statsminister</a>
     <a href="#omraade-1">Økonomi og grunntrygghet</a>
     <a href="#omraade-2">Mennesket og kunnskapen</a>
@@ -69,6 +81,23 @@
     <a href="#omraade-4">Demokrati og sikkerhet</a>
     <a href="#kandidater">Kandidater</a>
   </nav>
+  <section class="selection-panel" id="kompetanse" aria-labelledby="kompetanse-t">
+    <h2 id="kompetanse-t">Rett person på rett sted</h2>
+    <p>En regjering består av mennesker med ulike erfaringer. Akademisk kunnskap og offentlig ledelse er relevante, men det er også praktisk yrkeserfaring, organisasjonsarbeid, kunstnerisk praksis, entreprenørskap og evnen til å samarbeide med mennesker.</p>
+    <div class="selection-grid">
+      <article class="selection-card"><h3>Verdier</h3><p>Dokumenterte offentlige standpunkter og handlinger. Enkeltstående standpunkter er ikke det samme som enighet med hele partiprogrammet.</p></article>
+      <article class="selection-card"><h3>Fagkompetanse</h3><p>Praktisk, teoretisk og erfaringsbasert kunnskap om ansvarsområdet.</p></article>
+      <article class="selection-card"><h3>Ledelse</h3><p>Erfaring med ansvar, samarbeid, beslutninger, økonomi og organisering.</p></article>
+      <article class="selection-card"><h3>Gjennomføring</h3><p>Konkrete prosjekter, virksomheter, initiativer og dokumenterte resultater.</p></article>
+      <article class="selection-card"><h3>Formidling</h3><p>Erfaring med å lytte, forklare, kommunisere og møte ulike perspektiver.</p></article>
+      <article class="selection-card"><h3>Selvstendighet</h3><p>Eksempler på problemløsning, kritisk tenkning og utvikling av nye løsninger.</p></article>
+    </div>
+    <h3>Ulike bakgrunner</h3>
+    <ul class="selection-sources" aria-label="Eksempler på erfaringsbakgrunner">
+      <li>Håndverk og fagarbeid</li><li>Helse og omsorg</li><li>Skole og opplæring</li><li>Kunst, kultur og medier</li><li>Idrett og trenerarbeid</li><li>Jordbruk og mat</li><li>Gründere og næringsliv</li><li>Frivillighet og lokalsamfunn</li><li>Forskning og teknologi</li><li>Forvaltning og organisasjonsledelse</li>
+    </ul>
+    <p class="selection-footnote">Offentlig synlighet og kjent navn er ikke i seg selv kvalifikasjoner. Kandidatur, politisk tilslutning og tillatelse til publisering må avklares med den enkelte. De seks områdene er en ramme for dokumentasjon, ikke en poengrangering.</p>
+  </section>
   <div class="minister-tools" id="minister-tools" hidden>
     <label for="minister-search">Finn en ministerpost</label>
     <input type="search" id="minister-search" placeholder="Søk etter eksempelvis bolig, mat eller teknologi" autocomplete="off">
@@ -76,45 +105,45 @@
   </div>
   <section class="minister-group" id="statsminister" aria-labelledby="statsminister-t">
     <h2 id="statsminister-t">Regjeringsledelse</h2>
-    <article class="minister-card" data-minister-role="statsminister"><h3>Statsminister</h3><p>Samordne regjeringens prioriteringer, følge opp vedtak og avklare ansvar mellom departementene.</p><p><strong>Ønsket fagbakgrunn:</strong> Ledelse, samfunnsforståelse og samarbeid på tvers av fagområder.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+    <article class="minister-card" data-minister-role="statsminister"><h3>Statsminister</h3><p>Samordne regjeringens prioriteringer, følge opp vedtak og avklare ansvar mellom departementene.</p><p><strong>Ønsket fagbakgrunn:</strong> Ledelse fra virksomheter, organisasjonsliv, lokalsamfunn eller offentlig sektor; erfaring med samordning, samarbeid og beslutninger.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
   </section>
   <section class="minister-group" id="omraade-1" aria-labelledby="omraade-1-t">
     <h2 id="omraade-1-t">Økonomi og grunntrygghet</h2>
     <div class="minister-grid">
-      <article class="minister-card" data-minister-role="okonomi"><h3>Økonomiminister</h3><p>Budsjett, ressursregnskap, finansiering og økonomiske rammer for Paradismodellen.</p><p><strong>Ønsket fagbakgrunn:</strong> Samfunnsøkonomi, offentlig økonomi og regnskapsforståelse.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
-      <article class="minister-card" data-minister-role="basicmarked"><h3>BasicMarked-minister</h3><p>Sikre grunnforsyning, kvalitet, tilgjengelighet og langsiktig drift av offentlige alternativer.</p><p><strong>Ønsket fagbakgrunn:</strong> Forsyningssystemer, offentlig tjenesteutvikling og driftsøkonomi.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
-      <article class="minister-card" data-minister-role="frimarked"><h3>FriMarked-minister</h3><p>Legge til rette for entreprenørskap, konkurranse, innovasjon og rettferdige rammevilkår i markedet.</p><p><strong>Ønsket fagbakgrunn:</strong> Næringsutvikling, konkurranseøkonomi og virksomhetsledelse.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
-      <article class="minister-card" data-minister-role="bolig"><h3>Boligminister</h3><p>Boligforsyning, rimelige og trygge hjem, offentlig boligbygging og langsiktig forvaltning.</p><p><strong>Ønsket fagbakgrunn:</strong> Boligøkonomi, arkitektur, bygging eller offentlig boligforvaltning.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
-      <article class="minister-card" data-minister-role="samfunnsarbeid"><h3>Samfunnsarbeidsminister</h3><p>Arbeidsvilkår, deltakelse, inkluderende arbeidsliv og oppfølging av innbyggere som trenger hjelp.</p><p><strong>Ønsket fagbakgrunn:</strong> Arbeidsliv, sosialpolitikk, organisering og praktisk tjenesteutvikling.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
-      <article class="minister-card" data-minister-role="mat"><h3>Matminister</h3><p>Matproduksjon, jordbruk, lokal forsyning og nasjonal matberedskap.</p><p><strong>Ønsket fagbakgrunn:</strong> Landbruk, matforsyning, ernæring eller matproduksjon.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="okonomi"><h3>Økonomiminister</h3><p>Budsjett, ressursregnskap, finansiering og økonomiske rammer for Paradismodellen.</p><p><strong>Ønsket fagbakgrunn:</strong> Samfunnsøkonomi, regnskap, budsjettering, virksomhetsdrift eller praktisk ressursstyring.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="basicmarked"><h3>BasicMarked-minister</h3><p>Sikre grunnforsyning, kvalitet, tilgjengelighet og langsiktig drift av offentlige alternativer.</p><p><strong>Ønsket fagbakgrunn:</strong> Forsyningskjeder, logistikk, fagarbeid, drift av grunntjenester eller offentlig tjenesteutvikling.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="frimarked"><h3>FriMarked-minister</h3><p>Legge til rette for entreprenørskap, konkurranse, innovasjon og rettferdige rammevilkår i markedet.</p><p><strong>Ønsket fagbakgrunn:</strong> Gründererfaring, småbedrifter, håndverk, næringsutvikling, konkurranseøkonomi eller virksomhetsledelse.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="bolig"><h3>Boligminister</h3><p>Boligforsyning, rimelige og trygge hjem, offentlig boligbygging og langsiktig forvaltning.</p><p><strong>Ønsket fagbakgrunn:</strong> Byggfag, selvbygging, boligkooperativer, boligøkonomi, arkitektur eller boligforvaltning.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="samfunnsarbeid"><h3>Samfunnsarbeidsminister</h3><p>Arbeidsvilkår, deltakelse, inkluderende arbeidsliv og oppfølging av innbyggere som trenger hjelp.</p><p><strong>Ønsket fagbakgrunn:</strong> Arbeidsliv, sosialt entreprenørskap, ungdomsarbeid, frivillighet, sosialpolitikk eller inkluderende tjenesteutvikling.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="mat"><h3>Matminister</h3><p>Matproduksjon, jordbruk, lokal forsyning og nasjonal matberedskap.</p><p><strong>Ønsket fagbakgrunn:</strong> Bønder, kokker, matprodusenter, matformidlere, forsyning, agronomi eller ernæringsfag.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
     </div>
   </section>
   <section class="minister-group" id="omraade-2" aria-labelledby="omraade-2-t">
     <h2 id="omraade-2-t">Mennesket og kunnskapen</h2>
     <div class="minister-grid">
-      <article class="minister-card" data-minister-role="helse"><h3>Helseminister</h3><p>Behandling, omsorg, helsetjenestenes kapasitet og pasientrettigheter.</p><p><strong>Ønsket fagbakgrunn:</strong> Klinisk praksis, helseledelse eller helsetjenesteforskning.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
-      <article class="minister-card" data-minister-role="folkehelse"><h3>Folkehelseminister</h3><p>Forebygging, levekår, sosial deltakelse og reduksjon av helseforskjeller.</p><p><strong>Ønsket fagbakgrunn:</strong> Folkehelse, forebyggende arbeid og kunnskap om levekår.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
-      <article class="minister-card" data-minister-role="utdanning"><h3>Utdanningsminister</h3><p>Skole, praktisk og teoretisk opplæring, læringsmiljø og livslang læring.</p><p><strong>Ønsket fagbakgrunn:</strong> Pedagogikk, skoleledelse, yrkesopplæring eller utdanningsforskning.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
-      <article class="minister-card" data-minister-role="kultur"><h3>Kulturminister</h3><p>Kunst, språk, kulturarv, frie uttrykk og tilgjengelige kulturarenaer.</p><p><strong>Ønsket fagbakgrunn:</strong> Kulturarbeid, kunstnerisk praksis, språk eller institusjonsledelse.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
-      <article class="minister-card" data-minister-role="forskning"><h3>Forskningsminister</h3><p>Forskningsvilkår, faglig uavhengighet, åpen kunnskap og langsiktige forskningsprioriteringer.</p><p><strong>Ønsket fagbakgrunn:</strong> Forskning, forskningsledelse og vitenskapelig metode.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
-      <article class="minister-card" data-minister-role="teknologi"><h3>Teknologiminister</h3><p>Digital infrastruktur, kunstig intelligens, personvern og informasjonssikkerhet.</p><p><strong>Ønsket fagbakgrunn:</strong> Teknologiutvikling, sikkerhet, digital forvaltning eller teknologietikk.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="helse"><h3>Helseminister</h3><p>Behandling, omsorg, helsetjenestenes kapasitet og pasientrettigheter.</p><p><strong>Ønsket fagbakgrunn:</strong> Sykepleie, medisin, helsefagarbeid, pasientarbeid, helseledelse eller forskning.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="folkehelse"><h3>Folkehelseminister</h3><p>Forebygging, levekår, sosial deltakelse og reduksjon av helseforskjeller.</p><p><strong>Ønsket fagbakgrunn:</strong> Forebygging, psykisk helse, idrett, fellesskap, frivillighet eller kunnskap om levekår.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="utdanning"><h3>Utdanningsminister</h3><p>Skole, praktisk og teoretisk opplæring, læringsmiljø og livslang læring.</p><p><strong>Ønsket fagbakgrunn:</strong> Lærere, fagarbeidere, instruktører, praktisk opplæring, pedagogikk eller utdanningsforskning.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="kultur"><h3>Kulturminister</h3><p>Kunst, språk, kulturarv, frie uttrykk og tilgjengelige kulturarenaer.</p><p><strong>Ønsket fagbakgrunn:</strong> Kunstnere, forfattere, musikere, scenekunstnere, kulturformidlere, språk eller kulturledelse.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="forskning"><h3>Forskningsminister</h3><p>Forskningsvilkår, faglig uavhengighet, åpen kunnskap og langsiktige forskningsprioriteringer.</p><p><strong>Ønsket fagbakgrunn:</strong> Forskning, oppfinnelser, vitenskapelig metode, forskningsledelse eller kunnskapsformidling.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="teknologi"><h3>Teknologiminister</h3><p>Digital infrastruktur, kunstig intelligens, personvern og informasjonssikkerhet.</p><p><strong>Ønsket fagbakgrunn:</strong> Utviklere, ingeniører, teknologigründere, teknologietikk, sikkerhet eller digital forvaltning.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
     </div>
   </section>
   <section class="minister-group" id="omraade-3" aria-labelledby="omraade-3-t">
     <h2 id="omraade-3-t">Natur og samfunn</h2>
     <div class="minister-grid">
-      <article class="minister-card" data-minister-role="natur"><h3>Naturminister</h3><p>Naturvern, biologisk mangfold, økosystemer og økologiske rammer for samfunnsutvikling.</p><p><strong>Ønsket fagbakgrunn:</strong> Økologi, naturforvaltning, miljøforskning eller arealforvaltning.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
-      <article class="minister-card" data-minister-role="energi"><h3>Energiminister</h3><p>Energiforsyning, kraftsystemer, ressursbruk og langsiktig energiberedskap.</p><p><strong>Ønsket fagbakgrunn:</strong> Energisystemer, kraftøkonomi, ingeniørfag eller energiplanlegging.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
-      <article class="minister-card" data-minister-role="byutvikling"><h3>Byutviklingsminister</h3><p>Arealplanlegging, bosettingsmønstre, tilgjengelige byrom og lokalsamfunn.</p><p><strong>Ønsket fagbakgrunn:</strong> Byplanlegging, landskapsarkitektur, geografi eller samfunnsplanlegging.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
-      <article class="minister-card" data-minister-role="samferdsel"><h3>Samferdselsminister</h3><p>Kollektivtransport, gange, sykkel, vareflyt og sammenhengende transportinfrastruktur.</p><p><strong>Ønsket fagbakgrunn:</strong> Transportplanlegging, logistikk, infrastruktur eller mobilitet.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="natur"><h3>Naturminister</h3><p>Naturvern, biologisk mangfold, økosystemer og økologiske rammer for samfunnsutvikling.</p><p><strong>Ønsket fagbakgrunn:</strong> Naturvernarbeid, praktisk naturforvaltning, jordbruk, restaurering, økologi eller miljøforskning.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="energi"><h3>Energiminister</h3><p>Energiforsyning, kraftsystemer, ressursbruk og langsiktig energiberedskap.</p><p><strong>Ønsket fagbakgrunn:</strong> Ingeniørfag, energimontører, kraftdrift, energisystemer, kraftøkonomi eller energiplanlegging.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="byutvikling"><h3>Byutviklingsminister</h3><p>Arealplanlegging, bosettingsmønstre, tilgjengelige byrom og lokalsamfunn.</p><p><strong>Ønsket fagbakgrunn:</strong> Byggfag, arkitektur, landskapsarkitektur, lokalsamfunnsarbeid eller samfunnsplanlegging.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="samferdsel"><h3>Samferdselsminister</h3><p>Kollektivtransport, gange, sykkel, vareflyt og sammenhengende transportinfrastruktur.</p><p><strong>Ønsket fagbakgrunn:</strong> Transportdrift, kollektivtransport, yrkessjåfører, logistikk, infrastruktur eller mobilitetsplanlegging.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
     </div>
   </section>
   <section class="minister-group" id="omraade-4" aria-labelledby="omraade-4-t">
     <h2 id="omraade-4-t">Demokrati og sikkerhet</h2>
     <div class="minister-grid">
-      <article class="minister-card" data-minister-role="demokrati"><h3>Demokratiminister</h3><p>Medvirkning, åpen forvaltning, innsyn og demokratisk kontroll med offentlige beslutninger.</p><p><strong>Ønsket fagbakgrunn:</strong> Statsvitenskap, forvaltningskunnskap, organisasjonsliv eller demokratisk medvirkning.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
-      <article class="minister-card" data-minister-role="justis"><h3>Justisminister</h3><p>Rettssikkerhet, rettsvesen, kriminalitetsforebygging og sivil beredskap.</p><p><strong>Ønsket fagbakgrunn:</strong> Juss, rettssikkerhet, offentlig forvaltning eller beredskapsarbeid.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
-      <article class="minister-card" data-minister-role="utenriks-sikkerhet"><h3>Utenriks- og sikkerhetsminister</h3><p>Diplomati, internasjonalt samarbeid, forsvars- og sikkerhetspolitikk.</p><p><strong>Ønsket fagbakgrunn:</strong> Internasjonale relasjoner, diplomati, forsvar eller sikkerhetsfag.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="demokrati"><h3>Demokratiminister</h3><p>Medvirkning, åpen forvaltning, innsyn og demokratisk kontroll med offentlige beslutninger.</p><p><strong>Ønsket fagbakgrunn:</strong> Foreningsliv, lokaldemokrati, medvirkning, journalistikk, statsvitenskap eller offentlig forvaltning.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="justis"><h3>Justisminister</h3><p>Rettssikkerhet, rettsvesen, kriminalitetsforebygging og sivil beredskap.</p><p><strong>Ønsket fagbakgrunn:</strong> Juss, rettshjelp, kriminalitetsforebygging, kriminalomsorg, beredskap eller rettssikkerhetsarbeid.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
+      <article class="minister-card" data-minister-role="utenriks-sikkerhet"><h3>Utenriks- og sikkerhetsminister</h3><p>Diplomati, internasjonalt samarbeid, forsvars- og sikkerhetspolitikk.</p><p><strong>Ønsket fagbakgrunn:</strong> Diplomati, internasjonalt samarbeid, humanitært arbeid, forsvar, fredsarbeid eller sikkerhetsfag.</p><p class="minister-status">Kandidatstatus ikke lastet</p></article>
     </div>
   </section>
   <section id="kandidater" class="minister-group" aria-labelledby="kandidater-t">
