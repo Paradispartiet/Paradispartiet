@@ -73,6 +73,20 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.locator('#clear').click();assert.equal(await page.locator('#complete').textContent(),'0 / 5');
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'transition overflow '+engine+' '+width);
    assert.deepEqual(errors,[]);
+   await page.locator('a[href="paradis-reality.html"]').click();await page.waitForURL('**/paradis-reality.html');
+   await page.waitForFunction(()=>document.querySelector('#national-count').textContent==='33');
+   assert.equal(await page.locator('#local-count').textContent(),'0 / 4');
+   await page.locator('#housing-available').fill('100000');
+   await page.locator('#housing-period').fill('Testår, testområde');
+   await page.locator('#housing-source').fill('Syntetisk test');
+   await page.locator('#housing-comparable').check();
+   assert.equal(await page.locator('#local-count').textContent(),'1 / 4');
+   assert.equal(digits(await page.locator('#housing-gap').textContent()),20000);
+   await page.reload();await page.waitForFunction(()=>document.querySelector('#local-count').textContent==='1 / 4');
+   await page.locator('#category').selectOption('Energi');assert.equal(await page.locator('#national-grid article').count(),5);
+   await page.locator('#clear-local').click();assert.equal(await page.locator('#local-count').textContent(),'0 / 4');
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'reality overflow '+engine+' '+width);
+   assert.deepEqual(errors,[]);
    await page.close();console.log('PASS simulator',engine,width,height);
   }
  }finally{await browser.close();}

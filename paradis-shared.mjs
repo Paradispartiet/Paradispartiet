@@ -9,12 +9,13 @@ const sectorIds=sectors.map(([id])=>id);
 const ecoKeys=fields.map(([key])=>key);
 const trKeys=[...moneyFields.map(([key])=>key),'hoursAvailable','hoursRequired'];
 const note=x=>typeof x==='string'?x.slice(0,2000):'';
-export function emptyScope(){return {economy:Object.fromEntries(sectorIds.map(id=>[id,{}])),economyNotes:{},transition:Array.from({length:10},()=>({})),duration:5};}
+export function emptyScope(){return {economy:Object.fromEntries(sectorIds.map(id=>[id,{}])),economyNotes:{},transition:Array.from({length:10},()=>({})),duration:5,reality:{}};}
 export function cleanScope(x){
  const out=emptyScope();
  if(!record(x))return out;
  for(const id of sectorIds){out.economy[id]=raw(x.economy?.[id],ecoKeys);const n=note(x.economyNotes?.[id]);if(n)out.economyNotes[id]=n;}
  if(Array.isArray(x.transition))for(let i=0;i<10;i++){const row=x.transition[i];out.transition[i]={...raw(row,trKeys),protection:row?.protection===true,notes:note(row?.notes)};}
+ for(const id of ['housing','food','energy','work']){const row=x.reality?.[id];if(record(row))out.reality[id]={...raw(row,['available','need','period']),source:note(row.source),comparable:row.comparable===true};}
  if(Number.isInteger(x.duration)&&x.duration>=1&&x.duration<=10)out.duration=x.duration;
  return out;
 }
