@@ -70,3 +70,5 @@ jobs:
           sleep 2
       - name: Kontroller regjering på mobil, iPad og desktop
         run: node tools/check-regjering-browser.mjs
+      - name: Kontroller simulator på mobil, iPad og desktop
+        run: node tools/check-paradis-simulator-browser.mjs
