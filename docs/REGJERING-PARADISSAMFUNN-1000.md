@@ -96,9 +96,13 @@ Bruk felles kostnads-ID og ressurs-ID for tverrsektorielle leveranser slik at fo
 
 Dette scenarioet har ingen bestemt geografisk plassering. Før valg av område: kartlegg faktisk husholdnings- og tjenestestruktur, lokale og regionale ressurser, rettslig ansvar, eksisterende ytelser og berørte aktørers medvirkning. Utarbeid sammenlignbare alternativer, herunder videreføring av dagens ordninger. Start med avgrensede frivillige leveranser der tjenestekvalitet og rettigheter kan beskyttes, ikke full omlegging for alle 1 000 innbyggere samtidig. Mål før og etter med uavhengig evaluering. Før utvidelse må leveranse, finansiering, arbeidskapasitet, natur og sikkerhet dokumenteres. Ingen nye partivedtak, tidsfrister, partneravtaler eller finansieringsløfter.
 
+## 7. Oppgavebasert nullmåling
+
+[Oppgaveregisteret](REGJERING-OPPGAVEREGISTER-1000.json) inneholder 49 kartleggingskategorier i 9 grupper. [Beregningsregler og nullmålingsmetode](REGJERING-OPPGAVEREGISTER-1000.md) beskriver volumbasert arbeid, bemanningsdekning, regional leveranse, kompetanse og konsolidering. Alle faktiske lokale tall er fortsatt ukjente; regneeksemplene er ikke innført som observerte verdier.
+
 ## Status
 
-Samlet fysisk behovsregnskap, arbeidsstresstest, økonomisk ramme og avhengighetsmatrise er utarbeidet. Alle faktiske lokale kapasitets- og budsjettverdier er ukjente. Neste leveranse er en konkret lokal nullmålingsmal og oppgavebasert arbeids- og kostnadsregnskap, med eksplisitt skille mellom rettighetsparameter, scenario og observert verdi.
+Samlet fysisk behovsregnskap, arbeidsstresstest, økonomisk ramme og avhengighetsmatrise er utarbeidet. Alle faktiske lokale kapasitets- og budsjettverdier er ukjente. Lokal nullmålingsmal og oppgaveregister er opprettet. Neste leveranse er faktiske data per oppgave og en avstemt sammenligning av gjennomføringsalternativer.
 
 ## Grunnlagsdokumenter
 
