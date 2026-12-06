@@ -141,6 +141,16 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.locator('#op-day').selectOption('3');assert.ok((await page.locator('#op-detail').textContent()).includes('Udekket matenergi'));
    await page.locator('#op-reset').click();assert.equal(await page.locator('#op-food-days').textContent(),'–');
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'operation overflow '+engine+' '+width);assert.deepEqual(errors,[]);
+   await page.locator('a[href="paradis-market.html"]').click();await page.waitForURL('**/paradis-market.html');
+   await page.waitForFunction(()=>document.querySelector('#market-status').textContent.includes('kan ikke beregnes'));
+   const marketRows={basic:{basicWages:'10',basicPurchases:'20',basicImports:'5'},public:{otherWages:'0',otherPurchases:'0',otherImports:'0',transfers:'3'},free:{wages:'30',profits:'0',consumption:'40',householdImports:'1',firmImports:'12',exports:'8'},external:{householdTax:'6',firmTax:'4',externalPublicRevenue:'0',externalHouseholdRevenue:'0'},time:{available:'600',basicService:'200',otherPublic:'50',freeWork:'250',care:'50',learning:'20',basicNeed:'240'}};
+   for(const [id,values] of Object.entries(marketRows)){await page.locator('#market-section').selectOption(id);for(const [k,v] of Object.entries(values))await page.locator('#market-'+k).fill(v);await page.locator('#market-source').fill('Syntetisk test');}
+   await page.locator('#market-boundary').fill('Test');await page.locator('#market-confirmed').check();
+   assert.equal(await page.locator('#market-basic').textContent(),'35 mill. kr');assert.equal(await page.locator('#market-gap').textContent(),'28 mill. kr');assert.equal(await page.locator('#market-closure').textContent(),'0 mill. kr');
+   await page.locator('#market-available').fill('500');assert.ok((await page.locator('#market-problems').textContent()).includes('overstiger'));
+   await page.reload();await page.waitForFunction(()=>document.querySelector('#market-basic').textContent==='35 mill. kr');
+   await page.locator('#market-reset').click();assert.equal(await page.locator('#market-basic').textContent(),'–');
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'market overflow '+engine+' '+width);assert.deepEqual(errors,[]);
    await page.close();console.log('PASS simulator',engine,width,height);
   }
  }finally{await browser.close();}

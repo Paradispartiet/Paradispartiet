@@ -9,7 +9,7 @@ const sectorIds=sectors.map(([id])=>id);
 const ecoKeys=fields.map(([key])=>key);
 const trKeys=[...moneyFields.map(([key])=>key),'hoursAvailable','hoursRequired'];
 const note=x=>typeof x==='string'?x.slice(0,2000):'';
-export function emptyScope(){return {economy:Object.fromEntries(sectorIds.map(id=>[id,{}])),economyNotes:{},transition:Array.from({length:10},()=>({})),duration:5,reality:{},build:{},delivery:{projects:{},caps:{}},operation:{rows:{}}};}
+export function emptyScope(){return {economy:Object.fromEntries(sectorIds.map(id=>[id,{}])),economyNotes:{},transition:Array.from({length:10},()=>({})),duration:5,reality:{},build:{},delivery:{projects:{},caps:{}},operation:{rows:{}},market:{money:{},time:{}}};}
 export function cleanScope(x){
  const out=emptyScope();
  if(!record(x))return out;
@@ -19,6 +19,7 @@ export function cleanScope(x){
  for(const id of ['housing','food','energy','water','education','health','community']){const row=x.build?.[id];if(record(row))out.build[id]={...raw(row,['need','existing','loss','period',...['reuse','rehab','convert','build'].flatMap(k=>[k+'Qty',k+'Cost',k+'Hours',k+'Material'])]),source:note(row.source),comparable:row.comparable===true};}
  if(record(x.delivery)){out.delivery.caps=raw(x.delivery.caps,['cost','material','construction','technical','other']);out.delivery.boundary=note(x.delivery.boundary);out.delivery.confirmed=x.delivery.confirmed===true;for(const id of ['housing','food','energy','water','education','health','community']){const row=x.delivery.projects?.[id];if(record(row))out.delivery.projects[id]={...raw(row,['duration','construction','technical','other']),source:note(row.source),dependencies:Array.isArray(row.dependencies)?row.dependencies.filter(d=>['housing','food','energy','water','education','health','community'].includes(d)).slice(0,7):[]};}}
  if(record(x.operation)){out.operation.boundary=note(x.operation.boundary);out.operation.confirmed=x.operation.confirmed===true;if(record(x.operation.shock))out.operation.shock=raw(x.operation.shock,['start','duration','imports','absence','demand']);for(const id of ['food','energy','health','technical','other','finance']){const row=x.operation.rows?.[id];if(record(row))out.operation.rows[id]={...raw(row,['production','imports','loss','initial','capacity','reserveDays','available','required','maintenance','basic','other','tax','revenue']),source:note(row.source)};}}
+ if(record(x.market)){out.market.money=raw(x.market.money,['basicWages','basicPurchases','basicImports','otherWages','otherPurchases','otherImports','transfers','wages','profits','consumption','householdImports','firmImports','exports','householdTax','firmTax','externalPublicRevenue','externalHouseholdRevenue']);out.market.time=raw(x.market.time,['available','basicService','otherPublic','freeWork','care','learning','basicNeed']);for(const k of ['boundary','moneySource','timeSource'])out.market[k]=note(x.market[k]);out.market.confirmed=x.market.confirmed===true;out.market.compareOperation=x.market.compareOperation===true;}
  if(Number.isInteger(x.duration)&&x.duration>=1&&x.duration<=10)out.duration=x.duration;
  return out;
 }
