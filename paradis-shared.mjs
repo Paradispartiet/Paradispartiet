@@ -29,7 +29,9 @@ export function cleanState(x){
  scenario(input);
  const scopes={};
  if(record(x.scopes))for(const [k,v] of Object.entries(x.scopes)){const n=Number(k);if(Number.isInteger(n)&&n>=100&&n<=10000&&String(n)===k)scopes[k]=cleanScope(v);}
- return {version:4,input,scopes};
+ const reference=x.labReference;let labReference=null;
+ if(record(reference)){try{const saved=Object.fromEntries(Object.keys(defaults).map(k=>[k,reference.input?.[k]]));scenario(saved);labReference={input:saved,scope:cleanScope(reference.scope)};}catch{}}
+ return {version:4,input,scopes,labReference};
 }
 export function openScenarioStore(storage){
  let state={version:4,input:{...defaults},scopes:{}};

@@ -151,6 +151,14 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.reload();await page.waitForFunction(()=>document.querySelector('#market-basic').textContent==='35 mill. kr');
    await page.locator('#market-reset').click();assert.equal(await page.locator('#market-basic').textContent(),'–');
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'market overflow '+engine+' '+width);assert.deepEqual(errors,[]);
+   await page.locator('a[href="paradis-lab.html"]').click();await page.waitForURL('**/paradis-lab.html');
+   await page.waitForFunction(()=>document.querySelectorAll('#lab-checks article').length===9);
+   await page.locator('#lab-save').click();assert.ok((await page.locator('#lab-reference').textContent()).includes('Referanse lagret'));
+   await page.locator('#lab-population').selectOption('1000');assert.equal(await number('lab-pop'),1000);
+   assert.ok((await page.locator('#lab-reference').textContent()).replace(/\s/g,'').includes('2000innbyggere'));
+   await page.reload();await page.waitForFunction(()=>document.querySelector('#lab-reference').textContent.includes('Referanse lagret'));
+   await page.locator('#lab-clear').click();assert.equal(await page.locator('#lab-reference').textContent(),'Ingen referanse lagret.');
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'lab overflow '+engine+' '+width);assert.deepEqual(errors,[]);
    await page.close();console.log('PASS simulator',engine,width,height);
   }
  }finally{await browser.close();}
