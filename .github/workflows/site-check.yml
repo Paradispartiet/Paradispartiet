@@ -33,6 +33,8 @@ jobs:
         run: node tests/paradis-build.test.mjs
       - name: Kontroller gjennomføringsmotorens avhengigheter og kapasitet
         run: node tests/paradis-delivery.test.mjs
+      - name: Kontroller driftssimulatorens forsyning og vedlikehold
+        run: node tests/paradis-operation.test.mjs
 
   illustration-browser:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'design/illustrasj')
