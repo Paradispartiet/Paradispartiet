@@ -15,4 +15,10 @@ assert.equal(calculateOperation(defaults,{...plan,rows:{...plan.rows,food:{...pl
 assert.equal(calculateOperation(defaults,{...plan,shock:{...shockDefaults,start:'365',duration:'2'}}).status,'invalid');
 assert.equal(calculateOperation(defaults,{...plan,shock:{...shockDefaults,absence:'101'}}).status,'invalid');
 const scope=emptyScope();scope.operation=stress;assert.equal(cleanScope(scope).operation.rows.food.imports,'2450000');assert.equal(cleanScope(scope).operation.shock.duration,'3');
-console.log('24 driftskontroller bestått');
+const mass=calculateOperation(defaults,{...plan,rows:{...plan.rows,food:{...plan.rows.food,production:'100000',loss:'5'}}});
+const totalGross=(2450000+100000)*365;
+assert.ok(Math.abs(4900000+totalGross-mass.summary.foodLoss-mass.summary.overflow-mass.days.reduce((s,d)=>s+d.foodServed,0)-mass.summary.finalStock)<1e-4);
+assert.equal(calculateOperation(defaults,{...plan,rows:{...plan.rows,finance:{...plan.rows.finance,tax:'0'}}}).summary.publicGap,102200);
+assert.equal(calculateOperation(defaults,{...plan,shock:{...shockDefaults,start:'365',duration:'1',imports:'100'}}).days[364].stress,true);
+assert.equal(calculateOperation(defaults,{...plan,shock:{...shockDefaults,start:'365',duration:'1',imports:'100'}}).days[363].stress,false);
+console.log('28 driftskontroller bestått');
