@@ -37,6 +37,8 @@ jobs:
         run: node tests/paradis-operation.test.mjs
       - name: Kontroller markedssimulatorens penge- og timeregnskap
         run: node tests/paradis-market.test.mjs
+      - name: Kontroller samfunnslaboratoriets samlede scenariooversikt
+        run: node tests/paradis-lab.test.mjs
 
   illustration-browser:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'design/illustrasj')
