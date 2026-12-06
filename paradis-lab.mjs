@@ -25,11 +25,11 @@ export function assessLab(input,scope){
  const buildGaps=build.detail.filter(x=>x.gap!==null&&x.gap>eps).length;
  const op=operation.summary;
  const opGap=op&&[op.foodGap,op.energyGap,op.ordinaryGap,op.maintenanceBacklog,op.reserveDaysBelow,op.publicGap].some(x=>x>eps);
- const marketGap=market.money&&market.time&&(market.money.publicGap>0||market.time.overallocated||market.time.directGap>eps||market.comparison&&Object.values(market.comparison).some(x=>Math.abs(x)>eps));
+ const marketGap=(market.money?.publicGap??0)>0||market.time?.overallocated||(market.time?.directGap??0)>eps||market.comparison&&Object.values(market.comparison).some(x=>Math.abs(x)>eps);
  const checks=[
  {id:'society',version:'V1',name:'Samfunn',href:'paradis-simulator.html',status:'reference',detail:'Ressursbehov er scenario, ikke målt kapasitet.'},
  {id:'economy',version:'V2',name:'Økonomi',href:'paradis-economy.html',status:!economy.totals?'unknown':economy.totals.yearGap>0?'gap':'calculated',detail:economy.complete+' / '+sectors.length+' sektorer utfylt.'},
- {id:'transition',version:'V3',name:'Overgang',href:'paradis-transition.html',status:!transition.totals?'unknown':!transition.readiness||transition.totals.cumulativeCashGap>0||transition.detail.some(y=>y.cashGap>0)?'gap':'calculated',detail:transition.complete+' / '+scope.duration+' år med gyldige økonomifelter; rettigheter og kapasitet må også avklares.'},
+ {id:'transition',version:'V3',name:'Overgang',href:'paradis-transition.html',status:transition.detail.some(y=>y.debtError||y.cashGap>0||y.labor?.margin<0)?'gap':!transition.totals?'unknown':!transition.readiness||transition.totals.cumulativeCashGap>0?'gap':'calculated',detail:transition.complete+' / '+scope.duration+' år med gyldige økonomifelter; rettigheter og kapasitet må også avklares.'},
  {id:'shared',version:'V4',name:'Felles motor',href:'paradis-simulator.html',status:'reference',detail:'Felles parametere og lokal øktlagring. Budsjett skaleres ikke automatisk.'},
  {id:'reality',version:'V5',name:'Virkelighetsmodell',href:'paradis-reality.html',status:gaps?'gap':reality.some(x=>x.gap===null)?'unknown':'calculated',detail:reality.filter(x=>x.gap!==null).length+' / '+reality.length+' lokale regnskap med underlag; '+gaps+' positive gap. '+national.length+' nasjonale referanser.'},
  {id:'build',version:'V6',name:'Bygging',href:'paradis-build.html',status:buildGaps?'gap':build.ready!==areas.length||!build.commonBoundary||[build.cost,build.hours,build.material].some(x=>x===null)?'unknown':'calculated',detail:build.ready+' / '+areas.length+' kapasitetsregnskap; '+buildGaps+' positive gap.'},

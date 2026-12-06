@@ -20,4 +20,7 @@ assert.equal(cleanState({...saved,labReference:{input:{population:0}}}).labRefer
 assert.equal(cleanState({version:4,input:defaults,scopes:{}}).labReference,null);
 const mem=new Map(),storage={getItem:k=>mem.get(k)??null,setItem:(k,v)=>mem.set(k,v)};
 const store=openScenarioStore(storage);store.state.labReference=ref;assert.equal(store.save(),true);assert.equal(openScenarioStore(storage).state.labReference.input.population,1000);
-console.log('21 laboratoriekontroller bestått');
+const incomplete=emptyScope();incomplete.market={boundary:'test',moneySource:'test',timeSource:'test',confirmed:true,money:{},time:{available:'100',basicService:'20',otherPublic:'0',freeWork:'10',care:'0',learning:'0',basicNeed:'50'}};
+assert.equal(assessLab(defaults,incomplete).checks.find(c=>c.id==='market').status,'gap');
+assert.equal(assessLab(defaults,incomplete).market.money,null);
+console.log('23 laboratoriekontroller bestått');
