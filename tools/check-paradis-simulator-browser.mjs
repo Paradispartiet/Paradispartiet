@@ -129,6 +129,18 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.ok((await page.locator('#delivery-problems').textContent()).includes('Sirkulære'));
    await page.locator('#delivery-reset').click();
    assert.deepEqual(errors,[]);
+   await page.locator('a[href="paradis-operation.html"]').click();await page.waitForURL('**/paradis-operation.html');
+   await page.waitForFunction(()=>document.querySelector('#op-status').textContent.includes('Ingen samlet'));
+   const rows={food:{production:'0',imports:'4900000',loss:'0',initial:'9800000',capacity:'9800000',reserveDays:'2'},energy:{production:'0',imports:'20000'},health:{available:'10',required:'8',maintenance:'2'},technical:{available:'10',required:'8',maintenance:'2'},other:{available:'10',required:'8',maintenance:'2'},finance:{basic:'100',other:'200',maintenance:'30',tax:'250',revenue:'50'}};
+   for(const [id,values] of Object.entries(rows)){await page.locator('#op-section').selectOption(id);for(const [k,v] of Object.entries(values))await page.locator('#op-'+k).fill(v);await page.locator('#op-source').fill('Syntetisk test');}
+   await page.locator('#op-boundary').fill('Test');await page.locator('#op-confirmed').check();
+   assert.equal(await page.locator('#op-food-days').textContent(),'0');
+   await page.locator('#shock-duration').fill('3');await page.locator('#shock-imports').fill('100');await page.locator('#shock-absence').fill('50');
+   assert.equal(await page.locator('#op-food-days').textContent(),'1');assert.equal(await page.locator('#op-energy-days').textContent(),'3');assert.equal(await page.locator('#op-hours').textContent(),'27 t');assert.equal(await page.locator('#op-backlog').textContent(),'18 t');
+   await page.reload();await page.waitForFunction(()=>document.querySelector('#op-food-days').textContent==='1');
+   await page.locator('#op-day').selectOption('3');assert.ok((await page.locator('#op-detail').textContent()).includes('Udekket matenergi'));
+   await page.locator('#op-reset').click();assert.equal(await page.locator('#op-food-days').textContent(),'–');
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'operation overflow '+engine+' '+width);assert.deepEqual(errors,[]);
    await page.close();console.log('PASS simulator',engine,width,height);
   }
  }finally{await browser.close();}
