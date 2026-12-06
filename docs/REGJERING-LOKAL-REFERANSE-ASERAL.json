@@ -244,6 +244,155 @@
       "geography": "4224 Åseral",
       "checked": "2026-12-06",
       "note": "Publisert avrundet indikator."
+    },
+    {
+      "id": "A17",
+      "sector": "bolig",
+      "indicator": "Samlet registrert boligbestand",
+      "value": 512,
+      "unit": "boliger",
+      "period": "2026",
+      "source": "https://www.ssb.no/kommuneareal/aseral",
+      "status": "publisert statistikk",
+      "note": "Bebodde og ubebodde boliger; ikke tilgjengelig bruksareal.",
+      "geography": "4224 Åseral",
+      "checked": "2026-12-06",
+      "table": "06265",
+      "tableUrl": "https://www.ssb.no/statbank/table/06265"
+    },
+    {
+      "id": "A18",
+      "sector": "bolig",
+      "indicator": "Nye boliger",
+      "value": 7,
+      "unit": "boliger",
+      "period": "2025",
+      "source": "https://www.ssb.no/kommuneareal/aseral",
+      "status": "publisert statistikk",
+      "note": "Ikke netto endring i beholdningen; avgang ikke inkludert.",
+      "geography": "4224 Åseral",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "A19",
+      "sector": "areal",
+      "indicator": "Kommunens totale areal",
+      "value": 887.51,
+      "unit": "km²",
+      "period": "2026",
+      "source": "https://www.ssb.no/kommuneareal/aseral",
+      "status": "publisert statistikk",
+      "note": "Land og ferskvann, ikke byggbart areal.",
+      "geography": "4224 Åseral",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "A20",
+      "sector": "bolig",
+      "indicator": "Kommunalt disponerte boliger",
+      "value": 41,
+      "unit": "boliger",
+      "period": "2025",
+      "source": "https://www.ssb.no/statbank/table/12195",
+      "status": "publisert statistikk",
+      "note": "Delmengde av boligressursene; ikke tillegg til A17. Ledighet ukjent.",
+      "geography": "4224 Åseral",
+      "checked": "2026-12-06",
+      "table": "12195",
+      "tableUrl": "https://www.ssb.no/statbank/table/12195"
+    },
+    {
+      "id": "A21",
+      "sector": "bolig",
+      "indicator": "Kommunalt disponerte boliger tilgjengelige for rullestolbrukere",
+      "value": 76,
+      "unit": "prosent",
+      "period": "2025",
+      "source": "https://www.ssb.no/statbank/table/12195",
+      "status": "publisert statistikk",
+      "note": "Andel av kommunalt disponerte boliger; ikke universell utforming av hele bestanden.",
+      "geography": "4224 Åseral",
+      "checked": "2026-12-06",
+      "table": "12195",
+      "tableUrl": "https://www.ssb.no/statbank/table/12195"
+    },
+    {
+      "id": "A22",
+      "sector": "utdanning",
+      "indicator": "Elever ved Åseral barne- og ungdomsskule",
+      "value": 110,
+      "unit": "elever",
+      "period": "Måletidspunkt ikke angitt",
+      "source": "https://www.aseral.kommune.no/tenester/barnehage-og-skule/skule/om-skulen/",
+      "status": "kommunal opplysning",
+      "note": "Oppgitt elevtall på nettsiden, ikke godkjent maksimal kapasitet.",
+      "geography": "4224 Åseral",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "A23",
+      "sector": "utdanning",
+      "indicator": "Kommunale barnehager",
+      "value": 1,
+      "unit": "barnehager",
+      "period": "Måletidspunkt ikke angitt",
+      "source": "https://www.aseral.kommune.no/tenester/barnehage-og-skule/barnehage/om-barnehagen/",
+      "status": "kommunal opplysning",
+      "note": "Antall institusjoner, ikke plasser.",
+      "geography": "4224 Åseral",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "A24",
+      "sector": "utdanning",
+      "indicator": "Avdelinger i Åseral barnehage",
+      "value": 3,
+      "unit": "avdelinger",
+      "period": "Måletidspunkt ikke angitt",
+      "source": "https://www.aseral.kommune.no/tenester/barnehage-og-skule/barnehage/om-barnehagen/",
+      "status": "kommunal opplysning",
+      "note": "Ikke antall barn eller bemanning.",
+      "geography": "4224 Åseral",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "A25",
+      "sector": "helse",
+      "indicator": "Omsorgsboliger ved Åseralsheimen",
+      "value": 13,
+      "unit": "boliger",
+      "period": "Måletidspunkt ikke angitt",
+      "source": "https://www.aseral.kommune.no/tenester/helse-og-omsorg/aseralsheimen-og-butilbod/omsorgsbustad/",
+      "status": "kommunal opplysning",
+      "note": "Ikke sykehjemssenger eller ledige plasser; mulig overlapp med A20.",
+      "geography": "4224 Åseral",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "A26",
+      "sector": "helse",
+      "indicator": "Omsorgsboliger i skjermet avdeling Parken",
+      "value": 5,
+      "unit": "boliger",
+      "period": "Måletidspunkt ikke angitt",
+      "source": "https://www.aseral.kommune.no/tenester/helse-og-omsorg/aseralsheimen-og-butilbod/omsorgsbustad/",
+      "status": "kommunal opplysning",
+      "note": "Delmengde av A25, ikke tillegg.",
+      "geography": "4224 Åseral",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "A27",
+      "sector": "energi",
+      "indicator": "Øygard kraftverk, planlagt installert effekt",
+      "value": 18,
+      "unit": "MW",
+      "period": "Prosjektvedtak 26.02.2026",
+      "source": "https://www.aseral.kommune.no/aktuelt/informasjon-fra-a-energi-om-oppstart-av-arbeid-med-aseral-sor.4269.aspx",
+      "status": "planlagt prosjekt",
+      "note": "Ikke idriftsatt kapasitet; ikke boligdriftsenergi, årsproduksjon eller lokal leveringsrett.",
+      "geography": "4224 Åseral",
+      "checked": "2026-12-06"
     }
   ],
   "derived": {
@@ -278,6 +427,30 @@
         "weeks": 52,
         "days": 365
       }
+    },
+    "housingComposition": {
+      "value": 46,
+      "unit": "boliger",
+      "period": "2026",
+      "inputs": [
+        "A17",
+        "A04",
+        "A05"
+      ],
+      "formula": "A17-A04-A05",
+      "status": "avledet statistikk",
+      "note": "Øvrige boligtyper, inkludert eventuelt uoppgitt type; ikke ledige boliger."
+    },
+    "housingThreshold": {
+      "value": 105,
+      "unit": "m² per registrert bolig",
+      "inputs": [
+        "A01",
+        "A17"
+      ],
+      "formula": "A01*60/A17",
+      "status": "scenario",
+      "note": "Hypotetisk gjennomsnitt dersom alle registrerte boliger kunne inngå; ikke målt bruksareal eller rettighetsdekning."
     }
   },
   "localCapacity": {
@@ -285,5 +458,19 @@
     "food": null,
     "energy": null,
     "work": null
-  }
+  },
+  "infrastructure": [
+    {
+      "id": "I01",
+      "sector": "vann",
+      "name": "Kommunale vannverk og renseanlegg",
+      "source": "https://www.aseral.kommune.no/tenester/veg-vatn-og-renovasjon/vatn-og-avlop/kommunale-vassverk-og-reinseanlegg/",
+      "checked": "2026-12-06",
+      "status": "kommunal beskrivelse, eldre enn ett år",
+      "description": "Kommunen beskriver vann- og avløpsanlegg som betjener fastboende og større hyttefelt.",
+      "capacity": null,
+      "unit": "m³/døgn",
+      "missing": "Dimensjonert kapasitet, sesongbelastning, reserve, oppdatert vannkvalitet."
+    }
+  ]
 }

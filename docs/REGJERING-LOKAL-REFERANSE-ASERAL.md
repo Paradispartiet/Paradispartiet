@@ -38,3 +38,35 @@ Kildekontroll 6. desember 2026. Åseral (kommunenummer 4224) er valgt som analyt
 | Arbeid | Netto tilgjengelige timer og oppgavebasert behov, kompetanse og avgrensning | ukjent |
 
 Videre kildearbeid: full boligbestand og areal, aldersfordeling, KOSTRA tjenestevolum/årsverk, faktiske kommunale regnskaper og regionale avtaler, forsyningsdata og energi. Ingen automatisk overføring til V5, V6 eller V9. Registeret er et kildebelagt kontekstgrunnlag, ikke en komplett nullmåling. Se [1 000-personersscenarioet](REGJERING-PARADISSAMFUNN-1000.md) og [ressursregnskapets avstemmingsregler](REGJERING-RESSURSREGNSKAP.md).
+
+## Utvidelse R01.1 – eksisterende bolig- og tjenestestruktur
+
+Kontroll 6. desember 2026. De 16 første postene beholdes. Elleve nye poster fra SSB og kommunens nettsider; en framtidig kraftutbygging er særskilt merket planlagt. Kommunale tjenestesider uten måledato skal ikke tolkes som årstall 2026. Oppslagsdato er dokumentert separat.
+
+| ID | Indikator | Verdi | Enhet | Periode | Kilde |
+| --- | --- | ---: | --- | --- | --- |
+| A17 | Samlet registrert boligbestand | 512 | boliger | 2026 | [Kilde](https://www.ssb.no/kommuneareal/aseral) |
+| A18 | Nye boliger | 7 | boliger | 2025 | [Kilde](https://www.ssb.no/kommuneareal/aseral) |
+| A19 | Kommunens totale areal | 887,51 | km² | 2026 | [Kilde](https://www.ssb.no/kommuneareal/aseral) |
+| A20 | Kommunalt disponerte boliger | 41 | boliger | 2025 | [Kilde](https://www.ssb.no/statbank/table/12195) |
+| A21 | Kommunalt disponerte boliger tilgjengelige for rullestolbrukere | 76 | prosent | 2025 | [Kilde](https://www.ssb.no/statbank/table/12195) |
+| A22 | Elever ved Åseral barne- og ungdomsskule | 110 | elever | Måletidspunkt ikke angitt | [Kilde](https://www.aseral.kommune.no/tenester/barnehage-og-skule/skule/om-skulen/) |
+| A23 | Kommunale barnehager | 1 | barnehager | Måletidspunkt ikke angitt | [Kilde](https://www.aseral.kommune.no/tenester/barnehage-og-skule/barnehage/om-barnehagen/) |
+| A24 | Avdelinger i Åseral barnehage | 3 | avdelinger | Måletidspunkt ikke angitt | [Kilde](https://www.aseral.kommune.no/tenester/barnehage-og-skule/barnehage/om-barnehagen/) |
+| A25 | Omsorgsboliger ved Åseralsheimen | 13 | boliger | Måletidspunkt ikke angitt | [Kilde](https://www.aseral.kommune.no/tenester/helse-og-omsorg/aseralsheimen-og-butilbod/omsorgsbustad/) |
+| A26 | Omsorgsboliger i skjermet avdeling Parken | 5 | boliger | Måletidspunkt ikke angitt | [Kilde](https://www.aseral.kommune.no/tenester/helse-og-omsorg/aseralsheimen-og-butilbod/omsorgsbustad/) |
+| A27 | Øygard kraftverk, planlagt installert effekt | 18 | MW | Prosjektvedtak 26.02.2026 | [Kilde](https://www.aseral.kommune.no/aktuelt/informasjon-fra-a-energi-om-oppstart-av-arbeid-med-aseral-sor.4269.aspx) |
+
+### Bolig: fra delmengder til samlet bestand
+
+SSB oppgir 512 boliger i 2026. Med 462 eneboliger og fire leiligheter gjenstår 46 registrerte boliger i øvrige kategorier (eventuelt uoppgitt type). De 41 kommunalt disponerte boligene i 2025 og 13 omsorgsboligene på kommunens nettside kan overlappe med hverandre og med boligbestanden. De skal ikke adderes. SSBs arealprofil oppgir dessuten 2 329 fritidsboliger i 2025 fra fritidsbyggområdestatistikken; dette er en annen periode og kildeavgrensning enn A06, ikke en serie som her kan brukes til å beregne netto avgang.
+
+Rettighetsscenario 53 760 m² / 512 registrerte boliger = 105 m² per registrert bolig. Dette er bare en hypotetisk terskel for gjennomsnittet dersom alle boliger kunne inngå. Målt bruksareal, egnethet, beboere, disponering og rettighetsfordeling mangler. Ingen faktisk dekningsgrad kan beregnes.
+
+### Tjenester og infrastruktur
+
+Skolens oppgitte 110 elever dokumenterer bruk, ikke maksimal kapasitet. Barnehagens tre avdelinger er ikke en måling av ledige plasser. Fem skjermede omsorgsboliger inngår i de 13 ved Åseralsheimen. Faktiske årsverk, turnus, ventelister, tjenestebehov og regionalt ansvar gjenstår. [Kommunens vann- og avløpsbeskrivelse](https://www.aseral.kommune.no/tenester/veg-vatn-og-renovasjon/vatn-og-avlop/kommunale-vassverk-og-reinseanlegg/) bekrefter eksisterende anlegg, men siden er merket eldre enn ett år; kapasitet, prøveresultater og sesongbelastning må måles. Øygard kraftverks planlagte 18 MW er ikke eksisterende disponibel kapasitet. Effekt kan ikke direkte sammenlignes med årlig boligenergibehov.
+
+### Neste uttrekk
+
+SSB 06265: boligbestand etter bygningstype; SSBs boligstatistikk etter bruksareal; KOSTRA 12195: kommunale boliger; 13143: tilknytning til vannforsyning; 11789: avløpsindikatorer; kommunale tjeneste- og bemanningsdata. Hvert uttrekk må ha presis periode, kategori og kilde. Ingen av de fire V5-kapasitetene er oppdatert til en tallverdi.
