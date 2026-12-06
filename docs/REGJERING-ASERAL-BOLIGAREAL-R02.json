@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "geography": "4224 Åseral",
+  "period": "2026",
+  "source": {
+    "table": "06513",
+    "url": "https://www.ssb.no/statbank/table/06513/?rxid=073ef9f1-6f14-4422-b529-569d9f1a736c",
+    "updated": "2026-09-16",
+    "checked": "2026-12-06",
+    "selection": "Åseral, 2026, alle bygningstyper, bebodde og ubebodde boliger, bruksarealklasse",
+    "verification": "Publisert tabellutdrag indeksert av søketjeneste; rad og alle kolonneoverskrifter kontrollert. Direkte tabellvisning ga ikke lesbar tabell; ikke uavhengig API-uttrekk."
+  },
+  "classes": [
+    {
+      "id": "B01",
+      "label": "Under 30",
+      "count": 3,
+      "minimumAreaM2": 0,
+      "minimumContributionM2": 0
+    },
+    {
+      "id": "B02",
+      "label": "30–39",
+      "count": 1,
+      "minimumAreaM2": 30,
+      "minimumContributionM2": 30
+    },
+    {
+      "id": "B03",
+      "label": "40–49",
+      "count": 18,
+      "minimumAreaM2": 40,
+      "minimumContributionM2": 720
+    },
+    {
+      "id": "B04",
+      "label": "50–59",
+      "count": 11,
+      "minimumAreaM2": 50,
+      "minimumContributionM2": 550
+    },
+    {
+      "id": "B05",
+      "label": "60–79",
+      "count": 36,
+      "minimumAreaM2": 60,
+      "minimumContributionM2": 2160
+    },
+    {
+      "id": "B06",
+      "label": "80–99",
+      "count": 50,
+      "minimumAreaM2": 80,
+      "minimumContributionM2": 4000
+    },
+    {
+      "id": "B07",
+      "label": "100–119",
+      "count": 45,
+      "minimumAreaM2": 100,
+      "minimumContributionM2": 4500
+    },
+    {
+      "id": "B08",
+      "label": "120–139",
+      "count": 45,
+      "minimumAreaM2": 120,
+      "minimumContributionM2": 5400
+    },
+    {
+      "id": "B09",
+      "label": "140–159",
+      "count": 43,
+      "minimumAreaM2": 140,
+      "minimumContributionM2": 6020
+    },
+    {
+      "id": "B10",
+      "label": "160–199",
+      "count": 77,
+      "minimumAreaM2": 160,
+      "minimumContributionM2": 12320
+    },
+    {
+      "id": "B11",
+      "label": "200–249",
+      "count": 53,
+      "minimumAreaM2": 200,
+      "minimumContributionM2": 10600
+    },
+    {
+      "id": "B12",
+      "label": "250–299",
+      "count": 26,
+      "minimumAreaM2": 250,
+      "minimumContributionM2": 6500
+    },
+    {
+      "id": "B13",
+      "label": "300–349",
+      "count": 16,
+      "minimumAreaM2": 300,
+      "minimumContributionM2": 4800
+    },
+    {
+      "id": "B14",
+      "label": "350 eller større",
+      "count": 22,
+      "minimumAreaM2": 350,
+      "minimumContributionM2": 7700
+    },
+    {
+      "id": "B15",
+      "label": "Ukjent",
+      "count": 66,
+      "minimumAreaM2": null,
+      "minimumContributionM2": null
+    }
+  ],
+  "derived": {
+    "totalDwellings": 512,
+    "classifiedDwellings": 446,
+    "unclassifiedDwellings": 66,
+    "lowerBoundM2": 65300,
+    "lowerBoundFormula": "sum(count * minimumAreaM2) for known classes; unknown excluded",
+    "scenarioPopulation": 896,
+    "scenarioAreaM2": 53760,
+    "differenceM2": 11540,
+    "ratio": 1.2146577380952381,
+    "under60": 33,
+    "atLeast160": 194
+  },
+  "localAvailableHousingM2": null,
+  "notes": [
+    "Nedre grense for registrert bruksareal, ikke tilgjengelig boligrettighetsareal.",
+    "Bebodde og ubebodde boliger; ikke hytter som egne fritidsbygg.",
+    "Års- og kvartalstall har ulike referansetidspunkt.",
+    "Ingen automatisk import til V5/V6."
+  ]
+}
