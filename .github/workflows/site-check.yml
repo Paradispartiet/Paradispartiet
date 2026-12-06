@@ -17,6 +17,28 @@ jobs:
         run: node tools/check-site.mjs
       - name: Kontroller illustrasjonsfiler og sidemapping
         run: node tools/check-illustrations.mjs
+      - name: Kontroller Paradismodellens kapasitetsmotor
+        run: node tests/paradis-workforce.test.mjs
+      - name: Kontroller samfunnssimulatorens scenarioer
+        run: node tests/paradis-scenario.test.mjs
+      - name: Kontroller økonomisimulatorens avstemming
+        run: node tests/paradis-economy.test.mjs
+      - name: Kontroller overgangssimulatorens årsregnskap
+        run: node tests/paradis-transition.test.mjs
+      - name: Kontroller felles scenarioregister
+        run: node tests/paradis-shared.test.mjs
+      - name: Kontroller virkelighetsmodellens referanser og gap
+        run: node tests/paradis-reality.test.mjs
+      - name: Kontroller byggesimulatorens kapasitet og prosjektinnsats
+        run: node tests/paradis-build.test.mjs
+      - name: Kontroller gjennomføringsmotorens avhengigheter og kapasitet
+        run: node tests/paradis-delivery.test.mjs
+      - name: Kontroller driftssimulatorens forsyning og vedlikehold
+        run: node tests/paradis-operation.test.mjs
+      - name: Kontroller markedssimulatorens penge- og timeregnskap
+        run: node tests/paradis-market.test.mjs
+      - name: Kontroller samfunnslaboratoriets samlede scenariooversikt
+        run: node tests/paradis-lab.test.mjs
 
   illustration-browser:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'design/illustrasj')
@@ -66,3 +88,5 @@ jobs:
           sleep 2
       - name: Kontroller regjering på mobil, iPad og desktop
         run: node tools/check-regjering-browser.mjs
+      - name: Kontroller simulator på mobil, iPad og desktop
+        run: node tools/check-paradis-simulator-browser.mjs

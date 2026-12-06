@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {sectors,fields,calculateSector,calculateEconomy,parseMillions} from '../paradis-economy.mjs';
+const row={baseline:10e6,retained:8e6,newOps:4e6,transition:1e6,investment:5e6,revenueChange:-2e6,newRecurring:1e6,newCapital:2e6};
+const x=calculateSector(row);
+assert.equal(x.operatingChange,3e6);assert.equal(x.fundingBefore,5e6);assert.equal(x.annualGap,4e6);assert.equal(x.investmentGap,3e6);assert.equal(x.yearGap,7e6);assert.equal(x.steadyOperatingChange,2e6);
+assert.equal(calculateSector({...row,baseline:null}).complete,false);
+assert.equal(calculateSector({...row,newOps:-1}).complete,false);
+assert.equal(calculateSector({...row,newCapital:NaN}).complete,false);
+assert.equal(calculateSector({...row,investment:-1e6}).investmentGap,-3e6);
+assert.equal(calculateEconomy({health:row}).totals,null);
+const all=Object.fromEntries(sectors.map(([id])=>[id,row]));
+assert.equal(calculateEconomy(all).totals.yearGap,63e6);
+assert.equal(calculateEconomy({...all,health:{...row,newOps:null}}).totals,null);
+assert.equal(calculateSector(Object.fromEntries(fields.map(([key])=>[key,0]))).yearGap,0);
+assert.equal(parseMillions(''),null);assert.equal(parseMillions('0'),0);assert.equal(parseMillions('1,125'),1125000);assert.equal(parseMillions('-2.5'),-2500000);assert.ok(Number.isNaN(parseMillions('1e3')));assert.ok(Number.isNaN(parseMillions('1.1234')));
+console.log('20 økonomikontroller bestått');

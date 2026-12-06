@@ -1,0 +1,30 @@
+import {readFileSync} from 'node:fs';
+import {calculateWorkforce} from '../tools/paradis-workforce.mjs';
+function runTests(calculateWorkforce, actualRegister) {
+  const tests=[];
+  const check=(name,fn)=>{if(!fn())throw Error(name);tests.push(name);};
+  const makeTask=(id,hours,extra={})=>({id,accountingType:"serviceDelivery",deliveryScope:"lokal",calculationMethod:"measured",directHours:hours,additionalSupportHours:0,source:"syntetisk",period:"scenario-år",measurementBoundary:id,workComponentIds:[id],...extra});
+  const pool=(id,availableHours,eligibleTaskIds,scope="lokal")=>({id,availableHours,eligibleTaskIds,scope,source:"syntetisk",period:"scenario-år"});
+  const run=(tasks,pools,extra={})=>calculateWorkforce({rules:{aggregationAllowed:true},tasks},{basis:"scenario",period:"scenario-år",disjointPoolsVerified:true,netOfCreditsAndReserve:true,workBoundariesVerified:true,pools,...extra});
+  check("Faktisk tomt register gir ingen totalsum",()=>{const r=calculateWorkforce(actualRegister,null);return r.status==="incomplete"&&r.requiredHours===null;});
+  check("Volum og støtte",()=>run([makeTask("A",null,{calculationMethod:"volume",annualVolume:60,minutesPerUnit:30,additionalSupportHours:10})],[pool("P",40,["A"])]).requiredHours===40);
+  check("Dekning med to samtidige funksjoner",()=>run([makeTask("A",null,{calculationMethod:"coverage",coverageHours:2080,simultaneousStaff:2})],[pool("P",4160,["A"])]).status==="coveredInModel");
+  check("Regional andel brukes én gang",()=>run([makeTask("A",100,{deliveryScope:"regional",attributableShare:.25,additionalSupportHours:20})],[pool("P",30,["A"],"regional")]).requiredHours===30);
+  check("Felles kapasitet kan ikke telles to ganger",()=>{const r=run([makeTask("A",60),makeTask("B",60)],[pool("P",100,["A","B"])]);return r.uncoveredHours===20&&r.allocatedHours===100;});
+  check("Kompetansegap selv ved nok timer totalt",()=>{const r=run([makeTask("A",50),makeTask("B",50)],[pool("P",100,["A"])]);return r.uncoveredHours===50&&r.unusedHours===50;});
+  check("Flyt finner alternativ for flerkompetanse",()=>run([makeTask("A",50),makeTask("B",50)],[pool("fleks",50,["A","B"]),pool("bare-A",50,["A"])]).status==="coveredInModel");
+  check("Duplisert arbeidskomponent avvises",()=>run([makeTask("A",50),makeTask("B",50,{workComponentIds:["A"]})],[pool("P",100,["A","B"])]).status==="invalid");
+  check("Ukjent støtte blokkerer",()=>run([makeTask("A",50,{additionalSupportHours:null})],[pool("P",100,["A"])]).status==="incomplete");
+  check("Ukjent regional andel blokkerer",()=>run([makeTask("A",50,{deliveryScope:"regional"})],[pool("P",100,["A"],"regional")]).status==="incomplete");
+  check("Pulje-ID må være unik",()=>run([makeTask("A",50)],[pool("P",25,["A"]),pool("P",25,["A"])]).status==="invalid");
+  check("Krediterte timer holdes utenfor fagleveranse",()=>{const r=run([makeTask("A",50),makeTask("L",null,{accountingType:"creditedLearning",creditedHours:15})],[pool("P",50,["A"])]);return r.requiredHours===50&&r.creditedHours===15;});
+  check("Omsorg må klassifiseres",()=>run([makeTask("A",50,{accountingType:"careSeparateAssessment"})],[pool("P",50,["A"])]).status==="incomplete");
+  check("Uavstemt kapasitet blokkerer",()=>run([makeTask("A",50)],[pool("P",50,["A"])],{disjointPoolsVerified:false}).status==="incomplete");
+  check("Null er ulik faktisk null timer",()=>run([makeTask("A",0)],[pool("P",0,["A"])]).status==="coveredInModel");
+  check("Forskjellige leveransenivå kan ikke blandes",()=>run([makeTask("A",50,{deliveryScope:"regional",attributableShare:1})],[pool("P",50,["A"])]).status==="invalid");
+  return tests;
+}
+const register=JSON.parse(readFileSync(new URL('../docs/REGJERING-OPPGAVEREGISTER-1000.json',import.meta.url),'utf8'));
+const tests=runTests(calculateWorkforce,register);
+for(const name of tests)console.log('PASS '+name);
+console.log(tests.length+' tester bestått');
