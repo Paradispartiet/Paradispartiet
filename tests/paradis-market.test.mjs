@@ -19,4 +19,13 @@ s.market.time.learning='20';s.market.confirmed=false;assert.equal(calculateMarke
 s.market.confirmed=true;s.market.money.exports='0,125';assert.equal(calculateMarket(defaults,s).money.exports,125000);
 assert.equal(cleanScope(s).market.money.exports,'0,125');assert.equal(cleanScope(s).market.time.available,'500');
 assert.equal(calculateMarket({...defaults,population:2000},s).time.theoretical,806000);
-console.log('25 markedskontroller bestått');
+const source='syntetisk';
+s.operation={boundary:'test',confirmed:true,rows:{food:{production:'0',imports:'2450000',loss:'0',initial:'0',capacity:'0',reserveDays:'0',source},energy:{production:'0',imports:'10000',source},health:{available:'10',required:'8',maintenance:'2',source},technical:{available:'10',required:'8',maintenance:'2',source},other:{available:'10',required:'8',maintenance:'2',source},finance:{basic:'100',other:'200',maintenance:'30',tax:'250',revenue:'50',source}}};
+s.market.compareOperation=true;
+const compared=calculateMarket(defaults,s);
+assert.equal(compared.comparison.basicDifference,35000000-36500);
+assert.equal(compared.comparison.publicGapDifference,28000000-10950);
+s.operation.boundary='annet';assert.equal(calculateMarket(defaults,s).comparison,null);
+s.operation.boundary='test';s.market.compareOperation=false;assert.equal(calculateMarket(defaults,s).comparison,null);
+s.market.money.basicWages='10000001';assert.equal(calculateMarket(defaults,s).money,null);
+console.log('31 markedskontroller bestått');
