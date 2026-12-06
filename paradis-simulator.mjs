@@ -1,5 +1,6 @@
 import {scenario,defaults} from './paradis-scenario.mjs';
 import {shared,persist,showShared} from './paradis-shared-browser.mjs';
+import {activateScenario} from './paradis-shared.mjs';
 import {calculateWorkforce} from './tools/paradis-workforce.mjs';
 const byId=id=>document.getElementById(id);
 const fmt=(n,d=0)=>n.toLocaleString('nb-NO',{maximumFractionDigits:d});
@@ -8,7 +9,8 @@ function draw(save=true){
   try{
     const input=Object.fromEntries(Object.keys(defaults).map(k=>[k,Number(byId(k).value)]));
     const x=scenario(input);
-    shared.input=input;if(save)persist();else showShared();
+    const firstVisit=!Object.prototype.hasOwnProperty.call(shared.scopes,String(input.population));
+    activateScenario(shared,input);if(save||firstVisit)persist();else showShared();
     for(const k of Object.keys(defaults))put(k+'-value',fmt(input[k],1)+byId(k).dataset.suffix);
     put('annual',fmt(x.annualHours));put('area',fmt(x.area));put('food',fmt(x.foodKcal/1e6,2));put('energy-result',fmt(x.homeEnergyKwh/1e6,2));
     const container=byId('allocation');container.replaceChildren();

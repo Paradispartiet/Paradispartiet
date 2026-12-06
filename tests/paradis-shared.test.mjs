@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {openScenarioStore,scopeFor,economicsReference,transferEconomy,splitMatches,cleanState,storageKey} from '../paradis-shared.mjs';
+import {openScenarioStore,scopeFor,economicsReference,transferEconomy,splitMatches,cleanState,storageKey,activateScenario} from '../paradis-shared.mjs';
 const memory=new Map(),storage={getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,v)};
 let s=openScenarioStore(storage);
 assert.equal(s.state.input.population,1000);
@@ -22,4 +22,18 @@ Object.assign(target,{basic:'30',otherOps:'6',taxChange:'-18',otherRevenue:'0'})
 assert.throws(()=>cleanState({version:3}),Error);
 memory.set(storageKey,'broken');assert.ok(openScenarioStore(storage).issue);
 assert.ok(openScenarioStore(null).issue);assert.equal(openScenarioStore(null).save(),false);
-console.log('26 kontroller av felles scenarioregister bestått');
+const isolatedMemory=new Map(),isolatedStorage={getItem:k=>isolatedMemory.get(k)??null,setItem:(k,v)=>isolatedMemory.set(k,v)};
+const visited=openScenarioStore(isolatedStorage);
+const original=activateScenario(visited.state,visited.state.input);
+assert.equal(visited.state.scopes['1000'],original);
+original.economy.health.baseline='12';
+activateScenario(visited.state,{...visited.state.input,population:2000});
+assert.deepEqual(visited.state.scopes['2000'].economy.health,{});
+assert.equal(visited.save(),true);
+const restored=openScenarioStore(isolatedStorage);
+assert.deepEqual(Object.keys(restored.state.scopes).sort(),['1000','2000']);
+assert.equal(restored.state.input.population,2000);
+assert.equal(activateScenario(restored.state,{...restored.state.input,population:1000}).economy.health.baseline,'12');
+assert.throws(()=>activateScenario(restored.state,{...restored.state.input,population:0}),RangeError);
+assert.equal(restored.state.input.population,1000);
+console.log('34 kontroller av felles scenarioregister bestått');

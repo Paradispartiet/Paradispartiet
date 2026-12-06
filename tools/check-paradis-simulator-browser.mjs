@@ -16,6 +16,7 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    const number=async id=>digits(await page.locator('#'+id).textContent());
    assert.equal(await number('annual'),403000);
    assert.equal(await number('area'),60000);
+   assert.ok(await page.evaluate(()=>Boolean(JSON.parse(sessionStorage.getItem('paradispartiet.simulators.v4'))?.scopes?.['1000'])),'Standardscenario må registreres uten økonomidata');
    assert.equal(await number('uncovered'),50);
    await page.locator('#skill').fill('50');assert.equal(await number('uncovered'),0);
    await page.locator('#population').fill('2000');assert.equal(await number('area'),120000);assert.equal(await number('annual'),806000);
@@ -154,9 +155,12 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.locator('a[href="paradis-lab.html"]').click();await page.waitForURL('**/paradis-lab.html');
    await page.waitForFunction(()=>document.querySelectorAll('#lab-checks article').length===9);
    await page.locator('#lab-save').click();assert.ok((await page.locator('#lab-reference').textContent()).includes('Referanse lagret'));
+   assert.ok((await page.locator('#lab-population option').evaluateAll(options=>options.map(o=>o.value))).includes('1000'),'Besøkt scenario uten utfylte regnskap skal være tilgjengelig');
    await page.locator('#lab-population').selectOption('1000');assert.equal(await number('lab-pop'),1000);
    assert.ok((await page.locator('#lab-reference').textContent()).replace(/\s/g,'').includes('2000innbyggere'));
    await page.reload();await page.waitForFunction(()=>document.querySelector('#lab-reference').textContent.includes('Referanse lagret'));
+   assert.equal(await number('lab-pop'),1000);
+   await page.locator('#lab-population').selectOption('2000');assert.equal(await number('lab-pop'),2000);
    await page.locator('#lab-clear').click();assert.equal(await page.locator('#lab-reference').textContent(),'Ingen referanse lagret.');
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'lab overflow '+engine+' '+width);assert.deepEqual(errors,[]);
    await page.close();console.log('PASS simulator',engine,width,height);

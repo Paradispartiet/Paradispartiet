@@ -1,5 +1,5 @@
 import {assessLab,snapshot,stressComparison} from './paradis-lab.mjs';
-import {scopeFor} from './paradis-shared.mjs';
+import {scopeFor,activateScenario} from './paradis-shared.mjs';
 import {shared,persist,showShared} from './paradis-shared-browser.mjs';
 const el=id=>document.getElementById(id),make=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const fmt=(n,u='')=>n==null||!Number.isFinite(n)?'Ukjent':n.toLocaleString('nb-NO',{maximumFractionDigits:2})+(u?' '+u:'');
@@ -19,7 +19,7 @@ function render(){
  const stress=stressComparison(a),p=el('lab-stress');p.replaceChildren();el('lab-stress-status').textContent=stress?'Normaldrift og valgt svikt beregnet på samme grunnlag.':'V8 må ha fullstendige driftsdata og gyldige stressparametere.';
  if(stress){const names={foodShortageDays:['Dager med matunderskudd','dager'],energyShortageDays:['Dager med energiunderskudd','dager'],reserveDaysBelow:['Dager under reservegrensen','dager'],ordinaryGap:['Udekkede ordinære timer','t'],maintenanceBacklog:['Vedlikeholdsetterslep','t'],finalStock:['Sluttlager','kcal']};line(p,'Indikator','Normaldrift','Med svikt',true);for(const x of stress)line(p,names[x.key][0],fmt(x.normal,names[x.key][1]),fmt(x.stress,names[x.key][1]));}
 }
-el('lab-population').addEventListener('change',()=>{shared.input.population=Number(el('lab-population').value);persist();render();});
+el('lab-population').addEventListener('change',()=>{activateScenario(shared,{...shared.input,population:Number(el('lab-population').value)});persist();render();});
 el('lab-save').addEventListener('click',()=>{shared.labReference=snapshot(shared.input,scopeFor(shared));persist();render();});
 el('lab-clear').addEventListener('click',()=>{shared.labReference=null;persist();render();});
 render();

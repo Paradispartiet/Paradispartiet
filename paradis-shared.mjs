@@ -44,6 +44,12 @@ export function scopeFor(state){
  if(!own(state.scopes,id))state.scopes[id]=emptyScope();
  return state.scopes[id];
 }
+// Register only explicitly activated population scenarios. Never reset existing accounts.
+export function activateScenario(state,input){
+ scenario(input);
+ state.input={...input};
+ return scopeFor(state);
+}
 export function economicsReference(scope){
  const rows=Object.fromEntries(sectorIds.map(id=>[id,Object.fromEntries(ecoKeys.map(k=>[k,parseMillions(scope.economy[id]?.[k]??'')]))]));
  const checked=calculateEconomy(rows);
