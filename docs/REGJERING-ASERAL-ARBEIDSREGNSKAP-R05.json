@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "geography": "4224 Åseral",
+  "checked": "2026-12-07",
+  "sources": {
+    "S1": {
+      "name": "SSB Kommunefakta – pendling",
+      "url": "https://www.ssb.no/kommunefakta/aseral",
+      "table": "11616",
+      "status": "primærkilde",
+      "period": "2025"
+    },
+    "S2": {
+      "name": "KommuneProfilen – yrkesdeltakelse, SSB-basert",
+      "url": "https://kommuneprofilen.no/Profil/Sysselsetting/Bench/yrk_alt_bench.aspx",
+      "status": "sekundærkilde; primæruttrekk gjenstår",
+      "period": "2025"
+    },
+    "S3": {
+      "name": "KommuneProfilen – næringsstruktur, SSB-basert",
+      "url": "https://kommuneprofilen.no/Profil/Sysselsetting/Bench/syss_struktur_bench.aspx",
+      "status": "sekundærkilde; primæruttrekk gjenstår",
+      "period": "2025"
+    },
+    "S4": {
+      "name": "KommuneProfilen – sektorfordeling, SSB-basert",
+      "url": "https://www.kommuneprofilen.no/Profil/Sysselsetting/Bench/syss_sektor_bench.aspx",
+      "status": "sekundærkilde; totalavvik mot andre tabeller må avklares",
+      "period": "2025"
+    },
+    "S5": {
+      "name": "SSB Kommunefakta – utdanningsnivå",
+      "url": "https://www.ssb.no/kommunefakta/aseral",
+      "table": "09429",
+      "status": "primærkildens indekserte diagramtabell; år ikke eksplisitt synlig i diagrammet",
+      "period": "ikke eksplisitt angitt i diagramutdrag"
+    },
+    "S6": {
+      "name": "SSB 09429 – utdanningsnivå",
+      "url": "https://www.ssb.no/statbank/table/09429/",
+      "status": "primærkildens tabellutdrag viser total 751, detaljuttrekk gjenstår",
+      "period": "2025 (siste år i tabellen)"
+    }
+  },
+  "existingReferences": {
+    "population": "REGJERING-LOKAL-REFERANSE-ASERAL.json:A01",
+    "outCommuters": "REGJERING-LOKAL-REFERANSE-ASERAL.json:A02",
+    "inCommuters": "REGJERING-LOKAL-REFERANSE-ASERAL.json:A03"
+  },
+  "observations": [
+    {
+      "id": "W01",
+      "indicator": "Sysselsatte etter bosted",
+      "value": 513,
+      "unit": "personer",
+      "source": "S2",
+      "period": "2025",
+      "status": "sekundærkilde; primæruttrekk gjenstår",
+      "note": "Bosted; personer, ikke årsverk"
+    },
+    {
+      "id": "W02",
+      "indicator": "Sysselsatte per 100 innbyggere (alle innbyggere)",
+      "value": 56.7,
+      "unit": "prosent",
+      "source": "S2",
+      "period": "2025",
+      "status": "sekundærkilde; primæruttrekk gjenstår",
+      "note": "Bosted"
+    },
+    {
+      "id": "W03",
+      "indicator": "Sysselsettingsandel 20–66 år",
+      "value": 82.2,
+      "unit": "prosent",
+      "source": "S2",
+      "period": "2025",
+      "status": "sekundærkilde; primæruttrekk gjenstår",
+      "note": "Aldersgruppe"
+    },
+    {
+      "id": "W04",
+      "indicator": "Sysselsettingsandel 15–74 år",
+      "value": 74.6,
+      "unit": "prosent",
+      "source": "S2",
+      "period": "2025",
+      "status": "sekundærkilde; primæruttrekk gjenstår",
+      "note": "Aldersgruppe"
+    },
+    {
+      "id": "W05",
+      "indicator": "Sysselsettingsandel 15–19 år",
+      "value": 50.9,
+      "unit": "prosent",
+      "source": "S2",
+      "period": "2025",
+      "status": "sekundærkilde; primæruttrekk gjenstår",
+      "note": "Aldersgruppe"
+    },
+    {
+      "id": "W06",
+      "indicator": "Sysselsettingsandel 20–24 år",
+      "value": 83.1,
+      "unit": "prosent",
+      "source": "S2",
+      "period": "2025",
+      "status": "sekundærkilde; primæruttrekk gjenstår",
+      "note": "Aldersgruppe"
+    },
+    {
+      "id": "W07",
+      "indicator": "Sysselsettingsandel 25–39 år",
+      "value": 87.8,
+      "unit": "prosent",
+      "source": "S2",
+      "period": "2025",
+      "status": "sekundærkilde; primæruttrekk gjenstår",
+      "note": "Aldersgruppe"
+    },
+    {
+      "id": "W08",
+      "indicator": "Sysselsettingsandel 40–54 år",
+      "value": 81.3,
+      "unit": "prosent",
+      "source": "S2",
+      "period": "2025",
+      "status": "sekundærkilde; primæruttrekk gjenstår",
+      "note": "Aldersgruppe"
+    },
+    {
+      "id": "W09",
+      "indicator": "Sysselsettingsandel 55–66 år",
+      "value": 78.4,
+      "unit": "prosent",
+      "source": "S2",
+      "period": "2025",
+      "status": "sekundærkilde; primæruttrekk gjenstår",
+      "note": "Aldersgruppe"
+    },
+    {
+      "id": "W10",
+      "indicator": "Sysselsettingsandel 67–74 år",
+      "value": 35.1,
+      "unit": "prosent",
+      "source": "S2",
+      "period": "2025",
+      "status": "sekundærkilde; primæruttrekk gjenstår",
+      "note": "Aldersgruppe"
+    },
+    {
+      "id": "W11",
+      "indicator": "Sysselsatte etter arbeidssted, næringsstruktur",
+      "value": 577,
+      "unit": "personer",
+      "source": "S3",
+      "period": "2025",
+      "status": "sekundærkilde; primæruttrekk gjenstår",
+      "note": "Sekundærkildens total; ikke antall stillinger"
+    },
+    {
+      "id": "W12",
+      "indicator": "Sysselsatte etter arbeidssted, sektortabell",
+      "value": 580,
+      "unit": "personer",
+      "source": "S4",
+      "period": "2025",
+      "status": "sekundærkilde; totalavvik mot andre tabeller må avklares",
+      "note": "Avviker med 3 fra W11; ikke avstemt"
+    },
+    {
+      "id": "W13",
+      "indicator": "Statlig sektor",
+      "value": 3,
+      "unit": "personer",
+      "source": "S4",
+      "period": "2025",
+      "status": "sekundærkilde; totalavvik mot andre tabeller må avklares",
+      "note": "Del av W12"
+    },
+    {
+      "id": "W14",
+      "indicator": "Fylkeskommunal sektor",
+      "value": 0,
+      "unit": "personer",
+      "source": "S4",
+      "period": "2025",
+      "status": "sekundærkilde; totalavvik mot andre tabeller må avklares",
+      "note": "Del av W12"
+    },
+    {
+      "id": "W15",
+      "indicator": "Kommunal sektor",
+      "value": 189,
+      "unit": "personer",
+      "source": "S4",
+      "period": "2025",
+      "status": "sekundærkilde; totalavvik mot andre tabeller må avklares",
+      "note": "Del av W12"
+    },
+    {
+      "id": "W16",
+      "indicator": "Privat sektor (kildens kategori)",
+      "value": 388,
+      "unit": "personer",
+      "source": "S4",
+      "period": "2025",
+      "status": "sekundærkilde; totalavvik mot andre tabeller må avklares",
+      "note": "Del av W12"
+    },
+    {
+      "id": "W17",
+      "indicator": "Grunnskolenivå",
+      "value": 159,
+      "unit": "personer",
+      "source": "S5",
+      "period": "ikke eksplisitt angitt i diagramutdrag",
+      "status": "primærkildens indekserte diagramtabell; år ikke eksplisitt synlig i diagrammet",
+      "note": "Bosatte etter høyeste fullførte utdanning; ikke arbeidstakere eller sertifikater"
+    },
+    {
+      "id": "W18",
+      "indicator": "Videregående nivå",
+      "value": 389,
+      "unit": "personer",
+      "source": "S5",
+      "period": "ikke eksplisitt angitt i diagramutdrag",
+      "status": "primærkildens indekserte diagramtabell; år ikke eksplisitt synlig i diagrammet",
+      "note": "Bosatte etter høyeste fullførte utdanning; ikke arbeidstakere eller sertifikater"
+    },
+    {
+      "id": "W19",
+      "indicator": "Fagskolenivå",
+      "value": 26,
+      "unit": "personer",
+      "source": "S5",
+      "period": "ikke eksplisitt angitt i diagramutdrag",
+      "status": "primærkildens indekserte diagramtabell; år ikke eksplisitt synlig i diagrammet",
+      "note": "Bosatte etter høyeste fullførte utdanning; ikke arbeidstakere eller sertifikater"
+    },
+    {
+      "id": "W20",
+      "indicator": "Universitet/høgskole, kort",
+      "value": 138,
+      "unit": "personer",
+      "source": "S5",
+      "period": "ikke eksplisitt angitt i diagramutdrag",
+      "status": "primærkildens indekserte diagramtabell; år ikke eksplisitt synlig i diagrammet",
+      "note": "Bosatte etter høyeste fullførte utdanning; ikke arbeidstakere eller sertifikater"
+    },
+    {
+      "id": "W21",
+      "indicator": "Universitet/høgskole, lang",
+      "value": 36,
+      "unit": "personer",
+      "source": "S5",
+      "period": "ikke eksplisitt angitt i diagramutdrag",
+      "status": "primærkildens indekserte diagramtabell; år ikke eksplisitt synlig i diagrammet",
+      "note": "Bosatte etter høyeste fullførte utdanning; ikke arbeidstakere eller sertifikater"
+    },
+    {
+      "id": "W22",
+      "indicator": "Uoppgitt/ingen fullført utdanning",
+      "value": 3,
+      "unit": "personer",
+      "source": "S5",
+      "period": "ikke eksplisitt angitt i diagramutdrag",
+      "status": "primærkildens indekserte diagramtabell; år ikke eksplisitt synlig i diagrammet",
+      "note": "Bosatte etter høyeste fullførte utdanning; ikke arbeidstakere eller sertifikater"
+    }
+  ],
+  "derived": {
+    "netCommuters": {
+      "value": 64,
+      "inputs": [
+        "A03",
+        "A02"
+      ],
+      "formula": "255-191",
+      "status": "avledet fra primærkilde"
+    },
+    "conditionalWorkplaceReconciliation": {
+      "residentEmployed": 513,
+      "outCommuters": 191,
+      "inCommuters": 255,
+      "estimatedSameMunicipality": 322,
+      "estimatedWorkplace": 577,
+      "formula": "513-191+255",
+      "status": "betinget av lik definisjon og uttakstidspunkt; samsvarer med W11, ikke W12",
+      "differenceToSectorTotal": 3
+    },
+    "educationTotal": {
+      "value": 751,
+      "inputs": [
+        "W17",
+        "W18",
+        "W19",
+        "W20",
+        "W21",
+        "W22"
+      ],
+      "status": "avledet av diagramutdrag; samsvarer med total i 09429, diagramår ikke eksplisitt"
+    },
+    "scenario": {
+      "population": 896,
+      "participantsShare": 0.62,
+      "contributors": 555,
+      "hoursPerWeek": 12.5,
+      "weeks": 52,
+      "annualHours": 360750,
+      "status": "illustrativt scenario; ikke nye ledige timer"
+    }
+  },
+  "workBalance": {
+    "period": null,
+    "actualWorkedHours": null,
+    "existingRequiredHours": null,
+    "verifiedAvailableHours": null,
+    "voluntaryTransitionHours": null,
+    "netAdditionalRequiredHours": null,
+    "byCompetence": []
+  },
+  "nextTables": [
+    {
+      "id": "11616",
+      "url": "https://www.ssb.no/statbank/table/11616",
+      "purpose": "avstem pendling og aldersavgrensning"
+    },
+    {
+      "id": "12540",
+      "url": "https://www.ssb.no/statbank/table/12540",
+      "purpose": "arbeidstidsfordeling; ikke faktiske utførte timer"
+    },
+    {
+      "id": "13472",
+      "url": "https://www.ssb.no/statbank/table/13472",
+      "purpose": "avstem næring og sektor"
+    },
+    {
+      "id": "11615",
+      "url": "https://www.ssb.no/statbank/table/11615",
+      "purpose": "utdanningsnivå og fagfelt blant sysselsatte"
+    }
+  ],
+  "limits": [
+    "SSB-registersysselsetting er personer, ikke jobber, årsverk eller timer.",
+    "Sektortotal 580 avviker fra næringstotal 577; ingen felles sektorfordeling godkjent.",
+    "Ingen ledig arbeidskraft utledes fra personer uten registrert arbeid.",
+    "Utdanningsnivå er ikke yrkeskompetanse, autorisasjon eller tilgjengelighet.",
+    "Samfunnsinnsats må avstemmes mot eksisterende arbeid, omsorg, hvile og frivillighet. Ikke legg scenarioets timer oppå eksisterende arbeid uten avklaring.",
+    "Ingen automatisk import til V1, V5, V7 eller V8."
+  ]
+}

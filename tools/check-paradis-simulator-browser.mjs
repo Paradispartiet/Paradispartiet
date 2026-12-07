@@ -195,6 +195,24 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await page.locator('#food-reference-rows article').count(),42);
    assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
    assert.equal(await number('lab-pop'),2000);
+   await page.waitForFunction(()=>document.querySelectorAll('#energy-reference-plants .housing-chart-row').length===4);
+   await page.waitForFunction(()=>document.querySelectorAll('#elhub-months .housing-chart-row').length===12);
+   assert.ok((await page.locator('#energy-actual-use').textContent()).includes('27,777 GWh'));
+   assert.equal(await page.locator('#energy-available').textContent(),'Ukjent');
+   assert.equal(await page.locator('[data-energy-balance="householdsGWh"] strong').textContent(),'Ukjent');
+   assert.ok((await page.locator('[data-elhub-month="1"] strong').textContent()).includes('3,897 GWh'));
+   await page.locator('#elhub-group').selectOption('private');
+   assert.ok((await page.locator('[data-elhub-month="1"] strong').textContent()).includes('2,759 GWh'));
+   await page.locator('#elhub-group').selectOption('all');
+   assert.equal(await page.locator('#elhub-months .housing-chart-row').count(),12);
+   assert.equal(await page.locator('#energy-reference-projects article').count(),3);
+   assert.equal(await page.locator('#energy-reference-balance .energy-balance-row').count(),13);
+   await page.locator('#energy-reference-mode').selectOption('power');
+   assert.ok((await page.locator('[data-energy-plant="E01"] strong').textContent()).includes('MW'));
+   await page.locator('#energy-reference-mode').selectOption('normal');
+   assert.ok((await page.locator('[data-energy-plant="E01"] strong').textContent()).includes('GWh/år'));
+   assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
+   assert.equal(await number('lab-pop'),2000);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'lab overflow '+engine+' '+width);assert.deepEqual(errors,[]);
    await page.close();console.log('PASS simulator',engine,width,height);
   }
