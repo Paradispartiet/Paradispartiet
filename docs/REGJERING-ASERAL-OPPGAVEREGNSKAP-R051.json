@@ -262,8 +262,12 @@
       "group": "HEL",
       "deliveryScope": "lokal",
       "accountingType": "serviceDelivery",
-      "evidence": [],
-      "evidenceStatus": "ingen konkret lokal referanse registrert",
+      "evidence": [
+        "R05.2:T09",
+        "R05.2:T14",
+        "R05.2:T16"
+      ],
+      "evidenceStatus": "ressurs-, bemannings- eller aktivitetsreferanse; ikke utførte timer",
       "nextMeasurement": "Utførte besøk, pleietimer, reise og samtidige vakter",
       "existingDeliveredHours": null,
       "retainedHours": null,
@@ -281,9 +285,11 @@
       "accountingType": "serviceDelivery",
       "evidence": [
         "R01:A25",
-        "R01:A26"
+        "R01:A26",
+        "R05.2:T11",
+        "R05.2:T15"
       ],
-      "evidenceStatus": "ressurs- eller aktivitetsreferanse, ikke tidsmåling",
+      "evidenceStatus": "ressurs-, bemannings- eller aktivitetsreferanse; ikke utførte timer",
       "nextMeasurement": "Bebodde institusjonsplasser, vakttimer, samtidig bemanning og regional andel",
       "existingDeliveredHours": null,
       "retainedHours": null,
@@ -316,8 +322,10 @@
       "group": "HEL",
       "deliveryScope": "lokal",
       "accountingType": "serviceDelivery",
-      "evidence": [],
-      "evidenceStatus": "ingen konkret lokal referanse registrert",
+      "evidence": [
+        "R05.2:T10"
+      ],
+      "evidenceStatus": "ressurs-, bemannings- eller aktivitetsreferanse; ikke utførte timer",
       "nextMeasurement": "Praktisk bistand i timer, avgrenset fra pleie",
       "existingDeliveredHours": null,
       "retainedHours": null,
@@ -350,8 +358,11 @@
       "group": "HEL",
       "deliveryScope": "regional",
       "accountingType": "serviceDelivery",
-      "evidence": [],
-      "evidenceStatus": "ingen konkret lokal referanse registrert",
+      "evidence": [
+        "R05.2:T07",
+        "R05.2:T08"
+      ],
+      "evidenceStatus": "ressurs-, bemannings- eller aktivitetsreferanse; ikke utførte timer",
       "nextMeasurement": "Avstemt regional beredskapsdekning og vakt-/utrykningstimer uten dobbeltføring",
       "existingDeliveredHours": null,
       "retainedHours": null,
@@ -368,9 +379,10 @@
       "deliveryScope": "lokal",
       "accountingType": "serviceDelivery",
       "evidence": [
-        "R01:A22"
+        "R01:A22",
+        "R05.2:T06"
       ],
-      "evidenceStatus": "ressurs- eller aktivitetsreferanse, ikke tidsmåling",
+      "evidenceStatus": "ressurs-, bemannings- eller aktivitetsreferanse; ikke utførte timer",
       "nextMeasurement": "Undervisningstimer, lærerressurs, forberedelse og støtte uten overlapp",
       "existingDeliveredHours": null,
       "retainedHours": null,
@@ -406,9 +418,15 @@
       "evidence": [
         "R01:A10",
         "R01:A23",
-        "R01:A24"
+        "R01:A24",
+        "R05.2:T02",
+        "R05.2:T03",
+        "R05.2:T04",
+        "R05.2:T05",
+        "R05.2:T12",
+        "R05.2:T13"
       ],
-      "evidenceStatus": "ressurs- eller aktivitetsreferanse, ikke tidsmåling",
+      "evidenceStatus": "ressurs-, bemannings- eller aktivitetsreferanse; ikke utførte timer",
       "nextMeasurement": "Barnas oppholdstid, bemanningsplan og faktisk avtalte/utførte timer separat",
       "existingDeliveredHours": null,
       "retainedHours": null,
@@ -874,7 +892,7 @@
   ],
   "summary": {
     "taskCount": 49,
-    "referenceLinked": 11,
+    "referenceLinked": 14,
     "verifiedHours": 0,
     "groups": [
       {
@@ -893,7 +911,7 @@
         "id": "HEL",
         "name": "Helse og omsorg",
         "tasks": 8,
-        "referenceLinked": 1
+        "referenceLinked": 4
       },
       {
         "id": "UTD",
@@ -931,7 +949,8 @@
         "tasks": 5,
         "referenceLinked": 0
       }
-    ]
+    ],
+    "serviceEvidenceR052": 15
   },
   "separateServiceEvidence": [
     {
@@ -967,5 +986,246 @@
     "netChangeHours": null,
     "verifiedAvailableHours": null,
     "reason": "Ingen oppgave har målte timer og fullstendig avstemt grense."
+  },
+  "serviceEvidenceR052": {
+    "checked": "2026-12-07",
+    "sources": {
+      "K1": {
+        "url": "https://www.aseral.kommune.no/tenester/barnehage-og-skule/barnehage/om-barnehagen/",
+        "name": "Åseral kommune – Om barnehagen",
+        "period": null,
+        "type": "kommunal primærkilde"
+      },
+      "K2": {
+        "url": "https://www.aseral.kommune.no/tenester/barnehage-og-skule/skule/om-skulen/",
+        "name": "Åseral kommune – Åseral barne- og ungdomsskule",
+        "period": null,
+        "type": "kommunal primærkilde"
+      },
+      "K3": {
+        "url": "https://www.aseral.kommune.no/tenester/helse-og-omsorg/aseralsheimen-og-butilbod/kommunal-oyeblikkelig-hjelp/",
+        "name": "Åseral kommune – Kommunal øyeblikkelig hjelp",
+        "period": null,
+        "type": "kommunal primærkilde"
+      },
+      "K4": {
+        "url": "https://www.aseral.kommune.no/tenester/helse-og-omsorg/heimetenester/heimesjukepleie/",
+        "name": "Åseral kommune – Heimesjukepleie",
+        "period": null,
+        "type": "kommunal primærkilde"
+      },
+      "K5": {
+        "url": "https://www.aseral.kommune.no/tenester/helse-og-omsorg/heimetenester/praktisk-bistand-heimehjelp/",
+        "name": "Åseral kommune – Praktisk bistand",
+        "period": null,
+        "type": "kommunal primærkilde"
+      },
+      "K6": {
+        "url": "https://www.aseral.kommune.no/tenester/helse-og-omsorg/hospitering-i-helse-og-omsorg/",
+        "name": "Åseral kommune – Hospitering i helse og omsorg",
+        "period": null,
+        "type": "kommunal primærkilde"
+      },
+      "K7": {
+        "url": "https://avdekk.no/kommune/aseral",
+        "name": "Avdekk – Åseral, SSB-baserte barnehageindikatorer",
+        "period": "2025 (sekundærkildens indikatorer, år og definisjon må avstemmes mot primæruttrekk)",
+        "type": "sekundærkilde"
+      },
+      "K8": {
+        "url": "https://omsorgsguiden.no/kommune/aseral/",
+        "name": "Omsorgsguiden – SSB-baserte omsorgsindikatorer",
+        "period": null,
+        "type": "sekundærkilde"
+      },
+      "K9": {
+        "url": "https://morninganalytics.com/nb/kommune/aseral",
+        "name": "Morning Analytics – kvalitetsindikatorer",
+        "period": "2025",
+        "type": "sekundærkilde"
+      }
+    },
+    "observations": [
+      {
+        "id": "T02",
+        "taskId": "UTD-03",
+        "indicator": "Barnehage, godkjente plasser",
+        "value": 65,
+        "unit": "plasser",
+        "source": "K1",
+        "note": "Godkjent kapasitet, ikke antall ledige plasser eller barn.",
+        "period": null,
+        "status": "kommunal primærkilde",
+        "actualWorkedHours": null
+      },
+      {
+        "id": "T03",
+        "taskId": "UTD-03",
+        "indicator": "Barnehage, oppgitt bemanning",
+        "value": 14,
+        "unit": "årsverk",
+        "source": "K1",
+        "note": "Omtrentlig; inkluderer ulike funksjoner, ikke bare grunnbemanning.",
+        "period": null,
+        "status": "kommunal primærkilde",
+        "actualWorkedHours": null
+      },
+      {
+        "id": "T04",
+        "taskId": "UTD-03",
+        "indicator": "Barnehage, ansatte",
+        "value": 17,
+        "unit": "personer",
+        "source": "K1",
+        "note": "Personer, ikke årsverk.",
+        "period": null,
+        "status": "kommunal primærkilde",
+        "actualWorkedHours": null
+      },
+      {
+        "id": "T05",
+        "taskId": "UTD-03",
+        "indicator": "Barnehage, daglig åpningstid",
+        "value": 9.75,
+        "unit": "timer/dag",
+        "source": "K1",
+        "note": "Avledet fra oppgitt 06.45–16.30. Ikke arbeidstimer; kalender og samtidig bemanning mangler.",
+        "period": null,
+        "status": "kommunal primærkilde",
+        "actualWorkedHours": null
+      },
+      {
+        "id": "T06",
+        "taskId": "UTD-01",
+        "indicator": "Skole, ordinær trinninndeling",
+        "value": 10,
+        "unit": "trinn",
+        "source": "K2",
+        "note": "Ikke antall klasser eller undervisningsgrupper.",
+        "period": null,
+        "status": "kommunal primærkilde",
+        "actualWorkedHours": null
+      },
+      {
+        "id": "T07",
+        "taskId": "HEL-08",
+        "indicator": "Kommunal øyeblikkelig hjelp (KØH)",
+        "value": 1,
+        "unit": "plass",
+        "source": "K3",
+        "note": "Ved Åseralsheimen. Ikke separat tillegg til institusjonskapasitet uten avstemming.",
+        "period": null,
+        "status": "kommunal primærkilde",
+        "actualWorkedHours": null
+      },
+      {
+        "id": "T08",
+        "taskId": "HEL-08",
+        "indicator": "KØH, oppgitt tilgjengelighet",
+        "value": 24,
+        "unit": "timer/døgn",
+        "source": "K3",
+        "note": "Tjenestedekning, ikke bemannede arbeidstimer. Kan deles med øvrige tjenester.",
+        "period": null,
+        "status": "kommunal primærkilde",
+        "actualWorkedHours": null
+      },
+      {
+        "id": "T09",
+        "taskId": "HEL-03",
+        "indicator": "Hjemmesykepleie, dokumentert tjeneste",
+        "value": null,
+        "unit": null,
+        "source": "K4",
+        "note": "Kommunen beskriver hjelp til personlig stell, legemiddelhåndtering, observasjon og daglig omsorg; ikke målt volum.",
+        "period": null,
+        "status": "kommunal primærkilde",
+        "actualWorkedHours": null
+      },
+      {
+        "id": "T10",
+        "taskId": "HEL-06",
+        "indicator": "Praktisk bistand, dokumentert tjeneste",
+        "value": null,
+        "unit": null,
+        "source": "K5",
+        "note": "Kommunen beskriver hjelp og opplæring i dagliglivets gjøremål; ikke målt volum.",
+        "period": null,
+        "status": "kommunal primærkilde",
+        "actualWorkedHours": null
+      },
+      {
+        "id": "T11",
+        "taskId": "HEL-04",
+        "indicator": "Åseralsheimen, dokumenterte tjenestetyper",
+        "value": null,
+        "unit": null,
+        "source": "K6",
+        "note": "Langtids-, korttids- og KØH-plass, demensfellesskap og omsorgsboliger. Ikke summerte plasser eller vakter.",
+        "period": null,
+        "status": "kommunal primærkilde",
+        "actualWorkedHours": null
+      },
+      {
+        "id": "T12",
+        "taskId": "UTD-03",
+        "indicator": "Barn per årsverk, grunnbemanning",
+        "value": 4.6,
+        "unit": "barn/årsverk",
+        "source": "K7",
+        "note": "Sekundærkilde; definisjon og år må avstemmes mot SSB 13502. Ikke del 65 godkjente plasser på dette tallet.",
+        "period": "2025 (sekundærkildens indikatorer, år og definisjon må avstemmes mot primæruttrekk)",
+        "status": "sekundærkilde",
+        "actualWorkedHours": null
+      },
+      {
+        "id": "T13",
+        "taskId": "UTD-03",
+        "indicator": "Andel barnehagelærere i grunnbemanning",
+        "value": 60.4,
+        "unit": "prosent",
+        "source": "K7",
+        "note": "Sekundærkilde; nevner er grunnbemanning, ikke 14 oppgitte samlede årsverk.",
+        "period": "2025 (sekundærkildens indikatorer, år og definisjon må avstemmes mot primæruttrekk)",
+        "status": "sekundærkilde",
+        "actualWorkedHours": null
+      },
+      {
+        "id": "T14",
+        "taskId": "HEL-03",
+        "indicator": "Innbyggere 80 år og over med hjemmetjenester",
+        "value": 33.3,
+        "unit": "prosent",
+        "source": "K8",
+        "note": "Sekundærkilde, måleår ikke eksplisitt angitt; ikke antall personer.",
+        "period": null,
+        "status": "sekundærkilde",
+        "actualWorkedHours": null
+      },
+      {
+        "id": "T15",
+        "taskId": "HEL-04",
+        "indicator": "Innbyggere 80 år og over med institusjonsopphold",
+        "value": 10.2,
+        "unit": "prosent",
+        "source": "K8",
+        "note": "Sekundærkilde, måleår ikke eksplisitt angitt; ikke beleggsgrad.",
+        "period": null,
+        "status": "sekundærkilde",
+        "actualWorkedHours": null
+      },
+      {
+        "id": "T16",
+        "taskId": "HEL-03",
+        "indicator": "Brukerrettede omsorgsårsverk med helsefaglig utdanning",
+        "value": 91,
+        "unit": "prosent",
+        "source": "K9",
+        "note": "Gjelder omsorgstjenesten samlet, ikke bare hjemmetjenesten; ikke antall årsverk.",
+        "period": "2025",
+        "status": "sekundærkilde",
+        "actualWorkedHours": null
+      }
+    ]
   }
 }

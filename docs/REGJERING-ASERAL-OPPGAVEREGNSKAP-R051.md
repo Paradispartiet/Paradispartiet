@@ -78,3 +78,37 @@ Referanseeksempel, ikke valgt pilot. Gjenbruker [49 oppgaver i nasjonalt registe
 Registrer eksisterende utførte tjenestetimer, beholdte timer, nye varige oppgaver, frigjorte timer og tidsavgrensede overgangsoppgaver separat. Beholdt og frigjort arbeid skal avstemmes mot samme eksisterende oppgavevolum og leveransegrense. Netto merbehov = ny ordinær innsats minus eksisterende innsats, ikke summen av alle nye og gamle aktiviteter. Frigjorte timer er ikke automatisk disponibel arbeidskraft. Kvalifikasjoner, frivillighet, omsorg, hvile, regional samhandling og rettigheter må avklares. Godskrevet opplæring og omsorg føres separat. Årsverk, personer, aktivitetsvolum og faktisk utførte timer er forskjellige mål.
 
 Ingen timer er beregnet uten kilde. Alle 49 oppgaver har en plan for neste måling, 11 har kobling til eksisterende ressursgrunnlag, 0 har verifiserte timer. Samlet behov og netto kapasitet forblir ukjent. SSB 12209 (helse og omsorg), 13502 (barnehage) og 12255 (skole) er identifisert som videre kilder, men direkte tabellutdrag var ikke lesbare ved denne kontrollen. Ingen persondata eller automatisk import til V1/V5/V7/V8.
+
+## R05.2 – velferdstjenester, kildekontroll 7. desember 2026
+
+15 nye referanseposter knyttet til eksisterende oppgave-ID-er. Kommunale nettsider er primærkilder for beskrevet tjeneste og oppgitt bemanning, men måletidspunkt er ikke angitt. SSB-baserte sekundærindikatorer holdes uttrykkelig foreløpige inntil direkte uttrekk. Kommunens 14 årsverk er omtrentlig samlet bemanning, og skal ikke sammenblandes med grunnbemanning. Skolens 110 elever gjenbrukes fra R01:A22. Ingen persondata lagres.
+
+| ID | Oppgave | Indikator | Verdi | Kilde | Avgrensning |
+| --- | --- | --- | ---: | --- | --- |
+| T02 | UTD-03 | Barnehage, godkjente plasser | 65 plasser | K1 | Godkjent kapasitet, ikke antall ledige plasser eller barn. |
+| T03 | UTD-03 | Barnehage, oppgitt bemanning | 14 årsverk | K1 | Omtrentlig; inkluderer ulike funksjoner, ikke bare grunnbemanning. |
+| T04 | UTD-03 | Barnehage, ansatte | 17 personer | K1 | Personer, ikke årsverk. |
+| T05 | UTD-03 | Barnehage, daglig åpningstid | 9,75 timer/dag | K1 | Avledet fra oppgitt 06.45–16.30. Ikke arbeidstimer; kalender og samtidig bemanning mangler. |
+| T06 | UTD-01 | Skole, ordinær trinninndeling | 10 trinn | K2 | Ikke antall klasser eller undervisningsgrupper. |
+| T07 | HEL-08 | Kommunal øyeblikkelig hjelp (KØH) | 1 plass | K3 | Ved Åseralsheimen. Ikke separat tillegg til institusjonskapasitet uten avstemming. |
+| T08 | HEL-08 | KØH, oppgitt tilgjengelighet | 24 timer/døgn | K3 | Tjenestedekning, ikke bemannede arbeidstimer. Kan deles med øvrige tjenester. |
+| T09 | HEL-03 | Hjemmesykepleie, dokumentert tjeneste | Tjeneste dokumentert | K4 | Kommunen beskriver hjelp til personlig stell, legemiddelhåndtering, observasjon og daglig omsorg; ikke målt volum. |
+| T10 | HEL-06 | Praktisk bistand, dokumentert tjeneste | Tjeneste dokumentert | K5 | Kommunen beskriver hjelp og opplæring i dagliglivets gjøremål; ikke målt volum. |
+| T11 | HEL-04 | Åseralsheimen, dokumenterte tjenestetyper | Tjeneste dokumentert | K6 | Langtids-, korttids- og KØH-plass, demensfellesskap og omsorgsboliger. Ikke summerte plasser eller vakter. |
+| T12 | UTD-03 | Barn per årsverk, grunnbemanning | 4,6 barn/årsverk | K7 | Sekundærkilde; definisjon og år må avstemmes mot SSB 13502. Ikke del 65 godkjente plasser på dette tallet. |
+| T13 | UTD-03 | Andel barnehagelærere i grunnbemanning | 60,4 prosent | K7 | Sekundærkilde; nevner er grunnbemanning, ikke 14 oppgitte samlede årsverk. |
+| T14 | HEL-03 | Innbyggere 80 år og over med hjemmetjenester | 33,3 prosent | K8 | Sekundærkilde, måleår ikke eksplisitt angitt; ikke antall personer. |
+| T15 | HEL-04 | Innbyggere 80 år og over med institusjonsopphold | 10,2 prosent | K8 | Sekundærkilde, måleår ikke eksplisitt angitt; ikke beleggsgrad. |
+| T16 | HEL-03 | Brukerrettede omsorgsårsverk med helsefaglig utdanning | 91 prosent | K9 | Gjelder omsorgstjenesten samlet, ikke bare hjemmetjenesten; ikke antall årsverk. |
+
+- K1: [Åseral kommune – Om barnehagen](https://www.aseral.kommune.no/tenester/barnehage-og-skule/barnehage/om-barnehagen/) – kommunal primærkilde; måletidspunkt ikke angitt.
+- K2: [Åseral kommune – Åseral barne- og ungdomsskule](https://www.aseral.kommune.no/tenester/barnehage-og-skule/skule/om-skulen/) – kommunal primærkilde; måletidspunkt ikke angitt.
+- K3: [Åseral kommune – Kommunal øyeblikkelig hjelp](https://www.aseral.kommune.no/tenester/helse-og-omsorg/aseralsheimen-og-butilbod/kommunal-oyeblikkelig-hjelp/) – kommunal primærkilde; måletidspunkt ikke angitt.
+- K4: [Åseral kommune – Heimesjukepleie](https://www.aseral.kommune.no/tenester/helse-og-omsorg/heimetenester/heimesjukepleie/) – kommunal primærkilde; måletidspunkt ikke angitt.
+- K5: [Åseral kommune – Praktisk bistand](https://www.aseral.kommune.no/tenester/helse-og-omsorg/heimetenester/praktisk-bistand-heimehjelp/) – kommunal primærkilde; måletidspunkt ikke angitt.
+- K6: [Åseral kommune – Hospitering i helse og omsorg](https://www.aseral.kommune.no/tenester/helse-og-omsorg/hospitering-i-helse-og-omsorg/) – kommunal primærkilde; måletidspunkt ikke angitt.
+- K7: [Avdekk – Åseral, SSB-baserte barnehageindikatorer](https://avdekk.no/kommune/aseral) – sekundærkilde; 2025 (sekundærkildens indikatorer, år og definisjon må avstemmes mot primæruttrekk).
+- K8: [Omsorgsguiden – SSB-baserte omsorgsindikatorer](https://omsorgsguiden.no/kommune/aseral/) – sekundærkilde; måletidspunkt ikke angitt.
+- K9: [Morning Analytics – kvalitetsindikatorer](https://morninganalytics.com/nb/kommune/aseral) – sekundærkilde; 2025.
+
+Oppdatert kartleggingsstatus: 49 oppgaver, 14 koblet til ressursgrunnlag, 0 med verifiserte utførte arbeidstimer. R05.1s tidligere oversikt er historikk. Det er ikke grunnlag for å summere barnehagens årsverk og døgnåpen helsetjeneste som arbeidstimer eller å regne ledig kapasitet. HEL-03, HEL-06 og HEL-08 har nå egne lokale tjenestereferanser. KØH kan dele bemanning med øvrig institusjons- og hjemmetjeneste, så den kan ikke automatisk tilordnes en selvstendig bemanningspost. Gjenstående kilder: direkte SSB-uttrekk 13502, 12209, 14533/14534 og Udirs GSI for skole. Ingen endring i eksisterende timeregnskap, V1 eller V5–V8.
