@@ -55,6 +55,8 @@ jobs:
         run: node tests/paradis-omstillingslaboratorium.test.mjs
       - name: Kontroller Omstillingslaboratoriets kladderegister
         run: node tests/paradis-omstillings-draft.test.mjs
+      - name: Kontroller Omstillingslaboratoriets kildekort og avgrensninger
+        run: node tests/paradis-omstillings-evidence.test.mjs
 
   illustration-browser:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'design/illustrasj')

@@ -1,5 +1,6 @@
 import {fields} from './paradis-economy.mjs';
 import {reconcileTasks} from './paradis-omstillingslaboratorium.mjs';
+import {taskEvidence} from './paradis-omstillings-evidence.mjs';
 import {workFields,draftKey,cleanDraft,toPlan,parseInteger,readDraft,saveDraft} from './paradis-omstillings-draft.mjs';
 const el=id=>document.getElementById(id),make=(tag,v,cls)=>{const n=document.createElement(tag);if(v!==undefined)n.textContent=v;if(cls)n.className=cls;return n;};
 const globalKeys=['period','boundary','source','baselineControlSource','baselineControlNok','basis'],flags=['disjointVerified','rightsProtected'],metaKeys=['period','boundary','source','workComponentIds','costComponentIds'];
@@ -9,6 +10,20 @@ const storage={getItem:k=>sessionStorage.getItem(k),setItem:(k,v)=>sessionStorag
 async function init(){
  const [master,reference]=await Promise.all([get('REGJERING-OPPGAVEREGISTER-1000'),get('REGJERING-ASERAL-OPPGAVEREGNSKAP-R051')]);
  if(master.tasks.length!==49||!Array.isArray(master.groups))throw Error('Ugyldig register');
+ const names={local:'REGJERING-LOKAL-REFERANSE-ASERAL',housing:'REGJERING-ASERAL-BOLIGAREAL-R02',food:'REGJERING-ASERAL-MATREGNSKAP-R03',energy:'REGJERING-ASERAL-ENERGIREGNSKAP-R04',elhub:'REGJERING-ASERAL-ELHUB-2025'};
+ const registers={reference,...Object.fromEntries(await Promise.all(Object.entries(names).map(async ([k,p])=>[k,await get(p).catch(()=>null)])))};
+ function showEvidence(id){
+  const result=taskEvidence(id,registers),list=el('r07-evidence-cards');list.replaceChildren();
+  for(const c of result.cards){
+   const item=make('article',undefined,'lab-module local-reference-card');item.dataset.evidenceRef=c.ref;
+   item.append(make('h3',c.indicator),make('strong',c.value===null?'Ukjent / tjenestebeskrivelse':fmt(c.value)+' '+c.unit),make('p',c.period+' · '+c.status),make('p',c.note));
+   const report=make('a','Register '+c.ref);report.href=c.report;item.append(report);
+   if(c.source){const a=make('a','Oppgitt kilde');a.href=c.source;item.append(a);}
+   list.append(item);
+  }
+  el('r07-evidence-status').textContent=result.cards.length+' referansekort'+(result.unresolved.length?' · '+result.unresolved.length+' kunne ikke lastes: '+result.unresolved.join(', '):result.cards.length?' · ikke avstemte timer eller kostnader':' · ingen ressursreferanser registrert');
+ }
+
  let draft=readDraft(storage,master).draft,selected=master.tasks[0].id;
  const group=el('r07-group'),taskSelect=el('r07-task'),row=el('r07-row');
  const task=()=>master.tasks.find(t=>t.id===selected);
@@ -24,7 +39,8 @@ async function init(){
  function loadRow(){
   const t=task(),r=draft.rows[selected]||empty(),ref=reference.tasks.find(x=>x.taskId===selected);
   el('r07-task-note').textContent=t.deliveryScope+' · '+t.competence+' · '+(t.accountingType==='creditedLearning'?'Godskrevet opplæring (separat)':t.accountingType==='careSeparateAssessment'?'Omsorg må klassifiseres':'Ordinær tjenesteleveranse');
-  el('r07-evidence').textContent=ref?'Neste måling: '+ref.nextMeasurement+' · Ressursreferanser: '+(ref.evidence.join(', ')||'mangler')+' (ikke arbeidstimer)':'Lokal referanse mangler.';
+  el('r07-evidence').textContent=ref?'Neste måling: '+ref.nextMeasurement:'Lokal referanse mangler.';
+  showEvidence(selected);
   el('r07-care').hidden=t.accountingType!=='careSeparateAssessment';el('r07-care-kind').value=r.careKind||'';
   for(const k of metaKeys)el('r07-row-'+k).value=r[k]||'';
   for(const [section,keys] of [['work',workFields],['money',fields]])for(const [k,,signed] of keys){const input=el('r07-'+section+'-'+k);input.value=r[section]?.[k]||'';mark(input,!!signed);}
