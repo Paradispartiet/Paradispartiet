@@ -53,6 +53,8 @@ jobs:
         run: node tests/paradis-work-economy-reference.test.mjs
       - name: Kontroller omstillingslaboratoriets oppgaveavstemming
         run: node tests/paradis-omstillingslaboratorium.test.mjs
+      - name: Kontroller Omstillingslaboratoriets kladderegister
+        run: node tests/paradis-omstillings-draft.test.mjs
 
   illustration-browser:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'design/illustrasj')
