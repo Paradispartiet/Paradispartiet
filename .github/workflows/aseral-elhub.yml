@@ -1,0 +1,28 @@
+name: Åseral – Elhub årsforbruk
+on:
+  pull_request:
+    paths:
+      - tools/paradis_elhub_import.py
+      - tests/paradis_elhub_import_test.py
+      - .github/workflows/aseral-elhub.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  elhub:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'docs/aseral-elhub-import-r041'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test import, avstemming og sommertid
+        run: python3 tests/paradis_elhub_import_test.py
+      - name: Hent og kontroller 12 månedlige Elhub-filer
+        run: python3 tools/paradis_elhub_import.py --year 2025 --output aseral-elhub-2025.json
+      - name: Lagre kun aggregert kommuneresultat
+        uses: actions/upload-artifact@v4
+        with:
+          name: aseral-elhub-2025
+          path: aseral-elhub-2025.json
+          if-no-files-found: error
+          retention-days: 30
