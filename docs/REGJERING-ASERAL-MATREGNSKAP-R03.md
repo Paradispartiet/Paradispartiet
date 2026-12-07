@@ -86,3 +86,7 @@ Kontroll 7. desember 2026. Hentet komplette semikolonseparerte CSV-filer fra Lan
 | M42 | Foretaksposter i slakteleveransedata | 42 | foretak | S6 |
 
 Slaktsummen omfatter alle registrerte dyreslag, men ikke ull (12 050,7 kg). Delmengdene summeres én gang. Meieridata utelater lokal foredling, slaktedata utelater leieslakt. Foretaksplassering er ikke nødvendigvis produksjonssted, og leveranse til industri er ikke lokal mattilførsel. Slaktevekt inkluderer ikke bare spiselig kjøtt. Ingen konvertering til kcal uten dokumenterte utbyttefaktorer, bearbeiding, avgang og tilbakelevering. Null avlssvin i SSB og registrert svinekjøttleveranse kan sameksistere fordi kategoriene er forskjellige. Fôrtilførsel og innsatsvarer er ikke kartlagt. Matbalansens ukjente felt beholdes; selvforsyningsgrad fortsatt ukjent.
+
+## Interaktiv visning R03.3
+
+Laboratoriet leser de 42 eksisterende referansepostene direkte. Fire filtre skiller jordbruksareal, vekster, husdyr og råvareleveranser. Slaktekategorier vises separat fra meierileveranser. Behovsscenarioet for 896 innbyggere er ikke en målt matbalanse; netto lokal levering og dekningsgrad vises som ukjent. Ingen automatisk overføring til V5/V8 eller endring av øktlager. Råvarefilene ble kontrollsummert på nytt før integrasjonen.
