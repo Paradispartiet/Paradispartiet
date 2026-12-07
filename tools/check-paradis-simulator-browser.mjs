@@ -239,6 +239,10 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await page.locator('#r07-evidence-cards article').count(),2);
    await page.locator('#r07-task').selectOption('UTD-03');
    assert.equal(await page.locator('#r07-evidence-cards article').count(),9);
+   assert.equal(await page.locator('#r07-cost-cards article').count(),2);
+   assert.equal(await page.locator('#r07-cost-overview [data-cost-overview]').count(),16);
+   assert.equal(await page.locator('#r07-money-baseline').inputValue(),'');
+   assert.ok((await page.locator('[data-cost-id="F06"]').textContent()).includes('Tilordnet valgt oppgave: ukjent'));
    assert.ok((await page.locator('[data-evidence-ref="R05.2:T03"] strong').textContent()).includes('14'));
    assert.equal(await page.locator('#r07-work-existing').inputValue(),'');
    assert.equal(await page.locator('#r07-money-baseline').inputValue(),'');
@@ -247,6 +251,7 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.ok((await page.locator('[data-evidence-ref="R04.2:forbruk"] strong').textContent()).includes('27,78'));
    await page.locator('#r07-task').selectOption('DIG-01');
    assert.equal(await page.locator('#r07-evidence-cards article').count(),0);
+   assert.equal(await page.locator('#r07-cost-cards article').count(),0);
    await page.locator('#r07-group').selectOption('HEL');
    assert.equal(await page.locator('#r07-task option').count(),8);
    await page.locator('#r07-task').selectOption('HEL-01');

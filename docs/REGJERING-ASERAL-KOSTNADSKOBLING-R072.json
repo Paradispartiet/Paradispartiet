@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "geography": "4224 Åseral",
+  "period": "2025",
+  "status": "foreløpig tematisk kobling, ingen kostnadsfordeling",
+  "sourceRegister": "REGJERING-ASERAL-OKONOMIREGNSKAP-R06.json",
+  "rows": [
+    {
+      "id": "F01",
+      "taskIds": [
+        "MAT-01",
+        "ENE-01"
+      ],
+      "note": "Deler av nærings- og landbruksutgiftene kan være relevante. Kraftrettigheter er en delpost; ikke legg 48 mill. til gruppen.",
+      "allocatedNok": null
+    },
+    {
+      "id": "F02",
+      "taskIds": [
+        "HEL-01",
+        "HEL-03",
+        "HEL-04",
+        "HEL-05",
+        "HEL-06",
+        "HEL-07",
+        "HEL-08"
+      ],
+      "note": "Kommunal helse og omsorg; ikke regional spesialisthelse eller ubetalt omsorg.",
+      "allocatedNok": null
+    },
+    {
+      "id": "F03",
+      "taskIds": [
+        "UTD-01",
+        "UTD-03",
+        "UTD-04"
+      ],
+      "note": "Grunnskole, SFO og voksenopplæring må skilles før fordeling.",
+      "allocatedNok": null
+    },
+    {
+      "id": "F04",
+      "taskIds": [
+        "SAM-05"
+      ],
+      "note": "Administrasjon, pensjon og fellesutgifter er tverrgående; ikke hele beløpet til regnskapsarbeid.",
+      "allocatedNok": null
+    },
+    {
+      "id": "F05",
+      "taskIds": [
+        "ENE-02",
+        "ENE-03"
+      ],
+      "note": "Vann, avløp og renovasjon må avgrenses per funksjon og finansieringsform.",
+      "allocatedNok": null
+    },
+    {
+      "id": "F06",
+      "taskIds": [
+        "UTD-03"
+      ],
+      "note": "Barnehage er en del av oppgaven, som også omfatter SFO. Brutto er ikke netto kostnad.",
+      "allocatedNok": null
+    },
+    {
+      "id": "F07",
+      "taskIds": [
+        "UTD-05",
+        "UTD-06",
+        "BOL-05"
+      ],
+      "note": "Kultur, idrett og fritid; fellesarenaer kan overlappe andre funksjoner.",
+      "allocatedNok": null
+    },
+    {
+      "id": "F08",
+      "taskIds": [
+        "SAM-01",
+        "SAM-02"
+      ],
+      "note": "Sosialtjenester og NAV; ytelser skilles fra tjenestedrift.",
+      "allocatedNok": null
+    },
+    {
+      "id": "F09",
+      "taskIds": [
+        "BOL-04",
+        "BOL-01"
+      ],
+      "note": "Plan, byggesak og miljø er bredere enn boligoppgavene.",
+      "allocatedNok": null
+    },
+    {
+      "id": "F10",
+      "taskIds": [
+        "TRA-01",
+        "TRA-03",
+        "TRA-04"
+      ],
+      "note": "Kommunale veier og samferdsel; fylkeskommunale og statlige leveranser må holdes utenfor.",
+      "allocatedNok": null
+    },
+    {
+      "id": "F11",
+      "taskIds": [
+        "VER-01",
+        "VER-02"
+      ],
+      "note": "Politisk styring og kontroll; ikke hele det uavhengige rettighetsvernet.",
+      "allocatedNok": null
+    },
+    {
+      "id": "F12",
+      "taskIds": [
+        "VER-03"
+      ],
+      "note": "Brann og beredskap, ikke nødvendigvis hele den regionale tjenesten.",
+      "allocatedNok": null
+    },
+    {
+      "id": "F13",
+      "taskIds": [
+        "BOL-01",
+        "BOL-03"
+      ],
+      "note": "Kommunal boligdrift; investering og eksisterende boligformue er separate størrelser.",
+      "allocatedNok": null
+    },
+    {
+      "id": "F14",
+      "taskIds": [],
+      "note": "Barnevern mangler egen uttrykkelig oppgave i 49-registeret. Behold gruppen ufordelt.",
+      "allocatedNok": null
+    },
+    {
+      "id": "F15",
+      "taskIds": [],
+      "note": "Interkommunalt samarbeid og annet er ikke tilstrekkelig spesifisert. Avstem underleveranser først.",
+      "allocatedNok": null
+    },
+    {
+      "id": "F16",
+      "taskIds": [],
+      "note": "Kirke, livssyn og gravplasser mangler en presis oppgaveavgrensning. Behold gruppen ufordelt.",
+      "allocatedNok": null
+    }
+  ],
+  "limitations": [
+    "Beløp gjenbrukes fra R06, ikke ny kildeverifisering.",
+    "En tjenestegruppe kan vises ved flere oppgaver; den telles én gang i gruppeoversikten.",
+    "Ingen beløp er tilordnet en oppgave. Ingen automatisk import, ingen innsparing utledet.",
+    "Kommunale utgifter er ikke hele samfunnets kostnader."
+  ]
+}
