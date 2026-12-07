@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "geography": "4224 Åseral",
+  "checked": "2026-12-07",
+  "sources": {
+    "S1": {
+      "name": "SSB tabell 12658",
+      "url": "https://data.ssb.no/api/pxwebapi/v2/tables/12658/data?lang=no&outputFormat=html",
+      "period": "2025",
+      "verification": "Direkte offentlig HTML-uttrekk fra statistikk-API, år og kolonneoverskrifter samt Åseral-rad kontrollert.",
+      "scope": "driftssenter"
+    },
+    "S2": {
+      "name": "NIBIO – Totalt jordbruksareal der det ikke er utbetalt produksjonstilskudd",
+      "url": "https://www.nibio.no/tema/jord/arealressurser/andre-kart/jordbruksareal-som-kan-vaere-ute-av-drift/_/attachment/inline/ea8cec68-a46e-4577-b05a-23e2142850a1%3A4d8f2eac9e6a236e6662b0297e9f49a578147e51/totalt_jordbruksareal_som_kan_vare_uteavdrift_2025.pdf#page=10",
+      "period": "Søknadsår 2025",
+      "published": "2026-04-09",
+      "page": 10,
+      "verification": "PDF-side 10 visuelt kontrollert.",
+      "scope": "kommunegrense"
+    }
+  },
+  "observations": [
+    {
+      "id": "M01",
+      "indicator": "Jordbruksareal i drift",
+      "value": 9749,
+      "unit": "daa",
+      "source": "S1",
+      "boundary": "Driftssenter",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Kan omfatte areal i andre kommuner."
+    },
+    {
+      "id": "M02",
+      "indicator": "Leid jordbruksareal i drift",
+      "value": 6768,
+      "unit": "daa",
+      "source": "S1",
+      "boundary": "Driftssenter",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Delmengde av M01."
+    },
+    {
+      "id": "M03",
+      "indicator": "Andel leid jordbruksareal",
+      "value": 69,
+      "unit": "prosent",
+      "source": "S1",
+      "boundary": "Driftssenter",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "SSBs avrundede prosent."
+    },
+    {
+      "id": "M04",
+      "indicator": "Jordbruksbedrifter",
+      "value": 43,
+      "unit": "bedrifter",
+      "source": "S1",
+      "boundary": "Driftssenter",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Ikke antall gårdseiendommer eller årsverk."
+    },
+    {
+      "id": "M05",
+      "indicator": "Jordbruksbedrifter med jordleie",
+      "value": 37,
+      "unit": "bedrifter",
+      "source": "S1",
+      "boundary": "Driftssenter",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Delmengde av M04."
+    },
+    {
+      "id": "M06",
+      "indicator": "Andel jordbruksbedrifter med jordleie",
+      "value": 86,
+      "unit": "prosent",
+      "source": "S1",
+      "boundary": "Driftssenter",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "SSBs avrundede prosent."
+    },
+    {
+      "id": "M07",
+      "indicator": "Kartlagt jordbruksareal i AR5",
+      "value": 9711,
+      "unit": "daa",
+      "source": "S2",
+      "boundary": "Kommunegrense",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Kartlagt areal, ikke dokumentert årlig avling."
+    },
+    {
+      "id": "M08",
+      "indicator": "Areal oppført i søknader om produksjonstilskudd",
+      "value": 8947,
+      "unit": "daa",
+      "source": "S2",
+      "boundary": "Kommunegrense",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Ikke målt levert mat."
+    },
+    {
+      "id": "M09",
+      "indicator": "Areal som kan være ute av drift",
+      "value": 764,
+      "unit": "daa",
+      "source": "S2",
+      "boundary": "Kommunegrense",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Indikator, ikke bekreftet ledig eller egnet areal."
+    },
+    {
+      "id": "M10",
+      "indicator": "Herav utenfor landbrukseiendom",
+      "value": 292,
+      "unit": "daa",
+      "source": "S2",
+      "boundary": "Kommunegrense",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Delmengde av M09."
+    },
+    {
+      "id": "M11",
+      "indicator": "Andel areal som kan være ute av drift",
+      "value": 7.9,
+      "unit": "prosent",
+      "source": "S2",
+      "boundary": "Kommunegrense",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "NIBIOs avrundede indikator."
+    }
+  ],
+  "derived": {
+    "notRentedArea": {
+      "value": 2981,
+      "unit": "daa",
+      "inputs": [
+        "M01",
+        "M02"
+      ],
+      "formula": "M01-M02",
+      "status": "avledet"
+    },
+    "ar5Difference": {
+      "value": 764,
+      "unit": "daa",
+      "inputs": [
+        "M07",
+        "M08"
+      ],
+      "formula": "M07-M08",
+      "status": "avledet"
+    },
+    "scenario": {
+      "population": 896,
+      "kcalPerPersonDay": 2450,
+      "dailyKcal": 2195200,
+      "annualKcal": 801248000,
+      "reserveDaysIllustrative": 45,
+      "reserveKcal": 98784000,
+      "status": "scenario",
+      "populationSource": "REGJERING-LOKAL-REFERANSE-ASERAL.json A01"
+    }
+  },
+  "foodBalance": {
+    "period": null,
+    "commodityRows": [],
+    "productionEdibleKcal": null,
+    "externalDeliveriesKcal": null,
+    "externalDispatchKcal": null,
+    "openingStockKcal": null,
+    "closingStockKcal": null,
+    "lossKcal": null,
+    "otherNonFoodUsesKcal": null,
+    "localDeliveredKcal": null,
+    "coverage": null
+  },
+  "limits": [
+    "Arealer med ulike systemgrenser må ikke summeres eller tolkes som differanse i faktisk drift.",
+    "Leie er ikke ledighet, og tilskuddsindikatoren er ikke verifisert dyrkingsreserve.",
+    "Ingen matmengde eller energi beregnes fra dekar uten målt avling, utbytte og forsyningsstrømmer.",
+    "Ingen automatisk import til V5/V8."
+  ]
+}
