@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "geography": "4224 Åseral",
+  "period": "2025",
+  "priceBasis": "løpende 2025-kroner",
+  "checked": "2026-12-07",
+  "sources": {
+    "S1": {
+      "name": "SSB Kommunefakta",
+      "url": "https://www.ssb.no/kommunefakta/aseral",
+      "tables": [
+        "12137",
+        "12134"
+      ],
+      "status": "primary",
+      "period": "2025"
+    },
+    "S2": {
+      "name": "SSB 06913 – befolkningsendringer",
+      "url": "https://www.ssb.no/statbank/table/06913?loadedQueryId=10082332&timeType=item",
+      "status": "primary table excerpt",
+      "period": "2025"
+    },
+    "S3": {
+      "name": "KommuneProfilen – kommuneregnskap",
+      "url": "https://kommuneprofilen.no/Profil/Okonomi/Bench/okonomi_komm_oversyn_bench.aspx",
+      "status": "secondary, totals reconciled with SSB per-capita indicators",
+      "period": "2025"
+    },
+    "S4": {
+      "name": "Avdekk – tjenesteutgifter",
+      "url": "https://avdekk.no/kommune/aseral/regnskap",
+      "tables": [
+        "12367",
+        "13543",
+        "13557",
+        "13545"
+      ],
+      "status": "secondary, grouped and rounded; independent primary extract pending",
+      "period": "2025"
+    },
+    "S5": {
+      "name": "SSB 12143 – finansielle nøkkeltall",
+      "url": "https://www.ssb.no/statbank/table/12143/?rxid=d727c9a3-6d39-4285-8f8f-3563a9f00d74",
+      "status": "primary indexed excerpt; displayed absolute amounts need scope/unit confirmation",
+      "period": "2025"
+    }
+  },
+  "existingReferences": {
+    "expensesPerCapita": "REGJERING-LOKAL-REFERANSE-ASERAL.json:A12",
+    "revenuesPerCapita": "REGJERING-LOKAL-REFERANSE-ASERAL.json:A13",
+    "netOperatingResultPercent": "REGJERING-LOKAL-REFERANSE-ASERAL.json:A14"
+  },
+  "baseline": {
+    "populationEndYear": {
+      "value": 904,
+      "source": "S2"
+    },
+    "grossOperatingRevenue": {
+      "value": 299100000,
+      "source": "S3"
+    },
+    "grossOperatingExpense": {
+      "value": 317954000,
+      "source": "S3"
+    },
+    "grossOperatingResult": {
+      "value": -18854000,
+      "source": "S3"
+    },
+    "netOperatingResult": {
+      "value": 28458000,
+      "source": "S3"
+    },
+    "netLoanDebt": {
+      "value": 115142000,
+      "source": "S3",
+      "status": "secondary; corroborated by indexed S5, scope to confirm"
+    }
+  },
+  "checks": {
+    "revenuePerCapita": 330863,
+    "expensePerCapita": 351719,
+    "netResultPercent": 9.5,
+    "grossResult": -18854000,
+    "unexplainedBridgeNok": 47312000,
+    "bridgeNote": "Arithmetic bridge, not a measured financial-income or expense category; depreciation reversal, financial items and other adjustments require detail."
+  },
+  "serviceView": {
+    "source": "S4",
+    "scope": "Brutto driftsutgifter gruppert av sekundærkilden fra KOSTRA 12367; ikke avstemt med hovedregnskapet",
+    "status": "foreløpig",
+    "reportedTotalMillionNok": 302.4,
+    "rows": [
+      {
+        "id": "F01",
+        "name": "Næring og landbruk",
+        "millionNok": 68.5
+      },
+      {
+        "id": "F02",
+        "name": "Helse og omsorg",
+        "millionNok": 65.3
+      },
+      {
+        "id": "F03",
+        "name": "Grunnskole, SFO og voksenopplæring",
+        "millionNok": 41.7
+      },
+      {
+        "id": "F04",
+        "name": "Administrasjon, pensjon og fellesutgifter",
+        "millionNok": 28.7
+      },
+      {
+        "id": "F05",
+        "name": "Vann, avløp og renovasjon",
+        "millionNok": 25.7
+      },
+      {
+        "id": "F06",
+        "name": "Barnehage",
+        "millionNok": 15.3
+      },
+      {
+        "id": "F07",
+        "name": "Kultur, idrett og fritid",
+        "millionNok": 13.6
+      },
+      {
+        "id": "F08",
+        "name": "Sosiale tjenester og NAV",
+        "millionNok": 8.6
+      },
+      {
+        "id": "F09",
+        "name": "Plan, byggesak og miljø",
+        "millionNok": 8.3
+      },
+      {
+        "id": "F10",
+        "name": "Veier og samferdsel",
+        "millionNok": 7.2
+      },
+      {
+        "id": "F11",
+        "name": "Politisk styring og kontroll",
+        "millionNok": 5.1
+      },
+      {
+        "id": "F12",
+        "name": "Brann og beredskap",
+        "millionNok": 3.6
+      },
+      {
+        "id": "F13",
+        "name": "Kommunale boliger",
+        "millionNok": 3.6
+      },
+      {
+        "id": "F14",
+        "name": "Barnevern",
+        "millionNok": 3.1
+      },
+      {
+        "id": "F15",
+        "name": "Interkommunalt samarbeid og annet",
+        "millionNok": 2.5
+      },
+      {
+        "id": "F16",
+        "name": "Kirke, livssyn og gravplasser",
+        "millionNok": 1.7
+      }
+    ],
+    "sumRoundedRowsMillionNok": 302.5,
+    "roundingDifferenceMillionNok": -0.1,
+    "reportedPowerRightsMillionNok": 48,
+    "powerRightsNote": "Del av næring og landbruk; ikke en ekstra post eller ny finansieringskilde."
+  },
+  "otherSourceView": {
+    "source": "S4",
+    "operatingRevenueMillionNok": 237.3,
+    "operatingExpenseMillionNok": 252.9,
+    "netResultMillionNok": 28.6,
+    "netResultPercent": 12.1,
+    "investmentExpenseMillionNok": 16,
+    "investmentIncomeMillionNok": 4.2,
+    "loanDebtExcludingPensionsMillionNok": 129,
+    "dispositionFundMillionNok": 182.4,
+    "status": "ikke avstemt mot S1/S3; ikke bland med hovedregnskap eller bruk som disponibel finansiering"
+  },
+  "transition": {
+    "boundary": null,
+    "retainedOperatingNok": null,
+    "newOperatingNok": null,
+    "transitionOperatingNok": null,
+    "netInvestmentNok": null,
+    "revenueChangeNok": null,
+    "newRecurringFundingNok": null,
+    "newCapitalFundingNok": null,
+    "netFinancingGapNok": null
+  },
+  "limits": [
+    "Kommunekonsern er ikke hele samfunnsøkonomien; stat, fylke, husholdninger og næringsliv mangler.",
+    "Ikke bruk 896 fra 2026 som nevner i 2025-regnskap.",
+    "Driftsresultat er ikke fri likviditet. Gjeld, fond og investeringer er ulike beholdninger og strømmer.",
+    "Tjenestegrupper fra sekundærkilde må avstemmes mot funksjoner og arter før V2/V3; ingen dobbeltføring.",
+    "Ingen automatisk import eller antatte innsparinger."
+  ]
+}
