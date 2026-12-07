@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "status": "samordningshypoteser, ikke vedtatte tiltak",
+  "sourceRegister": "REGJERING-OPPGAVEREGISTER-1000.json",
+  "packages": [
+    {
+      "id": "S01",
+      "name": "Felles byggdrift og vedlikehold",
+      "tasks": [
+        "BOL-02",
+        "BOL-03",
+        "BOL-05",
+        "UTD-03",
+        "UTD-05",
+        "HEL-04",
+        "ENE-04",
+        "TRA-04"
+      ],
+      "resources": [
+        "byggdrift",
+        "fagpersonell",
+        "utstyr"
+      ],
+      "hypothesis": "Samordne planlagte tilsyn, reservedeler og vedlikehold av eksisterende bygg og utearealer, med separate ansvar for kritiske anlegg.",
+      "baseline": "Registrer eksisterende vedlikeholdsordre per anlegg, utførte timer, kjøpte tjenester, feil og etterslep.",
+      "measurement": "Sammenlign samme anleggsportefølje og vedlikeholdsstandard før og etter. Mål driftsminutter, materialkostnader, nedetid og etterslep.",
+      "safeguard": "Ikke utsett lovpålagte eller sikkerhetskritiske tiltak; omsorgs- og barneområder krever særskilt tilgang og fagansvar.",
+      "boundary": "Ikke før energibesparelse eller reparerte produkter som egen vedlikeholdsgevinst hvis de allerede inngår i S03 eller S04.",
+      "savedMinutes": null,
+      "savedNok": null,
+      "savedEnergyKWh": null
+    },
+    {
+      "id": "S02",
+      "name": "Matforsyning og transport",
+      "tasks": [
+        "MAT-01",
+        "MAT-03",
+        "MAT-04",
+        "MAT-05",
+        "MAT-06",
+        "MAT-07",
+        "TRA-02",
+        "TRA-03",
+        "ENE-03"
+      ],
+      "resources": [
+        "transport",
+        "lager",
+        "mat"
+      ],
+      "hypothesis": "Samordne egnede vareleveranser, mottak, kjølekjede og returstrømmer der eksisterende transportkapasitet tillater det.",
+      "baseline": "Mål leveranser per rute, kjøretøytype, fyllingsgrad, kilometer, arbeidstid, matvolum og svinn.",
+      "measurement": "Sammenlign leverte mengder og kvalitet; mål kjøretimer, kilometer, lagerarbeid, svinn og kostnader. Skill avfall og persontransport.",
+      "safeguard": "Mattrygghet, kjølekjede, leveringspresisjon og individuell særtransport. Ingen blanding av uforenlige lasttyper.",
+      "boundary": "Transportgevinst registreres én gang for samordnet rute, ikke hos både avsender, mottaker og transportør.",
+      "savedMinutes": null,
+      "savedNok": null,
+      "savedEnergyKWh": null
+    },
+    {
+      "id": "S03",
+      "name": "Energibruk, bygg og kjølekjede",
+      "tasks": [
+        "ENE-01",
+        "ENE-02",
+        "ENE-04",
+        "BOL-02",
+        "BOL-03",
+        "MAT-03",
+        "MAT-05",
+        "HEL-04"
+      ],
+      "resources": [
+        "energi",
+        "byggdrift",
+        "lager"
+      ],
+      "hypothesis": "Undersøk energieffektivisering og tidsstyring av fleksible laster i eksisterende bygg og matanlegg. Vurder varmegjenvinning der det teknisk passer.",
+      "baseline": "Mål strøm og annen energi separat per anlegg, driftstid, temperatur, effekt og tjenesteleveranse. Elhub-årsforbruket er kun kommunereferanse.",
+      "measurement": "Sammenlign vær- og aktivitetskorrigert kWh, samtidig effekt, kostnader og investerings-/vedlikeholdsbehov.",
+      "safeguard": "Ikke avbryt nødvendig oppvarming, kjøling, vannforsyning eller helsetjeneste; faglig kontroll og reserve.",
+      "boundary": "kWh og kW er ulike størrelser; ikke verdsett energi og spart strømregning som to pengebesparelser.",
+      "savedMinutes": null,
+      "savedNok": null,
+      "savedEnergyKWh": null
+    },
+    {
+      "id": "S04",
+      "name": "Innkjøp, reparasjon og ombruk",
+      "tasks": [
+        "DIG-01",
+        "DIG-02",
+        "BOL-02",
+        "BOL-03",
+        "ENE-03",
+        "ENE-04",
+        "MAT-04",
+        "SAM-05"
+      ],
+      "resources": [
+        "utstyr",
+        "materialer",
+        "innkjøp",
+        "fagpersonell"
+      ],
+      "hypothesis": "Del egnede produktspesifikasjoner, reservedelsoversikter og reparasjonskapasitet på tvers av tjenestene.",
+      "baseline": "Registrer innkjøp per produktgruppe, brukstid, utskifting, reparasjonskostnad og avfallsstrømmer.",
+      "measurement": "Mål likeverdig funksjon over levetid, netto investering, vedlikehold, materialbruk og faktisk utskifting.",
+      "safeguard": "Produktsikkerhet, kvalitet, hygienekrav, konkurranse og forsyningssikkerhet; ingen reparasjon uten nødvendig kompetanse.",
+      "boundary": "Unngå å føre unngått nykjøp som både investeringsreduksjon og redusert drift; avstem mot S01.",
+      "savedMinutes": null,
+      "savedNok": null,
+      "savedEnergyKWh": null
+    },
+    {
+      "id": "S05",
+      "name": "Felles digitale støtteprosesser",
+      "tasks": [
+        "DIG-03",
+        "DIG-04",
+        "DIG-05",
+        "BOL-01",
+        "BOL-04",
+        "HEL-07",
+        "SAM-01",
+        "SAM-02",
+        "SAM-05",
+        "VER-02"
+      ],
+      "resources": [
+        "digitaldrift",
+        "administrasjon"
+      ],
+      "hypothesis": "Gjenbruk åpne grensesnitt, tilgjengelige skjemaer og godkjente støtteprosesser, ikke en felles persondatabase.",
+      "baseline": "Mål gjentatt registrering, integrasjonsdrift, support, behandlingstid og feil per prosess.",
+      "measurement": "Sammenlign tidsbruk, drift, migreringskostnad, feil, tilgjengelighet og klageutfall. Inkluder sikkerhetsarbeid.",
+      "safeguard": "Formålsbegrensning, tilgangskontroll, taushetsplikt, uavhengig kontroll og betjent alternativ. Ikke automatiser rettighetsavgjørelser.",
+      "boundary": "Samme dokumentasjonsreduksjon må ikke føres hos flere virksomheter uten avstemte arbeidskomponenter.",
+      "savedMinutes": null,
+      "savedNok": null,
+      "savedEnergyKWh": null
+    },
+    {
+      "id": "S06",
+      "name": "Felles lokaler og kulturarenaer",
+      "tasks": [
+        "BOL-05",
+        "UTD-04",
+        "UTD-05",
+        "UTD-06",
+        "UTD-02",
+        "SAM-04",
+        "DIG-05"
+      ],
+      "resources": [
+        "lokaler",
+        "byggdrift",
+        "fagpersonell"
+      ],
+      "hypothesis": "Undersøk sambruk av eksisterende bibliotek, verksteder og kulturarenaer til ulike tider fremfor unødvendig nybygg.",
+      "baseline": "Kartlegg faktisk bruk, åpningstider, egnethet, tilsyn, driftskostnader og tilgjengelig areal.",
+      "measurement": "Mål brukbare romtimer, deltakelse, driftstid, tilretteleggingskostnader og netto arealbehov.",
+      "safeguard": "Universell utforming, sikkerhet, kunstnerisk frihet og selvstendig tilgang; ikke regn opptatt areal som ledig.",
+      "boundary": "Byggdrift i S01 og energibruk i S03 er delgrunnlag, ikke ekstra gevinster.",
+      "savedMinutes": null,
+      "savedNok": null,
+      "savedEnergyKWh": null
+    },
+    {
+      "id": "S07",
+      "name": "Kompetanse, opplæring og frivillig deltakelse",
+      "tasks": [
+        "UTD-02",
+        "UTD-04",
+        "SAM-02",
+        "SAM-04",
+        "DIG-02",
+        "DIG-05",
+        "BOL-03",
+        "ENE-04",
+        "HEL-06"
+      ],
+      "resources": [
+        "fagpersonell",
+        "opplæring",
+        "administrasjon"
+      ],
+      "hypothesis": "Gjenbruk dokumentert opplæring og samordne frivillig oppgaveformidling med eksisterende fagmiljøer.",
+      "baseline": "Kartlegg kompetansekrav og faktisk avgrenset opplærings-, veilednings- og tjenestetid, ikke bare utdanningsnivå.",
+      "measurement": "Mål gjennomføring, faktisk kompetansedekning, veiledningstid, frafall og tjenestekvalitet.",
+      "safeguard": "Frivillighet, autorisasjonskrav, arbeidsvilkår, hvile og grunnrettigheter uavhengig av arbeid. Ikke erstatt nødvendig fagpersonell.",
+      "boundary": "Godskrevet opplæring føres separat fra utførte tjenester. Ingen automatisk timebesparelse fra utdanningsnivå.",
+      "savedMinutes": null,
+      "savedNok": null,
+      "savedEnergyKWh": null
+    },
+    {
+      "id": "S08",
+      "name": "Beredskap og kritisk forsyning",
+      "tasks": [
+        "HEL-08",
+        "VER-03",
+        "ENE-01",
+        "ENE-02",
+        "ENE-04",
+        "MAT-05",
+        "TRA-02",
+        "DIG-04",
+        "HEL-04"
+      ],
+      "resources": [
+        "beredskap",
+        "energi",
+        "transport",
+        "lager",
+        "digitaldrift"
+      ],
+      "hypothesis": "Samordne øvelser og grensesnitt mellom eksisterende beredskapsfunksjoner. Behold separate reserver når samtidige hendelser krever det.",
+      "baseline": "Registrer dekningskrav, reservetid, vaktkapasitet og samtidige hendelser per ansvarlig tjeneste.",
+      "measurement": "Test tjenestedekning ved avbrudd, responstid, lagerhold, øvelseskostnad og gjenoppretting.",
+      "safeguard": "Ingen reduksjon av sikkerhetsmarginer uten faglig avstemming. Kritiske tjenester må kunne fungere ved samtidige bortfall.",
+      "boundary": "Delt reserve er ikke dobbelt tilgjengelig. Ikke regn normal driftsreduksjon og reservekapasitet som samme gevinst.",
+      "savedMinutes": null,
+      "savedNok": null,
+      "savedEnergyKWh": null
+    }
+  ],
+  "rules": [
+    "Oppgave- og ressurskoblinger viser mulig overlapp, ikke dokumentert gevinst.",
+    "Ingen samlet besparelse før målt sammenlignbart grunnlag, dedupliserte komponenter og kvalitetskontroll.",
+    "Ingen automatisk import i arbeids- eller økonomiregnskap.",
+    "Grunnleggende rettigheter uavhengig av arbeid."
+  ]
+}

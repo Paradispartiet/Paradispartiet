@@ -243,6 +243,14 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.locator('#r07-task').selectOption('UTD-03');
    assert.equal(await page.locator('#r07-evidence-cards article').count(),9);
    assert.equal(await page.locator('#r07-analysis-card').getAttribute('data-approach'),'videreføre');
+   assert.equal(await page.locator('#r07-coord-cards article').count(),1);
+   await page.locator('#r07-coord-details summary').click();
+   await page.locator('#r07-coord-filter').selectOption('all');
+   assert.equal(await page.locator('#r07-coord-cards article').count(),8);
+   assert.ok((await page.locator('[data-coord-id="S03"]').textContent()).includes('Målt netto gevinst: ukjent'));
+   await page.locator('#r07-coord-filter').selectOption('related');
+   assert.equal(await page.locator('#r07-coord-cards article').count(),1);
+   await page.locator('#r07-coord-details summary').click();
    assert.equal(await page.locator('#r07-cost-cards article').count(),2);
    assert.equal(await page.locator('#r07-cost-overview [data-cost-overview]').count(),16);
    assert.equal(await page.locator('#r07-money-baseline').inputValue(),'');

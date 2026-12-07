@@ -3,6 +3,7 @@ import {reconcileTasks} from './paradis-omstillingslaboratorium.mjs';
 import {taskEvidence} from './paradis-omstillings-evidence.mjs';
 import {readCostLinks,taskCostLinks} from './paradis-omstillings-cost.mjs';
 import {readAnalysis} from './paradis-omstillings-analysis.mjs';
+import {readCoordination,taskCoordination,packageOverlaps} from './paradis-omstillings-coordination.mjs';
 import {workFields,draftKey,cleanDraft,toPlan,parseInteger,readDraft,saveDraft} from './paradis-omstillings-draft.mjs';
 const el=id=>document.getElementById(id),make=(tag,v,cls)=>{const n=document.createElement(tag);if(v!==undefined)n.textContent=v;if(cls)n.className=cls;return n;};
 const globalKeys=['period','boundary','source','baselineControlSource','baselineControlNok','basis'],flags=['disjointVerified','rightsProtected'],metaKeys=['period','boundary','source','workComponentIds','costComponentIds'];
@@ -54,7 +55,23 @@ async function init(){
   list.dataset.approach=a.approach;
   list.append(make('h3','Første hypotese: '+a.approach),make('p',a.hypothesis),make('p','Mål før og etter: '+a.measure),make('p','Vern: '+a.safeguard),make('strong','Dokumentert besparelse: ukjent'));
  }
+ let coordination=null;
+ try{coordination=readCoordination(await get('REGJERING-OMSTILLINGSSAMORDNING-R074'),master);}catch{}
+ const coordFilter=el('r07-coord-filter');
+ function showCoordination(id){
+  const list=el('r07-coord-cards');list.replaceChildren();
+  if(!coordination){el('r07-coord-status').textContent='Samordningsregister utilgjengelig.';return;}
+  const related=taskCoordination(coordination,id),rows=coordFilter.value==='all'?coordination.rows:related;
+  el('r07-coord-status').textContent=related.length+' pakker knyttet til valgt oppgave · '+coordination.rows.length+' pakker totalt · '+coordination.taskCount+' unike oppgaver. Mulige gevinster er ukjente.';
+  for(const p of rows){
+   const item=make('article',undefined,'lab-module local-reference-card');item.dataset.coordId=p.id;
+   const overlaps=packageOverlaps(coordination,p.id).map(o=>(o.a===p.id?o.b:o.a)+' ('+[...o.tasks,...o.resources].join(', ')+')');
+   item.append(make('h3',p.id+' · '+p.name),make('p',p.hypothesis),make('p','Berørte oppgaver: '+p.tasks.join(', ')),make('p','Førmåling: '+p.baseline),make('p','Etterkontroll: '+p.measurement),make('p','Vern: '+p.safeguard),make('p','Avgrensning: '+p.boundary),make('p','Mulig overlapp med: '+(overlaps.join('; ')||'ingen identifisert i registeret')),make('strong','Målt netto gevinst: ukjent'));
+   list.append(item);
+  }
+ }
  let draft=readDraft(storage,master).draft,selected=master.tasks[0].id;
+ coordFilter.disabled=!coordination;coordFilter.addEventListener('change',()=>showCoordination(selected));
  const group=el('r07-group'),taskSelect=el('r07-task'),row=el('r07-row');
  const task=()=>master.tasks.find(t=>t.id===selected);
  const empty=()=>({source:'',period:'',boundary:'',workComponentIds:'',costComponentIds:'',careKind:'',work:Object.fromEntries(workFields.map(([k])=>[k,''])),money:Object.fromEntries(fields.map(([k])=>[k,'']))});
@@ -73,6 +90,7 @@ async function init(){
   showEvidence(selected);
   showCosts(selected);
   showAnalysis(selected);
+  showCoordination(selected);
   el('r07-care').hidden=t.accountingType!=='careSeparateAssessment';el('r07-care-kind').value=r.careKind||'';
   for(const k of metaKeys)el('r07-row-'+k).value=r[k]||'';
   for(const [section,keys] of [['work',workFields],['money',fields]])for(const [k,,signed] of keys){const input=el('r07-'+section+'-'+k);input.value=r[section]?.[k]||'';mark(input,!!signed);}
