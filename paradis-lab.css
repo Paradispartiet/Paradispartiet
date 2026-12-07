@@ -8,3 +8,5 @@
 #energy-reference-mode{max-width:100%}.energy-balance-row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:8px;padding:8px 0;border-top:1px solid #34383b;overflow-wrap:anywhere}.energy-balance-row strong{text-align:right}#energy-reference summary{cursor:pointer;min-height:44px;align-content:center}
 
 #elhub-group{max-width:100%}
+
+#work-task-filter{max-width:100%}.work-ref-check{display:flex;gap:8px;align-items:center;min-height:44px}#work-ref summary{cursor:pointer;min-height:44px;align-content:center}
