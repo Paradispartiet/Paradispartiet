@@ -33,3 +33,37 @@ Dette er eksisterende scenarioforutsetninger, ikke individuell rasjon, dokumente
 Kartlegg først faktiske volum av melk, kjøtt, egg, korn, poteter, grønnsaker og øvrige varer, samt regionale leveranser og bearbeiding. Registrer separat spiselig produksjon, tilførsel utenfra, avgang ut av kommunen, lagerendring, tap og øvrig ikke-matbruk. Velg samme måleperiode og avgrensning, unngå dobbelttelling av råvare og ferdigvare, bruk dokumenterte spiselige utbytte- og energifaktorer. Konsolidert netto lokal levering = inngående lager + spiselig produksjon + ekstern tilførsel − ekstern avgang − utgående lager − tap − øvrig bruk, med samme regnskapsgrense og kontroll for dobbeltføring. Kalorier alene dokumenterer ikke ernæringsdekning. Ingen av de ukjente strømmer fylles med null. Registrer bare aggregater, ikke persondata.
 
 Neste kildeuttak: SSB 06462 (jordbruksareal etter vekst, direkte lesbart uttrekk ikke tilgjengelig i denne runden), kommunefordelt husdyrstatistikk, Landbruksdirektoratets leveransedata, regional bearbeiding og lokale handels-/lagerdata. Ingen konklusjon om selvforsyning eller behov for mer jordbruksareal. Ingen automatisk overføring til V5/V8.
+
+## R03.1 – vekstfordeling og husdyrhold
+
+Oppslag 7. desember 2026. [SSB 06462](https://www.ssb.no/statbank/table/06462/?rxid=d6be6ede-0e5a-4020-8fa9-b64d1d8d3877) er kontrollert via indeksert tabellutdrag, og [SSB 06447](https://data.ssb.no/api/pxwebapi/v2/tables/06447/data?lang=no&outputFormat=html) via direkte API-uttrekk. Begge gjelder 2025. 21 nye indikatorer; M01 gjenbrukes som totalareal. Delmengder summeres ikke med totaler.
+
+| ID | Indikator | Verdi | Enhet | Kilde |
+| --- | --- | ---: | --- | --- |
+| M12 | Fulldyrket jord | 6412 | daa | S3 |
+| M13 | Åker og hage | 0 | daa | S3 |
+| M14 | Korn og oljevekster til modning | 0 | daa | S3 |
+| M15 | Hvete | 0 | daa | S3 |
+| M16 | Bygg | 0 | daa | S3 |
+| M17 | Havre | 0 | daa | S3 |
+| M18 | Poteter | 0 | daa | S3 |
+| M19 | Grønnfôr- og silovekster | 0 | daa | S3 |
+| M20 | Grønnsaker på friland | 0 | daa | S3 |
+| M21 | Eng til slått og beite | 9749 | daa | S3 |
+| M22 | Fulldyrket eng | 6412 | daa | S3 |
+| M23 | Annen eng og beite | 3337 | daa | S3 |
+| M24 | Storfe i alt | 953 | dyr | S4 |
+| M25 | Kyr i alt | 404 | dyr | S4 |
+| M26 | Melkekyr | 170 | dyr | S4 |
+| M27 | Ammekyr | 234 | dyr | S4 |
+| M28 | Andre storfe | 549 | dyr | S4 |
+| M29 | Sau over ett år | 3057 | dyr | S4 |
+| M30 | Melkegeiter | 0 | dyr | S4 |
+| M31 | Avlssvin i alt | 0 | dyr | S4 |
+| M32 | Høner | 0 | dyr | S4 |
+
+Hele registrerte jordbruksarealet i drift (9 749 daa) er eng til slått og beite: 6 412 daa fulldyrket eng og 3 337 daa annen eng og beite. Dette beskriver nåværende arealbruk, ikke jordens egnethet for andre vekster. Null registrert åker- og hageareal er ikke bevis for fravær av private kjøkkenhager eller matforsyning utenfra. Husdyrtallene er bestander, ikke årsproduksjon. 170 melkekyr og 234 ammekyr utgjør 404 kyr; kyr og 549 øvrige storfe utgjør 953 storfe. 3 057 sauer over ett år inkluderer ikke lam. Avlssvin og høner er kategorier i statistikken, ikke grunnlag for å sette kjøtt- eller eggtilførsel til null.
+
+### Neste måling av råvareleveranser
+
+[Landbruksdirektoratets råvarestatistikk](https://www.landbruksdirektoratet.no/nb/statistikk-og-utviklingstrekk/jordbruk/utvikling-i-jordbruket/ravarestatistikk) gir leveranser etter kommune. [Datasett for meierileveranser 2025](https://data.norge.no/nb/datasets/ab9ed61d-0e4a-38d8-8fe1-5f47a02b9433/leveranser-til-meieri-i-landbruket-2025) er identifisert; kommunesummen er ennå ikke hentet. Registrer bare aggregert kommunesum, ikke foretak eller personopplysninger. Bruk samme årsavgrensning for slakt og korn. Råvare ut av kommunen kan komme tilbake som ferdigvare; unngå dobbelttelling. Alle ukjente strømmer i foodBalance er uendret. Ingen beregnet lokal selvforsyningsgrad.
