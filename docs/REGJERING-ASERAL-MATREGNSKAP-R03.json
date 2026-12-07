@@ -33,6 +33,24 @@
       "period": "2025",
       "verification": "Direkte offentlig API-uttrekk i HTML: år, alle ni kolonneoverskrifter og rad 4224 Åseral kontrollert 7. desember 2026.",
       "scope": "Jordbruksbedriftenes geografiske statistikkavgrensning"
+    },
+    "S5": {
+      "name": "Landbruksdirektoratet – Leveranser til meieri 2025",
+      "url": "https://data.norge.no/nb/datasets/ab9ed61d-0e4a-38d8-8fe1-5f47a02b9433/leveranser-til-meieri-i-landbruket-2025",
+      "dataset": "https://github.com/LandbruksdirektoratetGIT/opendata/blob/main/datasets/leveransedata-melk/2025/dataset.csv",
+      "blob": "6cba5d62da20322d8c22791d004280a7e920e8bb",
+      "period": "2025",
+      "verification": "Hele CSV-filen lest, kommune 4224 filtrert, ni unike foretaksposter summert; blank geitemelk-kolonne beholdes ukjent.",
+      "scope": "Foretakets kommunenummer, ikke forbruk"
+    },
+    "S6": {
+      "name": "Landbruksdirektoratet – Leveranser til slakteri 2025",
+      "url": "https://data.norge.no/nb/datasets/2c8b2cdc-1f57-3511-98c4-494c35d9b40c/leveranser-til-slakteri-i-landbruket-i-2025",
+      "dataset": "https://github.com/LandbruksdirektoratetGIT/opendata/blob/main/datasets/leveransedata-slakt/2025/dataset.csv",
+      "blob": "4c66bd0d4b6f01f6bf177ae07f9957b4648fb77f",
+      "period": "2025",
+      "verification": "Hele CSV-filen lest, kommune 4224 filtrert, 42 unike foretaksposter; alle 23 mengdekolonner utfylt. Ull utelatt fra slaktsummen.",
+      "scope": "Foretakets kommunenummer, ikke spiselig mat"
     }
   },
   "observations": [
@@ -387,6 +405,116 @@
       "period": "2025",
       "status": "publisert statistikk",
       "note": "Registrert kategori, ikke dokumentert null eggtilførsel."
+    },
+    {
+      "id": "M33",
+      "indicator": "Kumelk levert til meieri",
+      "value": 860496,
+      "unit": "liter",
+      "source": "S5",
+      "boundary": "Foretakets kommunenummer 4224",
+      "period": "2025",
+      "status": "avledet fra offentlige rådata",
+      "note": "Utelater lokal foredling."
+    },
+    {
+      "id": "M34",
+      "indicator": "Foretaksposter i meierileveransedata",
+      "value": 9,
+      "unit": "foretak",
+      "source": "S5",
+      "boundary": "Foretakets kommunenummer 4224",
+      "period": "2025",
+      "status": "avledet fra offentlige rådata",
+      "note": "Ikke nødvendigvis samme populasjon som SSBs jordbruksbedrifter."
+    },
+    {
+      "id": "M35",
+      "indicator": "Slakt, storfe",
+      "value": 66996.8,
+      "unit": "kg",
+      "source": "S6",
+      "boundary": "Foretakets kommunenummer 4224",
+      "period": "2025",
+      "status": "avledet fra offentlige rådata",
+      "note": "Slaktevekt, ikke spiselig kjøtt."
+    },
+    {
+      "id": "M36",
+      "indicator": "Slakt, sau og lam",
+      "value": 79369.3,
+      "unit": "kg",
+      "source": "S6",
+      "boundary": "Foretakets kommunenummer 4224",
+      "period": "2025",
+      "status": "avledet fra offentlige rådata",
+      "note": "Slaktevekt."
+    },
+    {
+      "id": "M37",
+      "indicator": "Slakt, geit og kje",
+      "value": 115.6,
+      "unit": "kg",
+      "source": "S6",
+      "boundary": "Foretakets kommunenummer 4224",
+      "period": "2025",
+      "status": "avledet fra offentlige rådata",
+      "note": "Slaktevekt."
+    },
+    {
+      "id": "M38",
+      "indicator": "Slakt, svin",
+      "value": 14630,
+      "unit": "kg",
+      "source": "S6",
+      "boundary": "Foretakets kommunenummer 4224",
+      "period": "2025",
+      "status": "avledet fra offentlige rådata",
+      "note": "Slaktevekt. Null avlssvin i SSB er ikke null slaktesvin."
+    },
+    {
+      "id": "M39",
+      "indicator": "Slakt, fjørfe",
+      "value": 0,
+      "unit": "kg",
+      "source": "S6",
+      "boundary": "Foretakets kommunenummer 4224",
+      "period": "2025",
+      "status": "avledet fra offentlige rådata",
+      "note": "Registrerte leveranser."
+    },
+    {
+      "id": "M40",
+      "indicator": "Slakt, hest og føll",
+      "value": 0,
+      "unit": "kg",
+      "source": "S6",
+      "boundary": "Foretakets kommunenummer 4224",
+      "period": "2025",
+      "status": "avledet fra offentlige rådata",
+      "note": "Registrerte leveranser."
+    },
+    {
+      "id": "M41",
+      "indicator": "Slakt i alt, uten ull",
+      "value": 161111.7,
+      "unit": "kg",
+      "source": "S6",
+      "boundary": "Foretakets kommunenummer 4224",
+      "period": "2025",
+      "status": "avledet fra offentlige rådata",
+      "note": "Sum av M35–M40; ikke tillegg til delmengdene."
+    },
+    {
+      "id": "M42",
+      "indicator": "Foretaksposter i slakteleveransedata",
+      "value": 42,
+      "unit": "foretak",
+      "source": "S6",
+      "boundary": "Foretakets kommunenummer 4224",
+      "period": "2025",
+      "status": "avledet fra offentlige rådata",
+      "note": "Kan overlappe meierileverandører; skal ikke summeres med M34."
     }
   ],
   "derived": {
@@ -468,5 +596,178 @@
       "status": "kilde identifisert; lokale leveranser ikke hentet",
       "note": "Leveranser fra jordbruksforetak er ikke lokal konsumtilførsel."
     }
-  ]
+  ],
+  "rawDeliveryAggregation": {
+    "milk": {
+      "count": 9,
+      "total": 6478,
+      "sha": "6cba5d62da20322d8c22791d004280a7e920e8bb",
+      "cols": {
+        "KUMELK_LITER": {
+          "value": 860496,
+          "nonblank": 9
+        },
+        "GEITEMELK_LITER": {
+          "value": null,
+          "nonblank": 0
+        }
+      }
+    },
+    "slaughter": {
+      "count": 42,
+      "total": 23029,
+      "sha": "4c66bd0d4b6f01f6bf177ae07f9957b4648fb77f",
+      "cols": {
+        "AND_KG": {
+          "value": 0,
+          "nonblank": 42
+        },
+        "GEIT_KG": {
+          "value": 26.9,
+          "nonblank": 42
+        },
+        "KJE_KG": {
+          "value": 88.7,
+          "nonblank": 42
+        },
+        "GRIS_KG": {
+          "value": 14561.1,
+          "nonblank": 42
+        },
+        "PURKE_KG": {
+          "value": 68.9,
+          "nonblank": 42
+        },
+        "RÅNE_KG": {
+          "value": 0,
+          "nonblank": 42
+        },
+        "GÅS_KG": {
+          "value": 0,
+          "nonblank": 42
+        },
+        "HANE_KG": {
+          "value": 0,
+          "nonblank": 42
+        },
+        "HEST_FØLL_KG": {
+          "value": 0,
+          "nonblank": 42
+        },
+        "HONS_KG": {
+          "value": 0,
+          "nonblank": 42
+        },
+        "KALKUN_KG": {
+          "value": 0,
+          "nonblank": 42
+        },
+        "KALV_KG": {
+          "value": 4872.8,
+          "nonblank": 42
+        },
+        "KYLLING_KG": {
+          "value": 0,
+          "nonblank": 42
+        },
+        "LAM_KG": {
+          "value": 65550.5,
+          "nonblank": 42
+        },
+        "LAM_VILLSAU_KG": {
+          "value": 0,
+          "nonblank": 42
+        },
+        "SAU_KG": {
+          "value": 10216.9,
+          "nonblank": 42
+        },
+        "UNGSAU_KG": {
+          "value": 2959,
+          "nonblank": 42
+        },
+        "VÆR_KG": {
+          "value": 642.9,
+          "nonblank": 42
+        },
+        "KU_KG": {
+          "value": 15868.6,
+          "nonblank": 42
+        },
+        "KVIGE_KG": {
+          "value": 10983,
+          "nonblank": 42
+        },
+        "OKSE_KG": {
+          "value": 4554.8,
+          "nonblank": 42
+        },
+        "UNGOKSE_KASTRAT_KG": {
+          "value": 25365.1,
+          "nonblank": 42
+        },
+        "UNGKU_KG": {
+          "value": 5352.5,
+          "nonblank": 42
+        },
+        "ULL_KG": {
+          "value": 12050.7,
+          "nonblank": 42
+        }
+      }
+    },
+    "slaughterGroups": {
+      "storfe": [
+        "KALV_KG",
+        "KU_KG",
+        "KVIGE_KG",
+        "OKSE_KG",
+        "UNGOKSE_KASTRAT_KG",
+        "UNGKU_KG"
+      ],
+      "sau": [
+        "LAM_KG",
+        "LAM_VILLSAU_KG",
+        "SAU_KG",
+        "UNGSAU_KG",
+        "VÆR_KG"
+      ],
+      "geit": [
+        "GEIT_KG",
+        "KJE_KG"
+      ],
+      "svin": [
+        "GRIS_KG",
+        "PURKE_KG",
+        "RÅNE_KG"
+      ],
+      "fjorfe": [
+        "AND_KG",
+        "GÅS_KG",
+        "HANE_KG",
+        "HONS_KG",
+        "KALKUN_KG",
+        "KYLLING_KG"
+      ],
+      "hest": [
+        "HEST_FØLL_KG"
+      ]
+    },
+    "slaughterTotals": {
+      "storfe": 66996.8,
+      "sau": 79369.3,
+      "geit": 115.6,
+      "svin": 14630,
+      "fjorfe": 0,
+      "hest": 0
+    },
+    "slaughterTotalKg": 161111.7,
+    "excludes": [
+      "lokalt foredlet melk",
+      "leieslakt",
+      "ull fra slaktsum"
+    ],
+    "geitMilk": null,
+    "checked": "2026-12-07"
+  }
 }
