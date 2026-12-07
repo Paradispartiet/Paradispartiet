@@ -171,6 +171,18 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await page.locator('#local-reference-rows article').count(),27);
    assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
    assert.equal(await number('lab-pop'),2000);
+   await page.waitForFunction(()=>document.querySelectorAll('#housing-reference-classes .housing-chart-row').length===15);
+   assert.equal(await number('housing-lower'),65300);
+   assert.equal(await page.locator('#housing-available').textContent(),'Ukjent');
+   await page.locator('#housing-mode').selectOption('area');
+   assert.equal(await page.locator('[data-housing-class="B15"] strong').textContent(),'Ukjent');
+   await page.locator('#housing-share').fill('100');
+   assert.equal(await number('housing-example-area'),65300);
+   assert.equal(await number('housing-example-rest'),0);
+   await page.locator('#housing-example-reset').click();
+   assert.equal(await number('housing-example-rest'),1520);
+   assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
+   assert.equal(await number('lab-pop'),2000);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'lab overflow '+engine+' '+width);assert.deepEqual(errors,[]);
    await page.close();console.log('PASS simulator',engine,width,height);
   }

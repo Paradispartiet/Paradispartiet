@@ -30,3 +30,7 @@ Kilde: [SSB tabell 06513](https://www.ssb.no/statbank/table/06513/?rxid=073ef9f1
 - Neste steg: krysstabell for bebodde boliger og husholdningsstørrelse, eierform, tilgjengelighets- og tilstandsdata; dokumenter eventuell frivillig bruk, tilpasning og rehabilitering. Hold behov og kapasitet separate. V5 lokal tilgjengelig boligflate er fortsatt nullverdi (ukjent).
 
 Ingen endring av R01s 27 indikatorer eller publiseringskandidat #143.
+
+## Interaktiv visning R02.1
+
+Samfunnslaboratoriet leser de eksisterende arealklassene direkte. Valg mellom boligantall og minste arealbidrag. Følsomhetsanalyse 0–100 % av den registrerte nedre grensen, standard 80 % kun for illustrasjon. Andelen er ikke observert kapasitet eller en sannsynlighetsvurdering. Tallene beregnes lokalt uten lagring eller overføring til det aktive scenarioet. Kildeutdraget i SSBs engelske tabellvisning er kontrollert på nytt 7. desember 2026; uavhengig API-uttrekk gjenstår.
