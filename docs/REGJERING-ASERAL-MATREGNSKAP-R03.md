@@ -67,3 +67,22 @@ Hele registrerte jordbruksarealet i drift (9 749 daa) er eng til slått og beite
 ### Neste måling av råvareleveranser
 
 [Landbruksdirektoratets råvarestatistikk](https://www.landbruksdirektoratet.no/nb/statistikk-og-utviklingstrekk/jordbruk/utvikling-i-jordbruket/ravarestatistikk) gir leveranser etter kommune. [Datasett for meierileveranser 2025](https://data.norge.no/nb/datasets/ab9ed61d-0e4a-38d8-8fe1-5f47a02b9433/leveranser-til-meieri-i-landbruket-2025) er identifisert; kommunesummen er ennå ikke hentet. Registrer bare aggregert kommunesum, ikke foretak eller personopplysninger. Bruk samme årsavgrensning for slakt og korn. Råvare ut av kommunen kan komme tilbake som ferdigvare; unngå dobbelttelling. Alle ukjente strømmer i foodBalance er uendret. Ingen beregnet lokal selvforsyningsgrad.
+
+## R03.2 – faktiske råvareleveranser i 2025
+
+Kontroll 7. desember 2026. Hentet komplette semikolonseparerte CSV-filer fra Landbruksdirektoratets åpne data, filtrert kommunenummer 4224 og summert mengdekolonnene. Ingen foretakslister eller identifiserende opplysninger lagres. S5: [meierileveranser](https://data.norge.no/nb/datasets/ab9ed61d-0e4a-38d8-8fe1-5f47a02b9433/leveranser-til-meieri-i-landbruket-2025), kildefilens blob `6cba5d62da20322d8c22791d004280a7e920e8bb`. S6: [slakteleveranser](https://data.norge.no/nb/datasets/2c8b2cdc-1f57-3511-98c4-494c35d9b40c/leveranser-til-slakteri-i-landbruket-i-2025), kildefilens blob `4c66bd0d4b6f01f6bf177ae07f9957b4648fb77f`. Kontrollert henholdsvis 6478 og 23029 datarader nasjonalt, 9 og 42 unike foretaksposter lokalt. Begge filer med konsistent kolonneantall. Geitemelkfelt er blanke, ikke observerte nuller. Alle lokale slaktmengdefelt utfylt.
+
+| ID | Indikator | Verdi | Enhet | Kilde |
+| --- | --- | ---: | --- | --- |
+| M33 | Kumelk levert til meieri | 860 496 | liter | S5 |
+| M34 | Foretaksposter i meierileveransedata | 9 | foretak | S5 |
+| M35 | Slakt, storfe | 66 996,8 | kg | S6 |
+| M36 | Slakt, sau og lam | 79 369,3 | kg | S6 |
+| M37 | Slakt, geit og kje | 115,6 | kg | S6 |
+| M38 | Slakt, svin | 14 630 | kg | S6 |
+| M39 | Slakt, fjørfe | 0 | kg | S6 |
+| M40 | Slakt, hest og føll | 0 | kg | S6 |
+| M41 | Slakt i alt, uten ull | 161 111,7 | kg | S6 |
+| M42 | Foretaksposter i slakteleveransedata | 42 | foretak | S6 |
+
+Slaktsummen omfatter alle registrerte dyreslag, men ikke ull (12 050,7 kg). Delmengdene summeres én gang. Meieridata utelater lokal foredling, slaktedata utelater leieslakt. Foretaksplassering er ikke nødvendigvis produksjonssted, og leveranse til industri er ikke lokal mattilførsel. Slaktevekt inkluderer ikke bare spiselig kjøtt. Ingen konvertering til kcal uten dokumenterte utbyttefaktorer, bearbeiding, avgang og tilbakelevering. Null avlssvin i SSB og registrert svinekjøttleveranse kan sameksistere fordi kategoriene er forskjellige. Fôrtilførsel og innsatsvarer er ikke kartlagt. Matbalansens ukjente felt beholdes; selvforsyningsgrad fortsatt ukjent.
