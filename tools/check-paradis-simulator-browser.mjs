@@ -162,6 +162,15 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await number('lab-pop'),1000);
    await page.locator('#lab-population').selectOption('2000');assert.equal(await number('lab-pop'),2000);
    await page.locator('#lab-clear').click();assert.equal(await page.locator('#lab-reference').textContent(),'Ingen referanse lagret.');
+   await page.waitForFunction(()=>document.querySelectorAll('#local-reference-rows article').length===27);
+   const storedBefore=await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4'));
+   await page.locator('#local-reference-filter').selectOption('energi');
+   assert.equal(await page.locator('#local-reference-rows article').count(),1);
+   assert.ok((await page.locator('[data-reference-id="A27"]').textContent()).includes('planlagt prosjekt'));
+   await page.locator('#local-reference-filter').selectOption('all');
+   assert.equal(await page.locator('#local-reference-rows article').count(),27);
+   assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
+   assert.equal(await number('lab-pop'),2000);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'lab overflow '+engine+' '+width);assert.deepEqual(errors,[]);
    await page.close();console.log('PASS simulator',engine,width,height);
   }
