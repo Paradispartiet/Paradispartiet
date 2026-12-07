@@ -49,6 +49,8 @@ jobs:
         run: node tests/paradis-energy-reference.test.mjs
       - name: Kontroller målt Elhub-årsforbruk og månedsavstemming
         run: node tests/paradis-elhub-reference.test.mjs
+      - name: Kontroller arbeids- og økonomireferansenes avgrensning
+        run: node tests/paradis-work-economy-reference.test.mjs
 
   illustration-browser:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'design/illustrasj')

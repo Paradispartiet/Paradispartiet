@@ -213,6 +213,22 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.ok((await page.locator('[data-energy-plant="E01"] strong').textContent()).includes('GWh/år'));
    assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
    assert.equal(await number('lab-pop'),2000);
+   await page.waitForFunction(()=>document.querySelectorAll('#work-task-list article').length===49&&document.querySelectorAll('#economy-ref-services .housing-chart-row').length===16);
+   assert.equal(await page.locator('#work-linked').textContent(),'14 / 49');
+   assert.equal(await page.locator('#work-avvik').textContent(),'3');
+   await page.locator('#work-task-filter').selectOption('HEL');
+   assert.equal(await page.locator('#work-task-list article').count(),8);
+   await page.locator('#work-linked-only').check();
+   assert.equal(await page.locator('#work-task-list article').count(),4);
+   await page.locator('#work-task-filter').selectOption('all');
+   assert.equal(await page.locator('#work-task-list article').count(),14);
+   await page.locator('#work-linked-only').uncheck();
+   assert.equal(await page.locator('#work-task-list article').count(),49);
+   assert.equal(await page.locator('#work-indicators article').count(),22);
+   assert.ok((await page.locator('#economy-ref-percent').textContent()).includes('9,5'));
+   assert.ok((await page.locator('#economy-ref-other-percent').textContent()).includes('12,1'));
+   assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
+   assert.equal(await number('lab-pop'),2000);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'lab overflow '+engine+' '+width);assert.deepEqual(errors,[]);
    await page.close();console.log('PASS simulator',engine,width,height);
   }
