@@ -1,6 +1,7 @@
 import {fields} from './paradis-economy.mjs';
 import {reconcileTasks} from './paradis-omstillingslaboratorium.mjs';
 import {taskEvidence} from './paradis-omstillings-evidence.mjs';
+import {readCostLinks,taskCostLinks} from './paradis-omstillings-cost.mjs';
 import {workFields,draftKey,cleanDraft,toPlan,parseInteger,readDraft,saveDraft} from './paradis-omstillings-draft.mjs';
 const el=id=>document.getElementById(id),make=(tag,v,cls)=>{const n=document.createElement(tag);if(v!==undefined)n.textContent=v;if(cls)n.className=cls;return n;};
 const globalKeys=['period','boundary','source','baselineControlSource','baselineControlNok','basis'],flags=['disjointVerified','rightsProtected'],metaKeys=['period','boundary','source','workComponentIds','costComponentIds'];
@@ -24,6 +25,21 @@ async function init(){
   el('r07-evidence-status').textContent=result.cards.length+' referansekort'+(result.unresolved.length?' · '+result.unresolved.length+' kunne ikke lastes: '+result.unresolved.join(', '):result.cards.length?' · ikke avstemte timer eller kostnader':' · ingen ressursreferanser registrert');
  }
 
+ let costModel=null;
+ try{const [map,economy]=await Promise.all([get('REGJERING-ASERAL-KOSTNADSKOBLING-R072'),get('REGJERING-ASERAL-OKONOMIREGNSKAP-R06')]);costModel=readCostLinks(map,economy,master);}catch{}
+ function showCosts(id){
+  const list=el('r07-cost-cards'),status=el('r07-cost-status');list.replaceChildren();
+  if(!costModel){status.textContent='Kostnadskobling kunne ikke avstemmes.';return;}
+  const rows=taskCostLinks(costModel,id);
+  for(const r of rows){const item=make('article',undefined,'lab-module local-reference-card');item.dataset.costId=r.id;item.append(make('h3',r.id+' · '+r.name),make('strong',fmt(r.nok/1e6)+' mill. kr (hele gruppen)'),make('p','2025 · Foreløpig sekundærkilde · '+r.note),make('p','Tilordnet valgt oppgave: ukjent'));list.append(item);}
+  status.textContent=rows.length?rows.length+' relevante grupper · ikke summerbare per oppgave':'Ingen relevant kostnadsgruppe kartlagt.';
+ }
+ function showCostOverview(){
+  const list=el('r07-cost-overview');list.replaceChildren();if(!costModel){el('r07-cost-overview-status').textContent='Kostnadskobling utilgjengelig.';return;}
+  el('r07-cost-overview-status').textContent=costModel.rows.length+' unike grupper · '+fmt(costModel.sum/1e6)+' mill. kr i avrundet gruppesum · '+costModel.linkedGroups+' tematisk koblet · '+costModel.unlinkedGroups+' ufordelte grupper. Ingen kostnad er fordelt til oppgaver.';
+  for(const r of costModel.rows){const item=make('div',undefined,'energy-balance-row');item.dataset.costOverview=r.id;item.append(make('span',r.id+' · '+r.name+(r.taskIds.length?'':' · Ufordelt')),make('strong',fmt(r.nok/1e6)+' mill. kr'));list.append(item);}
+ }
+ showCostOverview();
  let draft=readDraft(storage,master).draft,selected=master.tasks[0].id;
  const group=el('r07-group'),taskSelect=el('r07-task'),row=el('r07-row');
  const task=()=>master.tasks.find(t=>t.id===selected);
@@ -41,6 +57,7 @@ async function init(){
   el('r07-task-note').textContent=t.deliveryScope+' · '+t.competence+' · '+(t.accountingType==='creditedLearning'?'Godskrevet opplæring (separat)':t.accountingType==='careSeparateAssessment'?'Omsorg må klassifiseres':'Ordinær tjenesteleveranse');
   el('r07-evidence').textContent=ref?'Neste måling: '+ref.nextMeasurement:'Lokal referanse mangler.';
   showEvidence(selected);
+  showCosts(selected);
   el('r07-care').hidden=t.accountingType!=='careSeparateAssessment';el('r07-care-kind').value=r.careKind||'';
   for(const k of metaKeys)el('r07-row-'+k).value=r[k]||'';
   for(const [section,keys] of [['work',workFields],['money',fields]])for(const [k,,signed] of keys){const input=el('r07-'+section+'-'+k);input.value=r[section]?.[k]||'';mark(input,!!signed);}
