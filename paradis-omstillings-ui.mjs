@@ -2,6 +2,7 @@ import {fields} from './paradis-economy.mjs';
 import {reconcileTasks} from './paradis-omstillingslaboratorium.mjs';
 import {taskEvidence} from './paradis-omstillings-evidence.mjs';
 import {readCostLinks,taskCostLinks} from './paradis-omstillings-cost.mjs';
+import {readAnalysis} from './paradis-omstillings-analysis.mjs';
 import {workFields,draftKey,cleanDraft,toPlan,parseInteger,readDraft,saveDraft} from './paradis-omstillings-draft.mjs';
 const el=id=>document.getElementById(id),make=(tag,v,cls)=>{const n=document.createElement(tag);if(v!==undefined)n.textContent=v;if(cls)n.className=cls;return n;};
 const globalKeys=['period','boundary','source','baselineControlSource','baselineControlNok','basis'],flags=['disjointVerified','rightsProtected'],metaKeys=['period','boundary','source','workComponentIds','costComponentIds'];
@@ -40,6 +41,19 @@ async function init(){
   for(const r of costModel.rows){const item=make('div',undefined,'energy-balance-row');item.dataset.costOverview=r.id;item.append(make('span',r.id+' · '+r.name+(r.taskIds.length?'':' · Ufordelt')),make('strong',fmt(r.nok/1e6)+' mill. kr'));list.append(item);}
  }
  showCostOverview();
+ let analysis=null;
+ try{analysis=readAnalysis(await get('REGJERING-OMSTILLINGSANALYSE-R073'),master);}catch{}
+ const proposalList=el('r07-proposals');
+ if(analysis){
+  for(const p of analysis.proposals){const item=make('article',undefined,'lab-module local-reference-card');item.dataset.proposalId=p.id;item.append(make('h3',p.id+' · '+p.name),make('p','Forslag, ikke aktiv oppgave · '+p.costRef),make('p',p.boundary),make('p',p.measurement));proposalList.append(item);}
+  for(const p of analysis.unresolved)proposalList.append(make('p',p.id+' · '+p.reason));
+ }
+ function showAnalysis(id){
+  const list=el('r07-analysis-card');list.replaceChildren();const a=analysis?.rows.find(r=>r.id===id);
+  if(!a){list.append(make('p','Omstillingshypotese utilgjengelig.'));return;}
+  list.dataset.approach=a.approach;
+  list.append(make('h3','Første hypotese: '+a.approach),make('p',a.hypothesis),make('p','Mål før og etter: '+a.measure),make('p','Vern: '+a.safeguard),make('strong','Dokumentert besparelse: ukjent'));
+ }
  let draft=readDraft(storage,master).draft,selected=master.tasks[0].id;
  const group=el('r07-group'),taskSelect=el('r07-task'),row=el('r07-row');
  const task=()=>master.tasks.find(t=>t.id===selected);
@@ -58,6 +72,7 @@ async function init(){
   el('r07-evidence').textContent=ref?'Neste måling: '+ref.nextMeasurement:'Lokal referanse mangler.';
   showEvidence(selected);
   showCosts(selected);
+  showAnalysis(selected);
   el('r07-care').hidden=t.accountingType!=='careSeparateAssessment';el('r07-care-kind').value=r.careKind||'';
   for(const k of metaKeys)el('r07-row-'+k).value=r[k]||'';
   for(const [section,keys] of [['work',workFields],['money',fields]])for(const [k,,signed] of keys){const input=el('r07-'+section+'-'+k);input.value=r[section]?.[k]||'';mark(input,!!signed);}

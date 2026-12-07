@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "status": "hypoteser – ikke vedtatt",
+  "sourceRegister": "REGJERING-OPPGAVEREGISTER-1000.json",
+  "assessments": [
+    {
+      "id": "BOL-01",
+      "approach": "forenkle",
+      "hypothesis": "Samordne boligbehov og arealoversikt; unngå gjentatt dokumentasjon.",
+      "measure": "Saksbehandlingstid, feil og ventetid.",
+      "safeguard": "Individuell behovsvurdering og klagerett.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "BOL-02",
+      "approach": "samordne",
+      "hypothesis": "Gjenbruk prosjektering og standardiser egnede bygningskomponenter.",
+      "measure": "Netto m², fagtimebruk og livsløpskostnad.",
+      "safeguard": "Sikkerhet, universell utforming og lokal tilpasning.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "BOL-03",
+      "approach": "samordne",
+      "hypothesis": "Planlegg forebyggende vedlikehold på tvers av bygg.",
+      "measure": "Feilrate, vedlikeholdsetterslep og timer.",
+      "safeguard": "Ingen utsatt nødvendig reparasjon.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "BOL-04",
+      "approach": "forenkle",
+      "hypothesis": "Gjenbruk godkjente kartgrunnlag mellom plansaker.",
+      "measure": "Saksbehandlingstid og kvalitet på naturkartlegging.",
+      "safeguard": "Naturvern, medvirkning og eiendomsrett.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "BOL-05",
+      "approach": "samordne",
+      "hypothesis": "Del booking og vedlikehold for felleslokaler.",
+      "measure": "Brukstid, tilgjengelighet og driftsminutter.",
+      "safeguard": "Likeverdig adgang og fysisk alternativ.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "MAT-01",
+      "approach": "samordne",
+      "hypothesis": "Koordiner sesongplanlegging og utstyrsdeling frivillig.",
+      "measure": "Avling, kvalitet, arbeid og maskinkostnader.",
+      "safeguard": "Jordhelse, dyrevelferd og frivillighet.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "MAT-02",
+      "approach": "videreføre",
+      "hypothesis": "Behold eksterne leveranser; vurder alternativer først ved dokumentert behov.",
+      "measure": "Forsyningsmengde, leveringssikkerhet og fotavtrykk.",
+      "safeguard": "Bærekraft og mattrygghet.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "MAT-03",
+      "approach": "samordne",
+      "hypothesis": "Del egnede foredlings- og pakkeressurser der volum forsvarer det.",
+      "measure": "Utbytte, svinn, timer og transport.",
+      "safeguard": "Hygiene, sporbarhet og kvalitet.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "MAT-04",
+      "approach": "forenkle",
+      "hypothesis": "Gjenbruk ernæringsplaner og samordne varebestilling.",
+      "measure": "Planleggingstid, pris og ernæringsdekning.",
+      "safeguard": "Individuelle kostbehov og valgfrihet.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "MAT-05",
+      "approach": "samordne",
+      "hypothesis": "Koordiner mottak, kjølekjede og lager med eksisterende leverandører.",
+      "measure": "Temperaturavvik, svinn, lager og timer.",
+      "safeguard": "Mattrygghet og reservekapasitet.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "MAT-06",
+      "approach": "forenkle",
+      "hypothesis": "Prøv frivillig bestillings- og henteløsning ved siden av betjent utlevering.",
+      "measure": "Ventetid, feil og tilgjengelighet.",
+      "safeguard": "Ingen digital adgangsbarriere.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "MAT-07",
+      "approach": "automatisere",
+      "hypothesis": "Prøv varsling om holdbarhet og aggregert svinnregistrering.",
+      "measure": "Svinn, feilvarsler og kontrolltid.",
+      "safeguard": "Menneskelig vurdering av mattrygghet.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "HEL-01",
+      "approach": "videreføre",
+      "hypothesis": "Behold autorisert diagnostikk og behandling; vurder støtteprosesser separat.",
+      "measure": "Ventetid, kontinuitet og klinisk kvalitet.",
+      "safeguard": "Fagansvar, pasientsikkerhet og tilgang.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "HEL-02",
+      "approach": "videreføre",
+      "hypothesis": "Behold spesialisttjenester innen eksisterende regionale samarbeid.",
+      "measure": "Tilgang, henvisninger, kvalitet og samlet ressursbruk.",
+      "safeguard": "Ingen erstatning av nødvendig spesialistkompetanse.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "HEL-03",
+      "approach": "samordne",
+      "hypothesis": "Prøv rute- og besøksplanlegging med faglig styring.",
+      "measure": "Reisetid, direkte pasienttid og avvik.",
+      "safeguard": "Individuelle vedtak, kontinuitet og pasientsikkerhet.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "HEL-04",
+      "approach": "videreføre",
+      "hypothesis": "Behold nødvendig døgnbemanning; vurder støtteoppgaver separat.",
+      "measure": "Bemanning per vakt, hendelser og omsorgskvalitet.",
+      "safeguard": "Ingen reduksjon uten faglig forsvarlighet.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "HEL-05",
+      "approach": "videreføre",
+      "hypothesis": "Behold faglig behandling og rehabilitering.",
+      "measure": "Ventetid, behandlingsutfall og kontinuitet.",
+      "safeguard": "Tilpasset oppfølging og samtykke.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "HEL-06",
+      "approach": "samordne",
+      "hypothesis": "Koordiner praktisk bistand med øvrige hjemmebesøk når hensiktsmessig.",
+      "measure": "Reisetid, brukeropplevelse og utført hjelp.",
+      "safeguard": "Vedtak og selvbestemmelse.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "HEL-07",
+      "approach": "forenkle",
+      "hypothesis": "Reduser dobbeltregistrering; gjenbruk opplysninger der tillatt.",
+      "measure": "Dokumentasjonstid, feil og informasjonskvalitet.",
+      "safeguard": "Taushetsplikt, journalføring og fagansvar.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "HEL-08",
+      "approach": "videreføre",
+      "hypothesis": "Behold akuttberedskap og undersøk delt bemanning særskilt.",
+      "measure": "Responstid, samtidige hendelser og dekning.",
+      "safeguard": "Beredskap og autorisert personell.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "UTD-01",
+      "approach": "videreføre",
+      "hypothesis": "Behold lærerstyrt undervisning; vurder administrative støtteoppgaver separat.",
+      "measure": "Læringsmiljø, faglig kvalitet og lærertid.",
+      "safeguard": "Tilpasset opplæring og lærerkompetanse.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "UTD-02",
+      "approach": "samordne",
+      "hypothesis": "Koordiner eksisterende fagopplæring og praksis på tvers av tilbydere.",
+      "measure": "Gjennomføring, reise og veiledningstid.",
+      "safeguard": "Valgfrihet, fagkrav og tilgang.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "UTD-03",
+      "approach": "videreføre",
+      "hypothesis": "Behold omsorg og pedagogisk arbeid; undersøk støtteprosesser uten å redusere grunnbemanning.",
+      "measure": "Barnas oppholdstid, vaktplan og pedagogisk kvalitet.",
+      "safeguard": "Trygghet, bemanningskrav og barns behov.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "UTD-04",
+      "approach": "samordne",
+      "hypothesis": "Del egnede kurs og verksteder med eksisterende tilbydere.",
+      "measure": "Deltakelse, veiledningstid og gjennomføring.",
+      "safeguard": "Tilgjengelighet og verkstedsikkerhet.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "UTD-05",
+      "approach": "forenkle",
+      "hypothesis": "Prøv selvbetjent utlån som supplement til bibliotekarhjelp.",
+      "measure": "Bruk, ventetid og betjeningstid.",
+      "safeguard": "Betjent tilbud og tilgang uten digital kompetanse.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "UTD-06",
+      "approach": "samordne",
+      "hypothesis": "Samordne frivillig booking av eksisterende kulturarenaer.",
+      "measure": "Aktiviteter, tilgjengelighet og driftstimer.",
+      "safeguard": "Kunstnerisk frihet og mangfold.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "ENE-01",
+      "approach": "videreføre",
+      "hypothesis": "Behold kvalifisert kraftdrift; undersøk faktisk nett- og produksjonsbalanse.",
+      "measure": "Oppetid, produksjon, effekt og vedlikehold.",
+      "safeguard": "Elsikkerhet, konsesjoner og leveringsplikt.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "ENE-02",
+      "approach": "automatisere",
+      "hypothesis": "Prøv aggregert lekkasje- og driftsvarsling med operatørkontroll.",
+      "measure": "Tap, vannkvalitet, feilvarsler og responstid.",
+      "safeguard": "Manuell reserve, vannkvalitet og VA-fag.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "ENE-03",
+      "approach": "samordne",
+      "hypothesis": "Koordiner ruter og ombruk med eksisterende renovasjon.",
+      "measure": "Avfallsmengder, materialgjenvinning og timer.",
+      "safeguard": "Hygiene, farlig avfall og dekning.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "ENE-04",
+      "approach": "automatisere",
+      "hypothesis": "Prøv tilstandsvarsling som supplement til faglig ettersyn.",
+      "measure": "Feiloppdagelse, nedetid og kontrollarbeid.",
+      "safeguard": "Påkrevde ettersyn og kvalifisert personell.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "TRA-01",
+      "approach": "samordne",
+      "hypothesis": "Tilpass rutetilbud etter dokumentert behov sammen med operatører.",
+      "measure": "Passasjerer, ventetid og kjøretimer.",
+      "safeguard": "Tilgjengelighet, minimumstilbud og beredskap.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "TRA-02",
+      "approach": "samordne",
+      "hypothesis": "Prøv felles omlasting og samkjøring av egnede vareleveranser.",
+      "measure": "Fyllingsgrad, kjøretid og leveringsavvik.",
+      "safeguard": "Leveringssikkerhet, sikkerhet og arbeidsvilkår.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "TRA-03",
+      "approach": "samordne",
+      "hypothesis": "Samordne bestilling av særtransport der individuelle behov tillater det.",
+      "measure": "Ventetid, punktlighet og kjøretid.",
+      "safeguard": "Individuell rett til egnet transport.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "TRA-04",
+      "approach": "samordne",
+      "hypothesis": "Samordne vedlikehold av gang- og sykkelveier og vinterdrift.",
+      "measure": "Fremkommelighet, ulykker og vedlikeholdstid.",
+      "safeguard": "Universell utforming og vinterberedskap.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "DIG-01",
+      "approach": "forenkle",
+      "hypothesis": "Prøv standardiserte spesifikasjoner og reparerbare produkter.",
+      "measure": "Levetid, feil, innkjøpstid og livsløpskostnad.",
+      "safeguard": "Kvalitet, konkurranse og forsyningssikkerhet.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "DIG-02",
+      "approach": "samordne",
+      "hypothesis": "Del reservedelsoversikt og kvalifisert reparasjon.",
+      "measure": "Reparasjonsgrad, nedetid og fagtimebruk.",
+      "safeguard": "Produktsikkerhet og garantier.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "DIG-03",
+      "approach": "automatisere",
+      "hypothesis": "Automatiser repeterbare tester med faglig kodegjennomgang.",
+      "measure": "Feilrate, testtid og vedlikeholdsbehov.",
+      "safeguard": "Sikkerhet, tilgjengelighet og menneskelig godkjenning.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "DIG-04",
+      "approach": "automatisere",
+      "hypothesis": "Prøv automatisert overvåking, sikkerhetskopi og gjenopprettingstest.",
+      "measure": "Gjenopprettingstid, avvik og driftstimer.",
+      "safeguard": "Personvern, sikkerhetskontroll og manuell beredskap.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "DIG-05",
+      "approach": "forenkle",
+      "hypothesis": "Gjenbruk hjelpetekster og tilgjengelige veiledninger.",
+      "measure": "Løsningstid, feil og brukertilfredshet.",
+      "safeguard": "Menneskelig hjelp og personvern.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "SAM-01",
+      "approach": "forenkle",
+      "hypothesis": "Undersøk færre gjentatte dokumentasjonskrav ved uendrede rettigheter.",
+      "measure": "Ventetid, saksbehandling og avslag/klager.",
+      "safeguard": "Ytelser, rettssikkerhet og individuell vurdering.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "SAM-02",
+      "approach": "samordne",
+      "hypothesis": "Samordne frivillig oppgaveformidling med kompetanse og tilrettelegging.",
+      "measure": "Faktisk deltakelse, frafall og støttebehov.",
+      "safeguard": "Frivillighet, ingen sanksjon mot grunnrettigheter.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "SAM-03",
+      "approach": "videreføre",
+      "hypothesis": "Behold frivillig omsorg og nødvendig offentlig støtte; skill godskrevet innsats.",
+      "measure": "Frivillighet, omsorgskvalitet og pårørendebelastning.",
+      "safeguard": "Ingen press eller flytting av offentlig ansvar.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "SAM-04",
+      "approach": "forenkle",
+      "hypothesis": "Gjenbruk godkjent opplæring der kvalifikasjoner er dokumentert.",
+      "measure": "Gjennomføring, kompetanse og faktisk opplæringstid.",
+      "safeguard": "Ingen automatisk godkjenning av fagansvar.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "SAM-05",
+      "approach": "automatisere",
+      "hypothesis": "Prøv avstemmingskontroll og aggregert rapportering med revisjonsspor.",
+      "measure": "Feil, avstemmingstid og kontrollkostnad.",
+      "safeguard": "Uavhengig revisjon og personvern.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "VER-01",
+      "approach": "videreføre",
+      "hypothesis": "Behold uavhengig klagebehandling og kontroll.",
+      "measure": "Behandlingstid, omgjøring og tilgang.",
+      "safeguard": "Uavhengighet og rettssikkerhet.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "VER-02",
+      "approach": "forenkle",
+      "hypothesis": "Gjør beslutningsgrunnlag lettere å finne og delta i.",
+      "measure": "Deltakelse, tilgjengelighet og administrasjonstid.",
+      "safeguard": "Åpenhet og ikke-digital medvirkning.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "VER-03",
+      "approach": "videreføre",
+      "hypothesis": "Behold beredskapsdekning; undersøk felles støtte uten å svekke respons.",
+      "measure": "Responstid, øvelser og samtidig kapasitet.",
+      "safeguard": "Beredskapskrav og kvalifisert personell.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "VER-04",
+      "approach": "videreføre",
+      "hypothesis": "Behold uavhengig evaluering; prøv gjenbruk av aggregerte datasett.",
+      "measure": "Metodekvalitet, etterprøvbarhet og evalueringskostnad.",
+      "safeguard": "Uavhengighet og personvern.",
+      "savedMinutes": null,
+      "savedNok": null
+    },
+    {
+      "id": "VER-05",
+      "approach": "videreføre",
+      "hypothesis": "Behold nasjonale tjenester; avgrens lokal andel før beregning.",
+      "measure": "Dokumentert andel og tjenestekvalitet.",
+      "safeguard": "Sikkerhet, nasjonalt ansvar og rettigheter.",
+      "savedMinutes": null,
+      "savedNok": null
+    }
+  ],
+  "proposals": [
+    {
+      "id": "SAM-06",
+      "group": "SAM",
+      "name": "Barnevern og forebyggende oppfølging",
+      "costRef": "F14",
+      "boundary": "Skilles fra NAV, helsetjenester og uavhengig klagebehandling.",
+      "measurement": "Avstem barnevernsfunksjoner, bemanning og vedtak; R05.1 T01 er en årsverksreferanse, ikke timer.",
+      "status": "forslag"
+    },
+    {
+      "id": "VER-06",
+      "group": "VER",
+      "name": "Gravplassforvaltning og livssynsrelaterte fellesfunksjoner",
+      "costRef": "F16",
+      "boundary": "Skilles fra kulturtilbud, tros- og livssynsfinansiering og generell kommunal drift; avklar lovpålagte og frivillige oppgaver.",
+      "measurement": "Avstem funksjoner, tilskudd, faktisk drift og ansvarlig tjenesteprodusent.",
+      "status": "forslag"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "F15",
+      "reason": "Interkommunalt samarbeid og annet kan dekke flere eksisterende oppgaver. Avstem funksjoner, interne overføringer og leveransegrense før eventuell ny oppgave."
+    }
+  ]
+}
