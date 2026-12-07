@@ -1,0 +1,56 @@
+import {fields} from './paradis-economy.mjs';
+import {reconcileTasks} from './paradis-omstillingslaboratorium.mjs';
+import {workFields,draftKey,cleanDraft,toPlan,parseInteger,readDraft,saveDraft} from './paradis-omstillings-draft.mjs';
+const el=id=>document.getElementById(id),make=(tag,v,cls)=>{const n=document.createElement(tag);if(v!==undefined)n.textContent=v;if(cls)n.className=cls;return n;};
+const globalKeys=['period','boundary','source','baselineControlSource','baselineControlNok','basis'],flags=['disjointVerified','rightsProtected'],metaKeys=['period','boundary','source','workComponentIds','costComponentIds'];
+const fmt=n=>n.toLocaleString('nb-NO',{maximumFractionDigits:2}),hours=n=>fmt(n/60),unknown='Ukjent';
+const get=async path=>{const r=await fetch('docs/'+path+'.json');if(!r.ok)throw Error('Register utilgjengelig');return r.json();};
+const storage={getItem:k=>sessionStorage.getItem(k),setItem:(k,v)=>sessionStorage.setItem(k,v)};
+async function init(){
+ const [master,reference]=await Promise.all([get('REGJERING-OPPGAVEREGISTER-1000'),get('REGJERING-ASERAL-OPPGAVEREGNSKAP-R051')]);
+ if(master.tasks.length!==49||!Array.isArray(master.groups))throw Error('Ugyldig register');
+ let draft=readDraft(storage,master).draft,selected=master.tasks[0].id;
+ const group=el('r07-group'),taskSelect=el('r07-task'),row=el('r07-row');
+ const task=()=>master.tasks.find(t=>t.id===selected);
+ const empty=()=>({source:'',period:'',boundary:'',workComponentIds:'',costComponentIds:'',careKind:'',work:Object.fromEntries(workFields.map(([k])=>[k,''])),money:Object.fromEntries(fields.map(([k])=>[k,'']))});
+ const ensure=()=>draft.rows[selected]??(draft.rows[selected]=empty());
+ const store=()=>{el('r07-storage').textContent=saveDraft(storage,draft,master)?'Kladd lagret i denne nettleserfanens økt. Ingen data sendes.':'Lokal lagring er utilgjengelig. Kladden beholdes bare på denne siden.';};
+ function numericInput(parent,section,key,label,signed=false){const box=make('label',label),input=make('input');input.id='r07-'+section+'-'+key;input.inputMode=signed?'decimal':'numeric';input.maxLength=20;input.autocomplete='off';box.append(input);parent.append(box);input.addEventListener('input',()=>{ensure()[section][key]=input.value;mark(input,signed);update();});}
+ function mark(input,signed){const n=parseInteger(input.value);input.setAttribute('aria-invalid',String(n!==null&&(!Number.isSafeInteger(n)||(!signed&&n<0))));}
+ for(const [k,label] of workFields)numericInput(el('r07-work'),'work',k,label);
+ for(const [k,label,signed] of fields)numericInput(el('r07-money'),'money',k,label,signed);
+ for(const g of master.groups){const opt=make('option',g.name);opt.value=g.id;group.append(opt);}
+ function loadGlobals(){for(const k of globalKeys)el('r07-'+k).value=draft[k];for(const k of flags)el('r07-'+k).checked=draft[k];mark(el('r07-baselineControlNok'),false);}
+ function loadRow(){
+  const t=task(),r=draft.rows[selected]||empty(),ref=reference.tasks.find(x=>x.taskId===selected);
+  el('r07-task-note').textContent=t.deliveryScope+' · '+t.competence+' · '+(t.accountingType==='creditedLearning'?'Godskrevet opplæring (separat)':t.accountingType==='careSeparateAssessment'?'Omsorg må klassifiseres':'Ordinær tjenesteleveranse');
+  el('r07-evidence').textContent=ref?'Neste måling: '+ref.nextMeasurement+' · Ressursreferanser: '+(ref.evidence.join(', ')||'mangler')+' (ikke arbeidstimer)':'Lokal referanse mangler.';
+  el('r07-care').hidden=t.accountingType!=='careSeparateAssessment';el('r07-care-kind').value=r.careKind||'';
+  for(const k of metaKeys)el('r07-row-'+k).value=r[k]||'';
+  for(const [section,keys] of [['work',workFields],['money',fields]])for(const [k,,signed] of keys){const input=el('r07-'+section+'-'+k);input.value=r[section]?.[k]||'';mark(input,!!signed);}
+  row.hidden=false;
+ }
+ function visibleTasks(){return master.tasks.filter(t=>group.value==='all'||t.group===group.value);}
+ function options(){const tasks=visibleTasks();if(!tasks.some(t=>t.id===selected))selected=tasks[0].id;taskSelect.replaceChildren();for(const t of tasks){const o=make('option',t.id+' · '+t.name);o.value=t.id;taskSelect.append(o);}taskSelect.value=selected;loadRow();}
+ function render(){
+  const x=reconcileTasks(master,toPlan(draft,master)),tot=x.totals;
+  el('r07-completed').textContent=(x.completed??0)+' / '+master.tasks.length;
+  el('r07-net-hours').textContent=tot?hours(tot.serviceMinutes.netOrdinary):unknown;el('r07-year-hours').textContent=tot?hours(tot.serviceMinutes.netYear):unknown;el('r07-gap').textContent=tot?fmt(tot.money.yearGap):unknown;el('r07-credit').textContent=tot?hours(tot.creditMinutes.netOrdinary)+' t':unknown;
+  el('r07-status').textContent=x.status==='invalid'?'Avstemmingsfeil. Samlet resultat holdes tilbake.':x.status==='reconciled'?'Regnegrunnlaget er avstemt. Ikke verifisert gjennomførbarhet.':'Ufullstendig grunnlag. Samlet resultat holdes tilbake.';
+  const details=new Map(x.detail.map(r=>[r.id,r])),current=details.get(selected);
+  el('r07-selected-result').textContent=current?.status==='complete'?'Valgt oppgave: netto varig '+hours(current.netOrdinary)+' t; overgangsår '+hours(current.netYear)+' t; netto finansieringsendring '+fmt(current.money.yearGap)+' kr. Egenoppgitt delregnskap.':'Valgt oppgave: mangler eller avvik må avklares.';
+  const issueList=el('r07-issues');issueList.replaceChildren();for(const issue of [...x.invalid,...x.missing])issueList.append(make('li',issue));
+  const overview=el('r07-overview');overview.replaceChildren();for(const t of visibleTasks()){const b=make('button',undefined,'econ-row');b.type='button';b.dataset.taskId=t.id;b.setAttribute('aria-current',String(t.id===selected));b.append(make('span',t.id+' · '+t.name),make('span',details.get(t.id)?.status==='complete'?'Avstemt':'Mangler'));b.addEventListener('click',()=>{selected=t.id;taskSelect.value=selected;loadRow();render();taskSelect.focus();});overview.append(b);}
+ }
+ const update=()=>{store();render();};
+ for(const k of globalKeys){const input=el('r07-'+k);input.addEventListener(k==='basis'?'change':'input',()=>{draft[k]=input.value;if(k==='baselineControlNok')mark(input,false);update();});}
+ for(const k of flags)el('r07-'+k).addEventListener('change',()=>{draft[k]=el('r07-'+k).checked;update();});
+ for(const k of metaKeys)el('r07-row-'+k).addEventListener('input',()=>{ensure()[k]=el('r07-row-'+k).value;update();});
+ el('r07-care-kind').addEventListener('change',()=>{ensure().careKind=el('r07-care-kind').value;update();});
+ el('r07-copy-boundary').addEventListener('click',()=>{const r=ensure();r.period=draft.period;r.boundary=draft.boundary;loadRow();update();});
+ el('r07-clear-task').addEventListener('click',()=>{if(!confirm('Tøm valgt oppgave?'))return;delete draft.rows[selected];loadRow();update();});
+ el('r07-clear-all').addEventListener('click',()=>{if(!confirm('Nullstill hele R07-kladden? Andre simulatorer påvirkes ikke.'))return;draft=cleanDraft(null,master);group.value='all';selected=master.tasks[0].id;loadGlobals();options();update();});
+ group.addEventListener('change',()=>{options();render();});taskSelect.addEventListener('change',()=>{selected=taskSelect.value;loadRow();render();});
+ loadGlobals();options();group.disabled=false;taskSelect.disabled=false;el('r07-load').textContent='49 oppgaver · 9 samfunnsområder · eget kladderegister';store();render();
+}
+init().catch(()=>{el('r07-load').textContent='Oppgaveregisteret kunne ikke lastes. Beregning er ikke tilgjengelig.';});
