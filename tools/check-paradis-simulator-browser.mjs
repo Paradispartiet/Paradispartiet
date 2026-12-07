@@ -183,6 +183,15 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await number('housing-example-rest'),1520);
    assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
    assert.equal(await number('lab-pop'),2000);
+   await page.waitForFunction(()=>document.querySelectorAll('#food-reference-rows article').length===10);
+   assert.equal(await number('food-ref-milk'),860496);
+   assert.equal(await page.locator('#food-ref-coverage').textContent(),'Ukjent');
+   await page.locator('#food-reference-filter').selectOption('animals');
+   assert.equal(await page.locator('#food-reference-rows article').count(),9);
+   await page.locator('#food-reference-filter').selectOption('all');
+   assert.equal(await page.locator('#food-reference-rows article').count(),42);
+   assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
+   assert.equal(await number('lab-pop'),2000);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'lab overflow '+engine+' '+width);assert.deepEqual(errors,[]);
    await page.close();console.log('PASS simulator',engine,width,height);
   }
