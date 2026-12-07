@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "geography": "4224 Åseral",
+  "checked": "2026-12-07",
+  "plants": [
+    {
+      "id": "E01",
+      "name": "Skjerka",
+      "nveId": 761,
+      "commissioned": 1997,
+      "maxMW": 206.6,
+      "normalGWh": 764.5,
+      "normalPeriod": "1991–2020",
+      "source": "https://www.nve.no/energi/energisystem/vannkraft/vannkraftverk/?id=761",
+      "status": "registrert kraftverk",
+      "actual2025GWh": null
+    },
+    {
+      "id": "E02",
+      "name": "Håverstad",
+      "nveId": 181,
+      "commissioned": 1957,
+      "maxMW": 48,
+      "normalGWh": 290.5,
+      "normalPeriod": "1991–2020",
+      "source": "https://www.nve.no/energi/energisystem/vannkraft/vannkraftverk/?id=181",
+      "status": "registrert kraftverk",
+      "actual2025GWh": null
+    },
+    {
+      "id": "E03",
+      "name": "Smeland",
+      "nveId": 391,
+      "commissioned": 1985,
+      "maxMW": 24,
+      "normalGWh": 128.8,
+      "normalPeriod": "1991–2020",
+      "source": "https://www.nve.no/energi/energisystem/vannkraft/vannkraftverk/?id=391",
+      "status": "registrert kraftverk",
+      "actual2025GWh": null
+    },
+    {
+      "id": "E04",
+      "name": "Logna",
+      "nveId": 250,
+      "commissioned": 1961,
+      "maxMW": 20.2,
+      "normalGWh": 106.7,
+      "normalPeriod": "1991–2020",
+      "source": "https://www.nve.no/energi/energisystem/vannkraft/vannkraftverk/?id=250",
+      "status": "registrert kraftverk",
+      "actual2025GWh": null
+    }
+  ],
+  "derived": {
+    "selectedPlants": 4,
+    "normalGWh": 1290.5,
+    "maxMW": 298.8,
+    "scope": "Sum av fire utvalgte NVE-poster; ikke komplett kommuneregnskap",
+    "scenario": {
+      "population": 896,
+      "areaM2": 53760,
+      "kwhPerM2Year": 60,
+      "homeEnergyKWh": 3225600,
+      "homeEnergyGWh": 3.2256,
+      "status": "scenario"
+    }
+  },
+  "excluded": [
+    {
+      "name": "Skjerka (eldre registerpost)",
+      "nveId": 379,
+      "source": "https://www.nve.no/energi/energisystem/vannkraft/vannkraftverk/?id=379",
+      "note": "Historisk post med 75 MW, uten oppgitt normalproduksjon. Ikke lagt til den nyere Skjerka-posten; driftsstatus må avstemmes."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Øygard",
+      "status": "under utbygging",
+      "expectedYear": 2029,
+      "expectedGWh": 80,
+      "maxMW": null,
+      "reportedMW": [
+        21,
+        18.5
+      ],
+      "source": "https://www.aenergi.no/no/byggingen-av-oygard-kraftverk-er-godt-i-gang",
+      "sourceDate": "2026-11-09",
+      "note": "Artikkelen oppgir både 21 og 18,5 MW. R01s 18 MW var tidligere prosjektopplysning; ingen effektverdi velges før avklaring. Utelatt fra dagens kapasitet."
+    },
+    {
+      "name": "Kvernevatn",
+      "status": "driftsstatus ikke bekreftet",
+      "expectedGWh": 5,
+      "maxMW": 1.6,
+      "source": "https://www.aenergi.no/no/bygger-nytt-smakraftverk-i-aseral",
+      "additionalSource": "https://www.aenergi.no/no/byggingen-av-oygard-kraftverk-er-godt-i-gang",
+      "note": "Prosjekttall, ikke registrert produksjon. Utelatt fra summen inntil idriftsettelse og registerstatus er kontrollert."
+    }
+  ],
+  "energyBalance": {
+    "period": null,
+    "actualLocalGenerationGWh": null,
+    "gridImportsGWh": null,
+    "gridExportsGWh": null,
+    "netLocalElectricityUseGWh": null,
+    "householdsGWh": null,
+    "cabinsGWh": null,
+    "industryGWh": null,
+    "servicesGWh": null,
+    "gridLossGWh": null,
+    "localAvailablePowerMW": null,
+    "peakDemandMW": null,
+    "backupEnergyGWh": null,
+    "localAvailableEnergyGWh": null
+  },
+  "nextSources": [
+    {
+      "name": "NVE – Energibruk i kommuner",
+      "url": "https://www.nve.no/energi/energisystem/energibruk/energibruk-i-kommuner/",
+      "note": "Kommuneforbruk fra Elhub; konkret kommuneuttrekk gjenstår."
+    },
+    {
+      "name": "Elhub – datakatalog",
+      "url": "https://elhub.no/data-og-innsikt/datakatalog",
+      "note": "Målt nettuttak etter kommune og forbruksgruppe; aggreger til samme år og kontroller fullstendighet."
+    }
+  ],
+  "limits": [
+    "Maksimal ytelse er effekt i MW, ikke energi i MWh eller GWh.",
+    "Normalproduksjon er ikke årsobservasjon eller garantert effekt.",
+    "Kraftverk i kommunen innebærer ikke lokal eiendomsrett, leveringsrett eller øydrift.",
+    "Boligdriftsenergi i modellen er ikke samlet kommunalt strømforbruk.",
+    "Ingen automatisk innlasting til V5, V6 eller V8."
+  ]
+}
