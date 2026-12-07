@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "source": "Elhub, CC BY 4.0",
+  "dataset": "consumption_per_group_municipality_hour",
+  "geography": "4224 Åseral",
+  "year": 2025,
+  "retrievedAtUtc": "2026-12-07T17:44:48.402103+00:00",
+  "mode": "download",
+  "completeMonths": 12,
+  "hoursPerGroup": 8760,
+  "groupsKWh": {
+    "business": "5248086.484",
+    "industry": "3449091.496",
+    "private": "19079798.483"
+  },
+  "totalKWh": "27776976.463",
+  "months": [
+    {
+      "month": 1,
+      "source": "https://data.elhub.no/download/consumption_per_group_municipality_hour/2025/consumption_per_group_municipality_hour-all-no-2025-01-00.csv",
+      "sha256DecodedCsv": "3b3868eb2da36a98ef8321cf962ab49459d2ea107cb1f62900882529320cd90a",
+      "hoursPerGroup": 744,
+      "annualContributionKWh": {
+        "business": "770308.272",
+        "industry": "368037.547",
+        "private": "2758699.189"
+      }
+    },
+    {
+      "month": 2,
+      "source": "https://data.elhub.no/download/consumption_per_group_municipality_hour/2025/consumption_per_group_municipality_hour-all-no-2025-02-00.csv",
+      "sha256DecodedCsv": "38f9ff067fb39c756398dcee1a1972dc05561ff622abddf8bec87b6a1e6b967b",
+      "hoursPerGroup": 672,
+      "annualContributionKWh": {
+        "business": "648301.808",
+        "industry": "367884.809",
+        "private": "2599767.734"
+      }
+    },
+    {
+      "month": 3,
+      "source": "https://data.elhub.no/download/consumption_per_group_municipality_hour/2025/consumption_per_group_municipality_hour-all-no-2025-03-00.csv",
+      "sha256DecodedCsv": "407593c0bbb1d03fc19b05ae097c14ac7d1f96e829806a5752ed0710f1fef25d",
+      "hoursPerGroup": 743,
+      "annualContributionKWh": {
+        "business": "501947.070",
+        "industry": "340054.099",
+        "private": "1976130.511"
+      }
+    },
+    {
+      "month": 4,
+      "source": "https://data.elhub.no/download/consumption_per_group_municipality_hour/2025/consumption_per_group_municipality_hour-all-no-2025-04-00.csv",
+      "sha256DecodedCsv": "79a365d89f68ac58cab0f970e15048e2f2f399db1baedb00b9ddb21d6b443de1",
+      "hoursPerGroup": 720,
+      "annualContributionKWh": {
+        "business": "370715.692",
+        "industry": "268295.715",
+        "private": "1442954.665"
+      }
+    },
+    {
+      "month": 5,
+      "source": "https://data.elhub.no/download/consumption_per_group_municipality_hour/2025/consumption_per_group_municipality_hour-all-no-2025-05-00.csv",
+      "sha256DecodedCsv": "3bd6b495c7aaf03979e362646dfe685171799bbe2c3946e49b8be509364fe89d",
+      "hoursPerGroup": 744,
+      "annualContributionKWh": {
+        "business": "317910.166",
+        "industry": "249015.449",
+        "private": "962435.571"
+      }
+    },
+    {
+      "month": 6,
+      "source": "https://data.elhub.no/download/consumption_per_group_municipality_hour/2025/consumption_per_group_municipality_hour-all-no-2025-06-00.csv",
+      "sha256DecodedCsv": "314083f84d5df22d9ed053fd9f32d1e777d4761ae6351534808998ffc2b6f6ff",
+      "hoursPerGroup": 720,
+      "annualContributionKWh": {
+        "business": "289728.570",
+        "industry": "225876.620",
+        "private": "829711.747"
+      }
+    },
+    {
+      "month": 7,
+      "source": "https://data.elhub.no/download/consumption_per_group_municipality_hour/2025/consumption_per_group_municipality_hour-all-no-2025-07-00.csv",
+      "sha256DecodedCsv": "c2970966d6d0220686fcf0c9e9a397e6e85aa93ab9f448bc1a0dbbb103a47d0a",
+      "hoursPerGroup": 744,
+      "annualContributionKWh": {
+        "business": "271860.188",
+        "industry": "214352.110",
+        "private": "752634.898"
+      }
+    },
+    {
+      "month": 8,
+      "source": "https://data.elhub.no/download/consumption_per_group_municipality_hour/2025/consumption_per_group_municipality_hour-all-no-2025-08-00.csv",
+      "sha256DecodedCsv": "e61cf63c2cdf840fed7aa65a1867557ebe10ba93a7021aade6fb1e0df05e4330",
+      "hoursPerGroup": 744,
+      "annualContributionKWh": {
+        "business": "291875.786",
+        "industry": "219697.210",
+        "private": "829272.133"
+      }
+    },
+    {
+      "month": 9,
+      "source": "https://data.elhub.no/download/consumption_per_group_municipality_hour/2025/consumption_per_group_municipality_hour-all-no-2025-09-00.csv",
+      "sha256DecodedCsv": "11d5db7bbdeae14e63b50e86a512c23837a7ca918dd142f60118407760d8add0",
+      "hoursPerGroup": 720,
+      "annualContributionKWh": {
+        "business": "336900.284",
+        "industry": "227401.714",
+        "private": "1015678.392"
+      }
+    },
+    {
+      "month": 10,
+      "source": "https://data.elhub.no/download/consumption_per_group_municipality_hour/2025/consumption_per_group_municipality_hour-all-no-2025-10-00.csv",
+      "sha256DecodedCsv": "a92c0291f04aecb27cca2b98782ecee48ba8076ae4024ec81d279fa39e3d32c7",
+      "hoursPerGroup": 745,
+      "annualContributionKWh": {
+        "business": "398361.787",
+        "industry": "275506.511",
+        "private": "1503425.574"
+      }
+    },
+    {
+      "month": 11,
+      "source": "https://data.elhub.no/download/consumption_per_group_municipality_hour/2025/consumption_per_group_municipality_hour-all-no-2025-11-00.csv",
+      "sha256DecodedCsv": "6a265a0c9b8c3b1555176f09bc00f4196d68dbf21f3cb419052c1e958fb14fba",
+      "hoursPerGroup": 720,
+      "annualContributionKWh": {
+        "business": "516499.967",
+        "industry": "335084.799",
+        "private": "1996006.041"
+      }
+    },
+    {
+      "month": 12,
+      "source": "https://data.elhub.no/download/consumption_per_group_municipality_hour/2025/consumption_per_group_municipality_hour-all-no-2025-12-00.csv",
+      "sha256DecodedCsv": "f9016fde498dc01f8e7a3512fd525ec9b1b121e6f3762b3964300f01e689e074",
+      "hoursPerGroup": 744,
+      "annualContributionKWh": {
+        "business": "533676.894",
+        "industry": "357884.913",
+        "private": "2413082.028"
+      }
+    }
+  ],
+  "notes": [
+    "Private includes households and cabins; industry includes primary and secondary sectors.",
+    "Metered consumption is not local generation, available capacity or all energy use.",
+    "No automatic import into simulator; review source and coverage first."
+  ],
+  "provenance": {
+    "workflowRun": 47875318360,
+    "artifactId": 16087886752,
+    "archiveDigest": "sha256:a37c556b5b89f1e4b229fbe75b0b59e4906deb6d0d3263d93fb3da7563764d65",
+    "sourceCommit": "9d79508c4b91ab2720931266f4da5d50de3b532d",
+    "review": "Read downloaded JSON; all group and month totals independently reconciled in decimal arithmetic. Values and source hashes transcribed into this repository file; provenance appended."
+  }
+}
