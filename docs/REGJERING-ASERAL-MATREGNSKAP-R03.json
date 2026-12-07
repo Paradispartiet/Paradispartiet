@@ -18,6 +18,21 @@
       "page": 10,
       "verification": "PDF-side 10 visuelt kontrollert.",
       "scope": "kommunegrense"
+    },
+    "S3": {
+      "name": "SSB 06462 – Jordbruksareal for utvalde vekstar",
+      "url": "https://www.ssb.no/statbank/table/06462/?rxid=d6be6ede-0e5a-4020-8fa9-b64d1d8d3877",
+      "period": "2025",
+      "updated": "2026-11-19",
+      "verification": "Indeksert offentlig tabellutdrag: år, kolonneoverskrifter og rad 4224 Åseral kontrollert 7. desember 2026. Direkte API-visning utilgjengelig i denne runden.",
+      "scope": "Jordbruksbedriftenes geografiske statistikkavgrensning"
+    },
+    "S4": {
+      "name": "SSB 06447 – Husdyr",
+      "url": "https://data.ssb.no/api/pxwebapi/v2/tables/06447/data?lang=no&outputFormat=html",
+      "period": "2025",
+      "verification": "Direkte offentlig API-uttrekk i HTML: år, alle ni kolonneoverskrifter og rad 4224 Åseral kontrollert 7. desember 2026.",
+      "scope": "Jordbruksbedriftenes geografiske statistikkavgrensning"
     }
   },
   "observations": [
@@ -141,6 +156,237 @@
       "period": "2025",
       "status": "publisert statistikk",
       "note": "NIBIOs avrundede indikator."
+    },
+    {
+      "id": "M12",
+      "indicator": "Fulldyrket jord",
+      "value": 6412,
+      "unit": "daa",
+      "source": "S3",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Delmengde av M01."
+    },
+    {
+      "id": "M13",
+      "indicator": "Åker og hage",
+      "value": 0,
+      "unit": "daa",
+      "source": "S3",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Registrert areal, ikke dokumentasjon på fravær av privat hagebruk."
+    },
+    {
+      "id": "M14",
+      "indicator": "Korn og oljevekster til modning",
+      "value": 0,
+      "unit": "daa",
+      "source": "S3",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Delkategori av åker og hage."
+    },
+    {
+      "id": "M15",
+      "indicator": "Hvete",
+      "value": 0,
+      "unit": "daa",
+      "source": "S3",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Delkategori av korn og oljevekster."
+    },
+    {
+      "id": "M16",
+      "indicator": "Bygg",
+      "value": 0,
+      "unit": "daa",
+      "source": "S3",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Delkategori av korn og oljevekster."
+    },
+    {
+      "id": "M17",
+      "indicator": "Havre",
+      "value": 0,
+      "unit": "daa",
+      "source": "S3",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Delkategori av korn og oljevekster."
+    },
+    {
+      "id": "M18",
+      "indicator": "Poteter",
+      "value": 0,
+      "unit": "daa",
+      "source": "S3",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Registrert areal, ikke handelsleveranser."
+    },
+    {
+      "id": "M19",
+      "indicator": "Grønnfôr- og silovekster",
+      "value": 0,
+      "unit": "daa",
+      "source": "S3",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Ikke det samme som eng til slått og beite."
+    },
+    {
+      "id": "M20",
+      "indicator": "Grønnsaker på friland",
+      "value": 0,
+      "unit": "daa",
+      "source": "S3",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Ikke all småskala produksjon eller omsetning."
+    },
+    {
+      "id": "M21",
+      "indicator": "Eng til slått og beite",
+      "value": 9749,
+      "unit": "daa",
+      "source": "S3",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Samme volum som M01, en klassifisering, ikke tillegg."
+    },
+    {
+      "id": "M22",
+      "indicator": "Fulldyrket eng",
+      "value": 6412,
+      "unit": "daa",
+      "source": "S3",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Delmengde av eng til slått og beite."
+    },
+    {
+      "id": "M23",
+      "indicator": "Annen eng og beite",
+      "value": 3337,
+      "unit": "daa",
+      "source": "S3",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Delmengde av eng til slått og beite."
+    },
+    {
+      "id": "M24",
+      "indicator": "Storfe i alt",
+      "value": 953,
+      "unit": "dyr",
+      "source": "S4",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Inkluderer kyr og andre storfe."
+    },
+    {
+      "id": "M25",
+      "indicator": "Kyr i alt",
+      "value": 404,
+      "unit": "dyr",
+      "source": "S4",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Inkluderer melkekyr og ammekyr."
+    },
+    {
+      "id": "M26",
+      "indicator": "Melkekyr",
+      "value": 170,
+      "unit": "dyr",
+      "source": "S4",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Bestand, ikke melkeleveranse."
+    },
+    {
+      "id": "M27",
+      "indicator": "Ammekyr",
+      "value": 234,
+      "unit": "dyr",
+      "source": "S4",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Bestand, ikke kjøttleveranse."
+    },
+    {
+      "id": "M28",
+      "indicator": "Andre storfe",
+      "value": 549,
+      "unit": "dyr",
+      "source": "S4",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Delmengde av storfe i alt."
+    },
+    {
+      "id": "M29",
+      "indicator": "Sau over ett år",
+      "value": 3057,
+      "unit": "dyr",
+      "source": "S4",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Ikke alle sauer og lam; ikke slaktevolum."
+    },
+    {
+      "id": "M30",
+      "indicator": "Melkegeiter",
+      "value": 0,
+      "unit": "dyr",
+      "source": "S4",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Registrert bestand i denne kategorien."
+    },
+    {
+      "id": "M31",
+      "indicator": "Avlssvin i alt",
+      "value": 0,
+      "unit": "dyr",
+      "source": "S4",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Ikke alle svin eller slaktesvin."
+    },
+    {
+      "id": "M32",
+      "indicator": "Høner",
+      "value": 0,
+      "unit": "dyr",
+      "source": "S4",
+      "boundary": "Jordbruksbedrifter etter region",
+      "period": "2025",
+      "status": "publisert statistikk",
+      "note": "Registrert kategori, ikke dokumentert null eggtilførsel."
     }
   ],
   "derived": {
@@ -173,6 +419,16 @@
       "reserveKcal": 98784000,
       "status": "scenario",
       "populationSource": "REGJERING-LOKAL-REFERANSE-ASERAL.json A01"
+    },
+    "meadowShare": {
+      "value": 100,
+      "unit": "prosent",
+      "inputs": [
+        "M21",
+        "M01"
+      ],
+      "formula": "M21/M01*100",
+      "status": "avledet statistikk"
     }
   },
   "foodBalance": {
@@ -193,5 +449,24 @@
     "Leie er ikke ledighet, og tilskuddsindikatoren er ikke verifisert dyrkingsreserve.",
     "Ingen matmengde eller energi beregnes fra dekar uten målt avling, utbytte og forsyningsstrømmer.",
     "Ingen automatisk import til V5/V8."
+  ],
+  "deliverySources": [
+    {
+      "commodity": "melk",
+      "url": "https://data.norge.no/nb/datasets/ab9ed61d-0e4a-38d8-8fe1-5f47a02b9433/leveranser-til-meieri-i-landbruket-2025",
+      "period": "2025",
+      "unit": "liter",
+      "value": null,
+      "status": "kilde identifisert; kommunesum ikke hentet",
+      "note": "Offisielt datasett med foretak og leveranser; bare aggregert kommunesum skal inn i R03."
+    },
+    {
+      "commodity": "slakt, korn og melk",
+      "url": "https://www.landbruksdirektoratet.no/nb/statistikk-og-utviklingstrekk/jordbruk/utvikling-i-jordbruket/ravarestatistikk",
+      "period": "2025",
+      "value": null,
+      "status": "kilde identifisert; lokale leveranser ikke hentet",
+      "note": "Leveranser fra jordbruksforetak er ikke lokal konsumtilførsel."
+    }
   ]
 }
