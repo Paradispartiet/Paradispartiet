@@ -237,8 +237,12 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await page.locator('#r07-gap').textContent(),'Ukjent');
    assert.equal(await page.locator('#r07-work-existing').inputValue(),'');
    assert.equal(await page.locator('#r07-evidence-cards article').count(),2);
+   assert.equal(await page.locator('#r07-analysis-card').getAttribute('data-approach'),'forenkle');
+   assert.equal(await page.locator('#r07-proposals article').count(),2);
+   assert.equal(await page.locator('#r07-task option').count(),49);
    await page.locator('#r07-task').selectOption('UTD-03');
    assert.equal(await page.locator('#r07-evidence-cards article').count(),9);
+   assert.equal(await page.locator('#r07-analysis-card').getAttribute('data-approach'),'videreføre');
    assert.equal(await page.locator('#r07-cost-cards article').count(),2);
    assert.equal(await page.locator('#r07-cost-overview [data-cost-overview]').count(),16);
    assert.equal(await page.locator('#r07-money-baseline').inputValue(),'');
