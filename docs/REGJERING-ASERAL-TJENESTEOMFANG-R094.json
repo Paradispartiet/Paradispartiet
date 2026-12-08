@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "status": "source-cell-checked-partial-import",
+  "region": "4224",
+  "year": "2025",
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48101026370",
+  "sourceCommit": "3c00eb31da39ddbdabf2eb797ac63a34f4cf86e9",
+  "artifact": {
+    "id": 16185647317,
+    "sha256": "4700a9727ff938c188ac7815e3df31216f1c45a74c1d6f76b2496b29f2ef5c77"
+  },
+  "tables": {
+    "11643": {
+      "title": "11643: Timar til omsorgstenester i løpet av året, etter region, alder, tenestetype, statistikkvariabel og år",
+      "sha256": "2cf439ac3f9038e8e07063715cffa171cbc11062a712efb1511916d1d27970a7",
+      "url": "https://www.ssb.no/statbank/table/11643/"
+    },
+    "11918": {
+      "title": "11918: Avtalte årsverk i kommunal sektor, etter region, regnskapsomfang, funksjon, statistikkvariabel og år",
+      "sha256": "9958228a5e2585c6d1bb2d3c6f1f2573fdf4eeee9913df6b7515fc4f99344d26",
+      "url": "https://www.ssb.no/statbank/table/11918/"
+    },
+    "12293": {
+      "title": "12293: Omsorgstjenester - supplerende nøkkeltall, etter region, statistikkvariabel og år",
+      "sha256": "a2977f476a05f711eb30cb784ecad8b072cbfd1654e4860555e53fd93bf7d8d1",
+      "url": "https://www.ssb.no/statbank/table/12293/"
+    }
+  },
+  "rows": [
+    {
+      "id": "11643:0",
+      "table": "11643",
+      "index": 0,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "00",
+        "ContentsCode": "Timeforbruk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Alle tenester",
+        "ContentsCode": "Timar",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 24599,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Tildelte tjenestetimer, ikke faktisk arbeidstid. Total inkluderer delkategorier."
+    },
+    {
+      "id": "11643:1",
+      "table": "11643",
+      "index": 1,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "01",
+        "ContentsCode": "Timeforbruk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Praktisk hjelp: daglege gjeremål",
+        "ContentsCode": "Timar",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 709,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Tildelte tjenestetimer, ikke faktisk arbeidstid. Total inkluderer delkategorier."
+    },
+    {
+      "id": "11643:2",
+      "table": "11643",
+      "index": 2,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "02",
+        "ContentsCode": "Timeforbruk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Praktisk hjelp - opplæring - daglege gjeremål",
+        "ContentsCode": "Timar",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 117,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Tildelte tjenestetimer, ikke faktisk arbeidstid. Total inkluderer delkategorier."
+    },
+    {
+      "id": "11643:3",
+      "table": "11643",
+      "index": 3,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "03",
+        "ContentsCode": "Timeforbruk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Praktisk hjelp: brukarstyrt personleg assistanse",
+        "ContentsCode": "Timar",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 7799,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Tildelte tjenestetimer, ikke faktisk arbeidstid. Total inkluderer delkategorier."
+    },
+    {
+      "id": "11643:4",
+      "table": "11643",
+      "index": 4,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "04",
+        "ContentsCode": "Timeforbruk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Dagaktivitetstilbod",
+        "ContentsCode": "Timar",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 598,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Tildelte tjenestetimer, ikke faktisk arbeidstid. Total inkluderer delkategorier."
+    },
+    {
+      "id": "11643:5",
+      "table": "11643",
+      "index": 5,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "07",
+        "ContentsCode": "Timeforbruk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Avlasting - utanfor institusjon",
+        "ContentsCode": "Timar",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 2503,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Tildelte tjenestetimer, ikke faktisk arbeidstid. Total inkluderer delkategorier."
+    },
+    {
+      "id": "11643:6",
+      "table": "11643",
+      "index": 6,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "08.1",
+        "ContentsCode": "Timeforbruk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Avlasting i institusjon- rullerande",
+        "ContentsCode": "Timar",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Tildelte tjenestetimer, ikke faktisk arbeidstid. Total inkluderer delkategorier."
+    },
+    {
+      "id": "11643:7",
+      "table": "11643",
+      "index": 7,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "09",
+        "ContentsCode": "Timeforbruk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Støttekontakt",
+        "ContentsCode": "Timar",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 2270,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Tildelte tjenestetimer, ikke faktisk arbeidstid. Total inkluderer delkategorier."
+    },
+    {
+      "id": "11643:8",
+      "table": "11643",
+      "index": 8,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "11",
+        "ContentsCode": "Timeforbruk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Omsorgsstønad",
+        "ContentsCode": "Timar",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 1031,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Tildelte tjenestetimer, ikke faktisk arbeidstid. Total inkluderer delkategorier."
+    },
+    {
+      "id": "11643:9",
+      "table": "11643",
+      "index": 9,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "15",
+        "ContentsCode": "Timeforbruk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Helsetenester i heimen",
+        "ContentsCode": "Timar",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 9572,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Tildelte tjenestetimer, ikke faktisk arbeidstid. Total inkluderer delkategorier."
+    },
+    {
+      "id": "11643:10",
+      "table": "11643",
+      "index": 10,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "17",
+        "ContentsCode": "Timeforbruk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Dagopphald i institusjon",
+        "ContentsCode": "Timar",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Tildelte tjenestetimer, ikke faktisk arbeidstid. Total inkluderer delkategorier."
+    },
+    {
+      "id": "11643:11",
+      "table": "11643",
+      "index": 11,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "22",
+        "ContentsCode": "Timeforbruk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Nattopphald i institusjon",
+        "ContentsCode": "Timar",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Tildelte tjenestetimer, ikke faktisk arbeidstid. Total inkluderer delkategorier."
+    },
+    {
+      "id": "12293:4",
+      "table": "12293",
+      "index": 4,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSKBDUplass0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Korrigerte brutto driftsutgifter, institusjon, pr. kommunal plass (kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kr",
+        "decimals": 0
+      },
+      "value": 3034857,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Nøkkeltall med egen nevner; ikke samlet kostnad eller utført arbeidstid."
+    },
+    {
+      "id": "12293:10",
+      "table": "12293",
+      "index": 10,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOStidsbegrdognp0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Tidsbegrenset opphold - gjennomsnittlig antall døgn per opphold (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 23.5,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Nøkkeltall med egen nevner; ikke samlet kostnad eller utført arbeidstid."
+    },
+    {
+      "id": "12293:11",
+      "table": "12293",
+      "index": 11,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSBDU253261inst0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Brutto driftsutgifter, institusjon, per plass (kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kr",
+        "decimals": 0
+      },
+      "value": 5085428,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Nøkkeltall med egen nevner; ikke samlet kostnad eller utført arbeidstid."
+    },
+    {
+      "id": "12293:13",
+      "table": "12293",
+      "index": 13,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSANDELBDUBOTIL0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel utgifter til bemannet botilbud av totale utgifter til hjemmetjenesten (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 38.5,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Nøkkeltall med egen nevner; ikke samlet kostnad eller utført arbeidstid."
+    },
+    {
+      "id": "12293:14",
+      "table": "12293",
+      "index": 14,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSANDELBDUBOTIL0001",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel utgifter til bemannet botilbud av totale utgifter til omsorgstjenesten (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 60.3,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Nøkkeltall med egen nevner; ikke samlet kostnad eller utført arbeidstid."
+    },
+    {
+      "id": "11918:2",
+      "table": "11918",
+      "index": 2,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FG2",
+        "ContentsCode": "KOSarsverkA0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Alle funksjoner",
+        "ContentsCode": "Avtalte årsverk (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 161.3,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    },
+    {
+      "id": "11918:3",
+      "table": "11918",
+      "index": 3,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FG2",
+        "ContentsCode": "KOSarsverkAKOR0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Alle funksjoner",
+        "ContentsCode": "Avtalte årsverk eksklusive lange fravær (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 145.3,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    },
+    {
+      "id": "11918:6",
+      "table": "11918",
+      "index": 6,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FGK1",
+        "ContentsCode": "KOSarsverkA0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Administrasjon, styring og fellesutgifter, kommune",
+        "ContentsCode": "Avtalte årsverk (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 37.7,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    },
+    {
+      "id": "11918:7",
+      "table": "11918",
+      "index": 7,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FGK1",
+        "ContentsCode": "KOSarsverkAKOR0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Administrasjon, styring og fellesutgifter, kommune",
+        "ContentsCode": "Avtalte årsverk eksklusive lange fravær (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 37.1,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    },
+    {
+      "id": "11918:10",
+      "table": "11918",
+      "index": 10,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FGK19",
+        "ContentsCode": "KOSarsverkA0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Helse- og omsorg, barnevern og sosialtjenesten",
+        "ContentsCode": "Avtalte årsverk (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 48.7,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    },
+    {
+      "id": "11918:11",
+      "table": "11918",
+      "index": 11,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FGK19",
+        "ContentsCode": "KOSarsverkAKOR0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Helse- og omsorg, barnevern og sosialtjenesten",
+        "ContentsCode": "Avtalte årsverk eksklusive lange fravær (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 44.4,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    },
+    {
+      "id": "11918:14",
+      "table": "11918",
+      "index": 14,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FGK2",
+        "ContentsCode": "KOSarsverkA0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Kultursektoren, kommune",
+        "ContentsCode": "Avtalte årsverk (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 1.4,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    },
+    {
+      "id": "11918:15",
+      "table": "11918",
+      "index": 15,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FGK2",
+        "ContentsCode": "KOSarsverkAKOR0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Kultursektoren, kommune",
+        "ContentsCode": "Avtalte årsverk eksklusive lange fravær (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 1.3,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    },
+    {
+      "id": "11918:18",
+      "table": "11918",
+      "index": 18,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FGK20",
+        "ContentsCode": "KOSarsverkA0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Tekniske tjenester",
+        "ContentsCode": "Avtalte årsverk (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 5.3,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    },
+    {
+      "id": "11918:19",
+      "table": "11918",
+      "index": 19,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FGK20",
+        "ContentsCode": "KOSarsverkAKOR0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Tekniske tjenester",
+        "ContentsCode": "Avtalte årsverk eksklusive lange fravær (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 4.3,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    },
+    {
+      "id": "11918:22",
+      "table": "11918",
+      "index": 22,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FGK7",
+        "ContentsCode": "KOSarsverkA0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Barnehage",
+        "ContentsCode": "Avtalte årsverk (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 16.8,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    },
+    {
+      "id": "11918:23",
+      "table": "11918",
+      "index": 23,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FGK7",
+        "ContentsCode": "KOSarsverkAKOR0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Barnehage",
+        "ContentsCode": "Avtalte årsverk eksklusive lange fravær (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 14.5,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    },
+    {
+      "id": "11918:26",
+      "table": "11918",
+      "index": 26,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FGK8",
+        "ContentsCode": "KOSarsverkA0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Grunnskolesektor",
+        "ContentsCode": "Avtalte årsverk (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 39.7,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    },
+    {
+      "id": "11918:27",
+      "table": "11918",
+      "index": 27,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FGK8",
+        "ContentsCode": "KOSarsverkAKOR0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Grunnskolesektor",
+        "ContentsCode": "Avtalte årsverk eksklusive lange fravær (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 34.4,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    },
+    {
+      "id": "11918:34",
+      "table": "11918",
+      "index": 34,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FG3",
+        "ContentsCode": "KOSarsverkA0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Annet",
+        "ContentsCode": "Avtalte årsverk (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 11.7,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    },
+    {
+      "id": "11918:35",
+      "table": "11918",
+      "index": 35,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKkostraomfang0000": "A",
+        "KOKfunksjon0000": "FG3",
+        "ContentsCode": "KOSarsverkAKOR0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKkostraomfang0000": "(Fylkes-)Kommunekonsern",
+        "KOKfunksjon0000": "Annet",
+        "ContentsCode": "Avtalte årsverk eksklusive lange fravær (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 9.3,
+      "status": null,
+      "actualWorkMinutes": null,
+      "boundary": "Kommunekonsern; total og alternative fraværsavgrensninger skal ikke summeres. Funksjonsårsverk er ikke yrkes- eller aktivitetsfordeling."
+    }
+  ],
+  "missing": [
+    {
+      "table": "12657",
+      "reason": "Åseral region not identified",
+      "replacement": null
+    }
+  ],
+  "actualWorkMinutes": null
+}

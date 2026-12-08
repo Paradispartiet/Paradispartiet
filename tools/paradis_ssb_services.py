@@ -108,10 +108,10 @@ def cell_records(dataset, query):
 def sha(raw):
     return hashlib.sha256(raw).hexdigest()
 
-def run(out):
+def run(out, tables=TABLES):
     out.mkdir(parents=True, exist_ok=True)
     manifest = {"version": 1, "source": "SSB Statistikkbanken PxWebApi v1", "region": REGION, "year": YEAR, "retrievedAtUtc": datetime.now(timezone.utc).isoformat(), "tables": [], "errors": [], "actualWorkMinutes": None}
-    for table in TABLES:
+    for table in tables:
         url = BASE + table + "/"
         try:
             raw_meta = fetch(url)
