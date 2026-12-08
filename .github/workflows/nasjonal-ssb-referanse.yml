@@ -1,0 +1,27 @@
+name: Norge – nasjonale referanser R10.5
+on:
+  pull_request:
+    paths:
+      - tools/paradis_ssb_national_r105.py
+      - tests/paradis_ssb_national_r105_test.py
+      - docs/REGJERING-NASJONAL-KILDEPLAN-R105.json
+      - .github/workflows/nasjonal-ssb-referanse.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-nasjonale-referanser-r105'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/paradis_ssb_services_test.py
+      - run: python3 tests/paradis_ssb_national_r105_test.py
+      - run: python3 tools/paradis_ssb_national_r105.py --output norge-ssb-r105
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: norge-ssb-r105
+          path: norge-ssb-r105/
+          retention-days: 30

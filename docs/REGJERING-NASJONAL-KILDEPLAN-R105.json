@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "region": "NO",
+  "year": "2025",
+  "scope": "national-context-not-local-allocation",
+  "status": "source-plan-not-measured",
+  "targets": [
+    {
+      "table": "07345",
+      "taskIds": [
+        "DIG-01"
+      ],
+      "title": "Solgt produksjon av varer for store juridiske enheter i industri, etter 2-sifret Prodcomkode",
+      "boundary": "Solgt produksjon er ikke samlet fysisk produksjon, lokal forsyning eller arbeidsinnsats.",
+      "url": "https://www.ssb.no/statbank/table/07345/",
+      "status": "source-identified-not-extracted",
+      "actualWorkMinutes": null,
+      "localShare": null
+    },
+    {
+      "table": "08819",
+      "taskIds": [
+        "DIG-01",
+        "MAT-02"
+      ],
+      "title": "Utenrikshandel med varer etter tresifret SITC",
+      "boundary": "Import og eksport i kroner, ikke fysisk selvforsyningsgrad. Varegrupper kan inneholde flere produkter.",
+      "url": "https://www.ssb.no/statbank/table/08819/",
+      "status": "source-identified-not-extracted",
+      "actualWorkMinutes": null,
+      "localShare": null
+    },
+    {
+      "table": "14669",
+      "taskIds": [
+        "VER-05"
+      ],
+      "title": "Offentlig forvaltnings utgifter etter sektor, art og formål",
+      "boundary": "Formål, art og sektor kan overlappe. Ikke summer totaler og delgrupper eller utled arbeidstimer fra kroner.",
+      "url": "https://www.ssb.no/statbank/table/14669/",
+      "status": "source-identified-not-extracted",
+      "actualWorkMinutes": null,
+      "localShare": null
+    }
+  ],
+  "externalSources": [
+    {
+      "taskId": "MAT-02",
+      "provider": "Fiskeridirektoratet",
+      "url": "https://statistikkbanken.fiskeridir.no/PxWeb/pxweb/no/Fiskeridirektoratet/Fiskeridirektoratet__A_Akvakultur__A_06_Salg/A06001.px/",
+      "title": "Salg av oppdrettet fisk, bløtdyr, krepsdyr, pigghuder og alger",
+      "status": "source-identified-not-extracted"
+    },
+    {
+      "taskId": "MAT-02",
+      "provider": "Fiskeridirektoratet",
+      "url": "https://www.fiskeridir.no/statistikk-tall-og-analyse/data-og-statistikk-om-yrkesfiske/fangst",
+      "title": "Offisiell fangststatistikk",
+      "status": "source-identified-not-extracted"
+    }
+  ],
+  "actualWorkMinutes": null,
+  "localShare": null
+}
