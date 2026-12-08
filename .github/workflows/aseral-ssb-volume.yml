@@ -1,0 +1,26 @@
+name: Åseral – tjenesteomfang R09.4
+on:
+  pull_request:
+    paths:
+      - tools/paradis_ssb_services.py
+      - tools/paradis_ssb_service_volume.py
+      - .github/workflows/aseral-ssb-volume.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-tjenesteomfang-r094'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/paradis_ssb_services_test.py
+      - run: python3 tools/paradis_ssb_service_volume.py --output aseral-ssb-r094
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aseral-ssb-r094
+          path: aseral-ssb-r094/
+          if-no-files-found: error
+          retention-days: 30
