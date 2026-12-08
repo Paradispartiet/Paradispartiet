@@ -51,6 +51,8 @@ jobs:
         run: node tests/paradis-produktlevetid.test.mjs
       - name: Kontroller digitalt arbeidsregnskap R08.4
         run: node tests/paradis-digital-stotte.test.mjs
+      - name: Kontroller sambruk av lokaler R08.5
+        run: node tests/paradis-sambruk.test.mjs
       - name: Kontroller energireferansens separate kapasiteter
         run: node tests/paradis-energy-reference.test.mjs
       - name: Kontroller målt Elhub-årsforbruk og månedsavstemming
