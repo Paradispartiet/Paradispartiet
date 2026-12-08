@@ -1,0 +1,789 @@
+{
+  "version": 1,
+  "status": "source-cell-checked-reference-not-work-measurement",
+  "region": "4224",
+  "year": "2025",
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48048527071",
+  "sourceCommit": "4cb403b60dc23f6af69e311cbeed17cbb86182ab",
+  "artifact": {
+    "id": 16162920327,
+    "sha256": "b3bb2d4e1852d2cd023cc6a22d0c73c0dbf4dcad8d1b73f1364c023edb17f95a",
+    "expires": "2027-01-07"
+  },
+  "tables": {
+    "11974": {
+      "title": "11974: Årstimer til undervisning - grunnskole, etter region, statistikkvariabel og år",
+      "sha256": "27023a75129068e1973bed81b5e9d4562b6b687f4dff3f82ca0b989fa932afc3",
+      "url": "https://www.ssb.no/statbank/table/11974/"
+    },
+    "11981": {
+      "title": "11981: Avtalte årsverk, lærerårsverk og assistentårsverk i grunnskolesektoren , etter region, statistikkvariabel og år",
+      "sha256": "d1de536255728ee7bf5d1429c571641cfdd5542da483e8a17f3da7096b349a13",
+      "url": "https://www.ssb.no/statbank/table/11981/"
+    },
+    "12003": {
+      "title": "12003: Omsorgstjenester - brukere, etter alder, region, tjenestegrupper, statistikkvariabel og år",
+      "sha256": "718c1755e534d82b1fc42fed6d455542c228ce533a3d387e0901a4540e49224e",
+      "url": "https://www.ssb.no/statbank/table/12003/"
+    },
+    "12216": {
+      "title": "12216: Barn i ordinære barnehager korrigert, og korrigerte oppholdstimer, etter region, eierforhold, statistikkvariabel og år",
+      "sha256": "38f1ff59caf801ae41ab01b0ebd580699c6ead9efd3c44300a0b6fcfcf358530",
+      "url": "https://www.ssb.no/statbank/table/12216/"
+    },
+    "12436": {
+      "title": "12436: Årsverk i barnehager, etter region, eierforhold, stillingstype, utdanning, statistikkvariabel og år",
+      "sha256": "b06ee726f8628df838306d9c48e17e1208aed17949d33b7790d285c0b784016c",
+      "url": "https://www.ssb.no/statbank/table/12436/"
+    },
+    "14533": {
+      "title": "14533: Årsverk i omsorgstjenestene, etter region, yrke, statistikkvariabel og år",
+      "sha256": "129118a7af065296ce31da778af3ee91ec9645f2291f49db2531ce3a175428f9",
+      "url": "https://www.ssb.no/statbank/table/14533/"
+    }
+  },
+  "rows": [
+    {
+      "id": "school.total",
+      "taskId": "UTD-01",
+      "table": "11981",
+      "index": 2,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSaarsvgrsk0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Avtalte årsverk i grunnskolesektoren (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 1
+      },
+      "value": 39.7,
+      "status": null,
+      "boundary": "Avtalte årsverk; ikke utførte timer eller estimert minimumsbemanning.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "school.excludingLongAbsence",
+      "taskId": "UTD-01",
+      "table": "11981",
+      "index": 3,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSaarsveks0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Avtalte årsverk eksklusive lange fravær i grunnskolesektor (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 1
+      },
+      "value": 34.4,
+      "status": null,
+      "boundary": "Alternativ avgrensning av samme total; skal ikke legges til.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "school.teachers",
+      "taskId": "UTD-01",
+      "table": "11981",
+      "index": 4,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSaarsvlarer0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Lærerårsverk, avtalte årsverk grunnskolesektor  (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 1
+      },
+      "value": 24.6,
+      "status": null,
+      "boundary": "Delmengde av skoleårsverk.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "school.assistants",
+      "taskId": "UTD-01",
+      "table": "11981",
+      "index": 6,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSaarsvass0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Assistentårsverk, avtalte årsverk  (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 1
+      },
+      "value": 10.1,
+      "status": null,
+      "boundary": "Delmengde av skoleårsverk.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "school.regularTeaching",
+      "taskId": "UTD-01",
+      "table": "11974",
+      "index": 7,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOStund0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Årstimer til ordinær undervisning (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 12007,
+      "status": null,
+      "boundary": "Rapporterte årstimer; ikke samlet arbeidstid.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "school.individualTeaching",
+      "taskId": "UTD-01",
+      "table": "11974",
+      "index": 0,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOStspesukp0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Årstimer til individuelt tilrettelagt opplæring/spesialundervisning, kommunale og private grunnskoler (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1140,
+      "status": null,
+      "boundary": "Rapportert aktivitet; ikke automatisk additiv med ordinær undervisning.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "school.norwegianTeaching",
+      "taskId": "UTD-01",
+      "table": "11974",
+      "index": 1,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOStsnkp0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Årstimer til forsterket opplæring i norsk, kommunale og private grunnskoler (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 912,
+      "status": null,
+      "boundary": "Rapportert aktivitet; ikke automatisk additiv.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "school.outsideTeaching",
+      "taskId": "UTD-01",
+      "table": "11974",
+      "index": 6,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOStutenound0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Årstimer utenom undervisning (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2109,
+      "status": null,
+      "boundary": "Rapporterte timer utenom undervisning; ikke all forberedelse og støtte.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "kindergarten.total",
+      "taskId": "UTD-03",
+      "table": "12436",
+      "index": 0,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKeierforhold0000": "0",
+        "KOKbhgstilling0000": "0",
+        "KOKbhgutdanning0000": "0",
+        "ContentsCode": "KOSbhgarsverk0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKeierforhold0000": "Alle eierforhold",
+        "KOKbhgstilling0000": "Alle stillingstyper",
+        "KOKbhgutdanning0000": "Alle utdanninger",
+        "ContentsCode": "Årsverk",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 1
+      },
+      "value": 12,
+      "status": null,
+      "boundary": "Alle eierforhold, stillingstyper og utdanninger.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "kindergarten.teacherEducation",
+      "taskId": "UTD-03",
+      "table": "12436",
+      "index": 2,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKeierforhold0000": "0",
+        "KOKbhgstilling0000": "0",
+        "KOKbhgutdanning0000": "A",
+        "ContentsCode": "KOSbhgarsverk0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKeierforhold0000": "Alle eierforhold",
+        "KOKbhgstilling0000": "Alle stillingstyper",
+        "KOKbhgutdanning0000": "Barnehagelærer",
+        "ContentsCode": "Årsverk",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 1
+      },
+      "value": 7.2,
+      "status": null,
+      "boundary": "Utdanningskategori, delmengde av total.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "kindergarten.childYouthQualification",
+      "taskId": "UTD-03",
+      "table": "12436",
+      "index": 10,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKeierforhold0000": "0",
+        "KOKbhgstilling0000": "0",
+        "KOKbhgutdanning0000": "E",
+        "ContentsCode": "KOSbhgarsverk0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKeierforhold0000": "Alle eierforhold",
+        "KOKbhgstilling0000": "Alle stillingstyper",
+        "KOKbhgutdanning0000": "Barne- og ungdomsfagarbeider",
+        "ContentsCode": "Årsverk",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 1
+      },
+      "value": 4.6,
+      "status": null,
+      "boundary": "Utdanningskategori, delmengde av total.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "kindergarten.basicStaff",
+      "taskId": "UTD-03",
+      "table": "12216",
+      "index": 2,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKeierforhold0000": "0",
+        "ContentsCode": "KOSbasisaar0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKeierforhold0000": "Alle eierforhold",
+        "ContentsCode": "Årsverk til grunnbemanning (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 0
+      },
+      "value": 10,
+      "status": null,
+      "boundary": "Grunnbemanning, delmengde; avrundet.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "kindergarten.correctedChildren",
+      "taskId": "UTD-03",
+      "table": "12216",
+      "index": 0,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKeierforhold0000": "0",
+        "ContentsCode": "KOSkorrald0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKeierforhold0000": "Alle eierforhold",
+        "ContentsCode": "Barn korrigert (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 44,
+      "status": null,
+      "boundary": "Korrigert barnetall, ikke fysisk antall barn.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "kindergarten.correctedHours",
+      "taskId": "UTD-03",
+      "table": "12216",
+      "index": 1,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKeierforhold0000": "0",
+        "ContentsCode": "KOSkorrtid0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKeierforhold0000": "Alle eierforhold",
+        "ContentsCode": "Korrigerte oppholdstimer (timer)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 94944,
+      "status": null,
+      "boundary": "Korrigerte oppholdstimer, ikke personalets arbeidstid.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "kindergarten.count",
+      "taskId": "UTD-03",
+      "table": "12216",
+      "index": 6,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKeierforhold0000": "0",
+        "ContentsCode": "KOSbarnehager0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKeierforhold0000": "Alle eierforhold",
+        "ContentsCode": "Barnehager (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null,
+      "boundary": "Antall ordinære barnehager.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "care.total",
+      "taskId": null,
+      "table": "14533",
+      "index": 0,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKyrker0000": "TOT",
+        "ContentsCode": "KOSARBAARSVERKST0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKyrker0000": "I alt",
+        "ContentsCode": "Avtalte årsverk (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 0
+      },
+      "value": 31,
+      "status": null,
+      "boundary": "Samlet omsorgssektor; ikke fordelbar på HEL-03/04/06 uten tjenestefordeling.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "care.nurses",
+      "taskId": null,
+      "table": "14533",
+      "index": 2,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKyrker0000": "01",
+        "ContentsCode": "KOSARBAARSVERKST0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKyrker0000": "Sykepleiere",
+        "ContentsCode": "Avtalte årsverk (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 0
+      },
+      "value": 9,
+      "status": null,
+      "boundary": "Yrkesdelmengde, avrundet.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "care.healthWorkers",
+      "taskId": null,
+      "table": "14533",
+      "index": 6,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKyrker0000": "03",
+        "ContentsCode": "KOSARBAARSVERKST0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKyrker0000": "Helsefagarbeidere mv.",
+        "ContentsCode": "Avtalte årsverk (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 0
+      },
+      "value": 12,
+      "status": null,
+      "boundary": "Yrkesdelmengde, avrundet.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "care.homeHelpers",
+      "taskId": null,
+      "table": "14533",
+      "index": 8,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKyrker0000": "04",
+        "ContentsCode": "KOSARBAARSVERKST0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKyrker0000": "Hjemmehjelper og andre pleiemedarbeidere",
+        "ContentsCode": "Avtalte årsverk (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null,
+      "boundary": "Yrkesdelmengde, avrundet; ikke direkte hjemmetjenesteårsverk.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "care.leaders",
+      "taskId": null,
+      "table": "14533",
+      "index": 14,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKyrker0000": "07a",
+        "ContentsCode": "KOSARBAARSVERKST0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKyrker0000": "Ledere av helse-, omsorgs- og sosialtjenester",
+        "ContentsCode": "Avtalte årsverk (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null,
+      "boundary": "Yrkesdelmengde, avrundet; ikke administrasjonstimer.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "care.kitchen",
+      "taskId": null,
+      "table": "14533",
+      "index": 18,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKyrker0000": "07c",
+        "ContentsCode": "KOSARBAARSVERKST0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKyrker0000": "Kjøkkenyrker",
+        "ContentsCode": "Avtalte årsverk (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null,
+      "boundary": "Yrkesdelmengde, avrundet.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "care.office",
+      "taskId": null,
+      "table": "14533",
+      "index": 22,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "KOKyrker0000": "07e",
+        "ContentsCode": "KOSARBAARSVERKST0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "KOKyrker0000": "Saksbehandlere og kontormedarbeidere mv.",
+        "ContentsCode": "Avtalte årsverk (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null,
+      "boundary": "Yrkesdelmengde, avrundet.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "care.homeUsers",
+      "taskId": "HEL-03",
+      "table": "12003",
+      "index": 0,
+      "codes": {
+        "KOKalder0000": "F000-120",
+        "KOKkommuneregion0000": "4224",
+        "KOKTenesteGrp0000": "A",
+        "ContentsCode": "KOSomsorgantbruk0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKalder0000": "I alt",
+        "KOKkommuneregion0000": "Åseral",
+        "KOKTenesteGrp0000": "Heimeteneste",
+        "ContentsCode": "Brukere (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 59,
+      "status": null,
+      "boundary": "Brukere, ikke besøk eller tjenestetimer.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "care.institutionUsers",
+      "taskId": "HEL-04",
+      "table": "12003",
+      "index": 2,
+      "codes": {
+        "KOKalder0000": "F000-120",
+        "KOKkommuneregion0000": "4224",
+        "KOKTenesteGrp0000": "B",
+        "ContentsCode": "KOSomsorgantbruk0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKalder0000": "I alt",
+        "KOKkommuneregion0000": "Åseral",
+        "KOKTenesteGrp0000": "Institusjonstenester",
+        "ContentsCode": "Brukere (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null,
+      "boundary": "Brukere, ikke plassdøgn eller vakttimer.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "care.activityUsers",
+      "taskId": null,
+      "table": "12003",
+      "index": 4,
+      "codes": {
+        "KOKalder0000": "F000-120",
+        "KOKkommuneregion0000": "4224",
+        "KOKTenesteGrp0000": "C",
+        "ContentsCode": "KOSomsorgantbruk0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKalder0000": "I alt",
+        "KOKkommuneregion0000": "Åseral",
+        "KOKTenesteGrp0000": "Aktiviserings- og servicetenester",
+        "ContentsCode": "Brukere (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 25,
+      "status": null,
+      "boundary": "Brukere kan overlappe øvrige tjenester.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "care.homeUsersUnder67",
+      "taskId": "HEL-03",
+      "table": "12003",
+      "index": 6,
+      "codes": {
+        "KOKalder0000": "F000-066",
+        "KOKkommuneregion0000": "4224",
+        "KOKTenesteGrp0000": "A",
+        "ContentsCode": "KOSomsorgantbruk0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKalder0000": "0 - 66 år",
+        "KOKkommuneregion0000": "Åseral",
+        "KOKTenesteGrp0000": "Heimeteneste",
+        "ContentsCode": "Brukere (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 40,
+      "status": null,
+      "boundary": "Aldersdelmengde av hjemmetjenester.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "care.homeUsers67to79",
+      "taskId": "HEL-03",
+      "table": "12003",
+      "index": 12,
+      "codes": {
+        "KOKalder0000": "F067-079",
+        "KOKkommuneregion0000": "4224",
+        "KOKTenesteGrp0000": "A",
+        "ContentsCode": "KOSomsorgantbruk0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKalder0000": "67-79 år",
+        "KOKkommuneregion0000": "Åseral",
+        "KOKTenesteGrp0000": "Heimeteneste",
+        "ContentsCode": "Brukere (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null,
+      "boundary": "Aldersdelmengde av hjemmetjenester.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "care.homeUsers80plus",
+      "taskId": "HEL-03",
+      "table": "12003",
+      "index": 18,
+      "codes": {
+        "KOKalder0000": "F080-120",
+        "KOKkommuneregion0000": "4224",
+        "KOKTenesteGrp0000": "A",
+        "ContentsCode": "KOSomsorgantbruk0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKalder0000": "80 år og over",
+        "KOKkommuneregion0000": "Åseral",
+        "KOKTenesteGrp0000": "Heimeteneste",
+        "ContentsCode": "Brukere (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 14,
+      "status": null,
+      "boundary": "Aldersdelmengde av hjemmetjenester.",
+      "actualWorkMinutes": null
+    }
+  ],
+  "actualWorkMinutes": null,
+  "notes": [
+    "Kildens referanseperioder og fotnoter må fortsatt kontrolleres før arbeidstidsberegning.",
+    "Ingen summasjon av kategorier eller tjenestebrukere.",
+    "Ikke et normativt bemanningsbehov."
+  ]
+}
