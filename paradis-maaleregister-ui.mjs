@@ -1,3 +1,4 @@
+import {initServiceWork} from './paradis-service-work-ui.mjs';
 import {readMeasurements,measurementRows} from './paradis-maaleregister.mjs';
 const el=id=>document.getElementById(id),make=(tag,t,c)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;if(c)n.className=c;return n;};
 const get=async n=>{const r=await fetch('docs/'+n+'.json');if(!r.ok)throw Error('Register utilgjengelig');return r.json();};
@@ -15,3 +16,5 @@ async function init(){
  for(const x of [g,priority,search]){x.disabled=false;x.addEventListener(x===search?'input':'change',render);}render();el('measure-load').textContent='49 måleplaner · 12 førsteprioriterte · ingen nye måleverdier.';
 }
 init().catch(()=>{el('measure-load').textContent='Måleregisteret kunne ikke avstemmes. Ingen måleverdier.';});
+
+initServiceWork();

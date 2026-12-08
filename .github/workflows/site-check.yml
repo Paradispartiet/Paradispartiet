@@ -61,6 +61,8 @@ jobs:
         run: node tests/paradis-gjennomforbarhet.test.mjs
       - name: Kontroller måleregister R09.1
         run: node tests/paradis-maaleregister.test.mjs
+      - name: Kontroller arbeidstidsreferanse R09.3
+        run: node tests/paradis-service-work.test.mjs
       - name: Kontroller energireferansens separate kapasiteter
         run: node tests/paradis-energy-reference.test.mjs
       - name: Kontroller byggenergi R08.1
