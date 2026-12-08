@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "municipality": "4224",
+  "name": "Åseral",
+  "year": 2025,
+  "status": "reported-table-excerpt",
+  "scope": "Kommunale formålsbygg; seks funksjoner i SSB 13231. Energitypeutvalg må kontrolleres i direkte uttrekk.",
+  "source": "https://www.ssb.no/en/statbank/table/13231/?rxid=a77714a0-38a4-43b0-b5df-e848ecff753d",
+  "sourceChecked": "2026-12-08",
+  "directApiVerified": false,
+  "totalMWh": 1728,
+  "rows": [
+    {
+      "code": "institution",
+      "label": "Institusjonslokaler",
+      "mwh": 498
+    },
+    {
+      "code": "culture",
+      "label": "Kulturbygg",
+      "mwh": 334
+    },
+    {
+      "code": "school",
+      "label": "Skolelokaler",
+      "mwh": 311
+    },
+    {
+      "code": "administration",
+      "label": "Administrasjonslokaler",
+      "mwh": 265
+    },
+    {
+      "code": "sports",
+      "label": "Idrettsbygg",
+      "mwh": 225
+    },
+    {
+      "code": "kindergarten",
+      "label": "Barnehagelokaler",
+      "mwh": 95
+    }
+  ],
+  "intensity": null,
+  "verifiedSavings": null,
+  "actualAfter": null,
+  "investment": null,
+  "workMinutes": null,
+  "sourceVerification": "Indeksert SSB-rad for 4224 Åseral, kontrollert 8. desember 2026; sju verdier samsvarer. Direkte tabellvisning gir ikke lesbare kolonneoverskrifter, måleår, energitype eller enhet; disse må fortsatt avstemmes før regnskapsbruk."
+}
