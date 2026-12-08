@@ -1,0 +1,1525 @@
+{
+  "version": 1,
+  "status": "source-cell-checked-reference-not-work-measurement",
+  "region": "4224",
+  "year": "2025",
+  "sourceCommit": "bc4b953542b2e60ec47a7fe1d08563c4fe4f1af4",
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48133130387",
+  "artifact": {
+    "id": 16199739981,
+    "sha256": "989608b3c925cdbdd2d74e2c2c9cfefc181688a8f8fe0bab09df3105632dc1ef"
+  },
+  "tables": {
+    "11787": {
+      "title": "11787: Vannforsyning og beredskap. Kommunalt drikkevann, etter region, statistikkvariabel og år",
+      "sha256": "05d9b1ef10cf25fa9c573be00ca195f3735d756bf6a2b28b123e7ac75bfe17b6",
+      "url": "https://www.ssb.no/statbank/table/11787/"
+    },
+    "11906": {
+      "title": "11906: Areal for kommunale formålsbygg, etter eieform, funksjon, region, statistikkvariabel og år",
+      "sha256": "71a6a64b6e8c4c371fbc9ec2d1adde21206bc07c6777a84a9fa79661b772a437",
+      "url": "https://www.ssb.no/statbank/table/11906/"
+    },
+    "12063": {
+      "title": "12063: Kommunale fritidstilbud, etter region, statistikkvariabel og år",
+      "sha256": "0abeed8a582b2738b1d69db1197ce53a4f2f7415340ac31a7aab905283b010a6",
+      "url": "https://www.ssb.no/statbank/table/12063/"
+    },
+    "12905": {
+      "title": "12905: Utgifter til forvaltning, drift og vedlikehold av utvalgte kommunale formålsbygg, etter art, funksjon, region, statistikkvariabel og år",
+      "sha256": "bf4f6393a31b15057e87d1fb0c7904d3fc70a5d0d88a6b16ba5af0165c6844cf",
+      "url": "https://www.ssb.no/statbank/table/12905/"
+    },
+    "13995": {
+      "title": "13995: Sosialhjelpstilfeller, utbetalt beløp og stønadstid, etter region, statistikkvariabel og år",
+      "sha256": "d3995c821b063b14100cf8de739fe86df750513948e16b43b2c2cbd9b40a2b52",
+      "url": "https://www.ssb.no/statbank/table/13995/"
+    },
+    "14304": {
+      "title": "14304: KOSTRA-nøkkeltall for plan- og byggesaksbehandling, etter region, statistikkvariabel og år",
+      "sha256": "37dd0c293704a41ba48c199a512493961d515f2cef43c702c1a6ba36d08b8c76",
+      "url": "https://www.ssb.no/statbank/table/14304/"
+    }
+  },
+  "importSummary": {
+    "tables": 6,
+    "cells": 195,
+    "numericCells": 153,
+    "missingCells": 42
+  },
+  "rows": [
+    {
+      "id": "11906:0",
+      "table": "11906",
+      "index": 0,
+      "codes": {
+        "KOKeieform0000": "samlet",
+        "KOKfunksjon0000": "FGK6",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSareal0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKeieform0000": "Areal totalt",
+        "KOKfunksjon0000": "Formålsbygg, kommune",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Areal (m2)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m2",
+        "decimals": 0
+      },
+      "value": 15104,
+      "status": null,
+      "taskId": "BOL-03",
+      "relatedTaskId": "BOL-03",
+      "boundary": "Areal er en ressursreferanse, ikke renholds- eller vedlikeholdstid. Ikke summer totaler og delgrupper.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11906:1",
+      "table": "11906",
+      "index": 1,
+      "codes": {
+        "KOKeieform0000": "samlet",
+        "KOKfunksjon0000": "130",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSareal0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKeieform0000": "Areal totalt",
+        "KOKfunksjon0000": "Administrasjonslokaler",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Areal (m2)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m2",
+        "decimals": 0
+      },
+      "value": 2780,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-03",
+      "boundary": "Areal er en ressursreferanse, ikke renholds- eller vedlikeholdstid. Ikke summer totaler og delgrupper.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11906:2",
+      "table": "11906",
+      "index": 2,
+      "codes": {
+        "KOKeieform0000": "samlet",
+        "KOKfunksjon0000": "221",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSareal0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKeieform0000": "Areal totalt",
+        "KOKfunksjon0000": "Barnehagelokaler og skyss",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Areal (m2)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m2",
+        "decimals": 0
+      },
+      "value": 661,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-03",
+      "boundary": "Areal er en ressursreferanse, ikke renholds- eller vedlikeholdstid. Ikke summer totaler og delgrupper.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11906:3",
+      "table": "11906",
+      "index": 3,
+      "codes": {
+        "KOKeieform0000": "samlet",
+        "KOKfunksjon0000": "222",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSareal0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKeieform0000": "Areal totalt",
+        "KOKfunksjon0000": "Skolelokaler",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Areal (m2)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m2",
+        "decimals": 0
+      },
+      "value": 3610,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-03",
+      "boundary": "Areal er en ressursreferanse, ikke renholds- eller vedlikeholdstid. Ikke summer totaler og delgrupper.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11906:4",
+      "table": "11906",
+      "index": 4,
+      "codes": {
+        "KOKeieform0000": "samlet",
+        "KOKfunksjon0000": "261",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSareal0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKeieform0000": "Areal totalt",
+        "KOKfunksjon0000": "Institusjonslokaler",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Areal (m2)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m2",
+        "decimals": 0
+      },
+      "value": 3636,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-03",
+      "boundary": "Areal er en ressursreferanse, ikke renholds- eller vedlikeholdstid. Ikke summer totaler og delgrupper.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11906:5",
+      "table": "11906",
+      "index": 5,
+      "codes": {
+        "KOKeieform0000": "samlet",
+        "KOKfunksjon0000": "381",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSareal0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKeieform0000": "Areal totalt",
+        "KOKfunksjon0000": "Kommunale idrettsbygg og idrettsanlegg",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Areal (m2)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m2",
+        "decimals": 0
+      },
+      "value": 1441,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-03",
+      "boundary": "Areal er en ressursreferanse, ikke renholds- eller vedlikeholdstid. Ikke summer totaler og delgrupper.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11906:6",
+      "table": "11906",
+      "index": 6,
+      "codes": {
+        "KOKeieform0000": "samlet",
+        "KOKfunksjon0000": "386",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSareal0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKeieform0000": "Areal totalt",
+        "KOKfunksjon0000": "Kommunale kulturbygg",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Areal (m2)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m2",
+        "decimals": 0
+      },
+      "value": 2976,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-03",
+      "boundary": "Areal er en ressursreferanse, ikke renholds- eller vedlikeholdstid. Ikke summer totaler og delgrupper.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12905:14",
+      "table": "12905",
+      "index": 14,
+      "codes": {
+        "KOKart0000": "AG1",
+        "KOKfunksjon0000": "FGK6",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbelop0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKart0000": "Energiutgifter",
+        "KOKfunksjon0000": "Formålsbygg, kommune",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Beløp (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 2376,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-03",
+      "boundary": "Avstem funksjon, art, kostnadsomfang og overlapp; kroner er ikke arbeidstid. Kostnadsarter kan overlappe; ikke summer dem.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12905:15",
+      "table": "12905",
+      "index": 15,
+      "codes": {
+        "KOKart0000": "AG1",
+        "KOKfunksjon0000": "FGK6",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbelopperkvm0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKart0000": "Energiutgifter",
+        "KOKfunksjon0000": "Formålsbygg, kommune",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Utgifter per kvadratmeter bygg (kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kr",
+        "decimals": 1
+      },
+      "value": 157.3,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-03",
+      "boundary": "Avstem funksjon, art, kostnadsomfang og overlapp; kroner er ikke arbeidstid. Kostnadsarter kan overlappe; ikke summer dem.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12905:30",
+      "table": "12905",
+      "index": 30,
+      "codes": {
+        "KOKart0000": "AGD36",
+        "KOKfunksjon0000": "FGK6",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbelop0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKart0000": "Utgifter til vedlikeholdsaktiviteter",
+        "KOKfunksjon0000": "Formålsbygg, kommune",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Beløp (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 2844,
+      "status": null,
+      "taskId": "BOL-03",
+      "relatedTaskId": "BOL-03",
+      "boundary": "Avstem funksjon, art, kostnadsomfang og overlapp; kroner er ikke arbeidstid. Kostnadsarter kan overlappe; ikke summer dem.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12905:31",
+      "table": "12905",
+      "index": 31,
+      "codes": {
+        "KOKart0000": "AGD36",
+        "KOKfunksjon0000": "FGK6",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbelopperkvm0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKart0000": "Utgifter til vedlikeholdsaktiviteter",
+        "KOKfunksjon0000": "Formålsbygg, kommune",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Utgifter per kvadratmeter bygg (kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kr",
+        "decimals": 1
+      },
+      "value": 188.3,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-03",
+      "boundary": "Avstem funksjon, art, kostnadsomfang og overlapp; kroner er ikke arbeidstid. Kostnadsarter kan overlappe; ikke summer dem.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12905:46",
+      "table": "12905",
+      "index": 46,
+      "codes": {
+        "KOKart0000": "AGD38",
+        "KOKfunksjon0000": "FGK6",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbelop0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKart0000": "Utgifter til renholdsaktiviteter",
+        "KOKfunksjon0000": "Formålsbygg, kommune",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Beløp (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 4310,
+      "status": null,
+      "taskId": "BOL-03",
+      "relatedTaskId": "BOL-03",
+      "boundary": "Avstem funksjon, art, kostnadsomfang og overlapp; kroner er ikke arbeidstid. Kostnadsarter kan overlappe; ikke summer dem.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12905:47",
+      "table": "12905",
+      "index": 47,
+      "codes": {
+        "KOKart0000": "AGD38",
+        "KOKfunksjon0000": "FGK6",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbelopperkvm0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKart0000": "Utgifter til renholdsaktiviteter",
+        "KOKfunksjon0000": "Formålsbygg, kommune",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Utgifter per kvadratmeter bygg (kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kr",
+        "decimals": 1
+      },
+      "value": 285.4,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-03",
+      "boundary": "Avstem funksjon, art, kostnadsomfang og overlapp; kroner er ikke arbeidstid. Kostnadsarter kan overlappe; ikke summer dem.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12905:62",
+      "table": "12905",
+      "index": 62,
+      "codes": {
+        "KOKart0000": "AGD39",
+        "KOKfunksjon0000": "FGK6",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbelop0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKart0000": "Utgifter til driftsaktiviteter",
+        "KOKfunksjon0000": "Formålsbygg, kommune",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Beløp (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 13612,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-03",
+      "boundary": "Avstem funksjon, art, kostnadsomfang og overlapp; kroner er ikke arbeidstid. Kostnadsarter kan overlappe; ikke summer dem.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12905:63",
+      "table": "12905",
+      "index": 63,
+      "codes": {
+        "KOKart0000": "AGD39",
+        "KOKfunksjon0000": "FGK6",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbelopperkvm0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKart0000": "Utgifter til driftsaktiviteter",
+        "KOKfunksjon0000": "Formålsbygg, kommune",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Utgifter per kvadratmeter bygg (kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kr",
+        "decimals": 1
+      },
+      "value": 901.2,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-03",
+      "boundary": "Avstem funksjon, art, kostnadsomfang og overlapp; kroner er ikke arbeidstid. Kostnadsarter kan overlappe; ikke summer dem.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12905:78",
+      "table": "12905",
+      "index": 78,
+      "codes": {
+        "KOKart0000": "AGD8",
+        "KOKfunksjon0000": "FGK6",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbelop0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKart0000": "Utgifter til (fylkes)kommunal eiendomsforvaltning, eide bygg",
+        "KOKfunksjon0000": "Formålsbygg, kommune",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Beløp (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 25761,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-03",
+      "boundary": "Avstem funksjon, art, kostnadsomfang og overlapp; kroner er ikke arbeidstid. Kostnadsarter kan overlappe; ikke summer dem.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12905:79",
+      "table": "12905",
+      "index": 79,
+      "codes": {
+        "KOKart0000": "AGD8",
+        "KOKfunksjon0000": "FGK6",
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbelopperkvm0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKart0000": "Utgifter til (fylkes)kommunal eiendomsforvaltning, eide bygg",
+        "KOKfunksjon0000": "Formålsbygg, kommune",
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Utgifter per kvadratmeter bygg (kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kr",
+        "decimals": 1
+      },
+      "value": 1705.6,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-03",
+      "boundary": "Avstem funksjon, art, kostnadsomfang og overlapp; kroner er ikke arbeidstid. Kostnadsarter kan overlappe; ikke summer dem.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "14304:0",
+      "table": "14304",
+      "index": 0,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSomfplanbehand0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Vedtatte detaljreguleringer fremmet som private forslag (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null,
+      "taskId": "BOL-04",
+      "relatedTaskId": "BOL-04",
+      "boundary": "Saksbehandlingstid i kalenderdager er ikke faktisk personellinnsats; planarbeid og byggesak adskilles.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "14304:2",
+      "table": "14304",
+      "index": 2,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSplanbehandkom0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Kommunens gjennomsnittlige saksbehandlingstid fra mottatt komplett planforslag til endelig vedtak  (dager)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dager",
+        "decimals": 0
+      },
+      "value": 30,
+      "status": null,
+      "taskId": "BOL-04",
+      "relatedTaskId": "BOL-04",
+      "boundary": "Saksbehandlingstid i kalenderdager er ikke faktisk personellinnsats; planarbeid og byggesak adskilles.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "14304:4",
+      "table": "14304",
+      "index": 4,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSandreginsig0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel av reguleringsplanene som ble møtt med innsigelser (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 0,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-04",
+      "boundary": "Saksbehandlingstid i kalenderdager er ikke faktisk personellinnsats; planarbeid og byggesak adskilles.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "14304:6",
+      "table": "14304",
+      "index": 6,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbyggsok12uk0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Behandlede byggesøknader med 12 ukers frist (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null,
+      "taskId": "BOL-04",
+      "relatedTaskId": "BOL-04",
+      "boundary": "Saksbehandlingstid i kalenderdager er ikke faktisk personellinnsats; planarbeid og byggesak adskilles.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "14304:8",
+      "table": "14304",
+      "index": 8,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSgjsnsakbehtid0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Kommunens gjennomsnittlige saksbehandlingstid for byggesøknader med 12 ukers frist (dager)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dager",
+        "decimals": 0
+      },
+      "value": 15,
+      "status": null,
+      "taskId": "BOL-04",
+      "relatedTaskId": "BOL-04",
+      "boundary": "Saksbehandlingstid i kalenderdager er ikke faktisk personellinnsats; planarbeid og byggesak adskilles.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "14304:10",
+      "table": "14304",
+      "index": 10,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbygsokinvlgdi0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel av innvilgede byggesøknader som medførte vedtak om dispensasjon fra plan (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 1.5,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-04",
+      "boundary": "Saksbehandlingstid i kalenderdager er ikke faktisk personellinnsats; planarbeid og byggesak adskilles.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "14304:11",
+      "table": "14304",
+      "index": 11,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSklagebyggsokv0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Klager på resultat av byggesaksbehandlingen, behandlet av kommunen (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "BOL-04",
+      "boundary": "Saksbehandlingstid i kalenderdager er ikke faktisk personellinnsats; planarbeid og byggesak adskilles.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12063:0",
+      "table": "12063",
+      "index": 0,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSfritidkomm0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Kommunale fritidssenter (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null,
+      "taskId": "UTD-06",
+      "relatedTaskId": "UTD-06",
+      "boundary": "Avgrens til rapporterte kommunale tilbud; ikke all kulturaktivitet eller frivillig arbeid.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12063:1",
+      "table": "12063",
+      "index": 1,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSfritidtimeruk0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Timer åpen per uke i gjennomsnitt, kommunale fritidssenter (timer)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 1
+      },
+      "value": 5,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "UTD-06",
+      "boundary": "Avgrens til rapporterte kommunale tilbud; ikke all kulturaktivitet eller frivillig arbeid.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12063:2",
+      "table": "12063",
+      "index": 2,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOStestfritidtim0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Timer åpen årlig, kommunale fritidssenter  (timer)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 210,
+      "status": null,
+      "taskId": "UTD-06",
+      "relatedTaskId": "UTD-06",
+      "boundary": "Avgrens til rapporterte kommunale tilbud; ikke all kulturaktivitet eller frivillig arbeid.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12063:3",
+      "table": "12063",
+      "index": 3,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSfritiddaguke0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Dager åpen per uke i gjennomsnitt, kommunale fritidssenter (dager)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dager",
+        "decimals": 1
+      },
+      "value": 1,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "UTD-06",
+      "boundary": "Avgrens til rapporterte kommunale tilbud; ikke all kulturaktivitet eller frivillig arbeid.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12063:4",
+      "table": "12063",
+      "index": 4,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSfritidukeaar0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Uker åpen årlig i gjennomsnitt, kommunale fritidssenter (uker)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "uker",
+        "decimals": 1
+      },
+      "value": 42,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "UTD-06",
+      "boundary": "Avgrens til rapporterte kommunale tilbud; ikke all kulturaktivitet eller frivillig arbeid.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12063:6",
+      "table": "12063",
+      "index": 6,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSfritidbesok100000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Besøk i året per 1000 innbyggere 6-20 år, i kommunale fritidssenter  (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4667,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "UTD-06",
+      "boundary": "Avgrens til rapporterte kommunale tilbud; ikke all kulturaktivitet eller frivillig arbeid.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12063:7",
+      "table": "12063",
+      "index": 7,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSfritidantaars0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Årsverk ved kommunalt drevne fritidssenter (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 1
+      },
+      "value": 0.4,
+      "status": null,
+      "taskId": "UTD-06",
+      "relatedTaskId": "UTD-06",
+      "boundary": "Avgrens til rapporterte kommunale tilbud; ikke all kulturaktivitet eller frivillig arbeid.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12063:9",
+      "table": "12063",
+      "index": 9,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSfritidmtilsku0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall frivillige barne- og ungdomsforeninger som får kommunalt tilskudd (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 8,
+      "status": null,
+      "taskId": "UTD-06",
+      "relatedTaskId": "UTD-06",
+      "boundary": "Avgrens til rapporterte kommunale tilbud; ikke all kulturaktivitet eller frivillig arbeid.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12063:13",
+      "table": "12063",
+      "index": 13,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSfritidgratlei0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Gratis hall- eller husleie for frivillige barne- og ungdomsforeninger  (ja=1, nei=0)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "ja=1, nei=0",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "UTD-06",
+      "boundary": "Avgrens til rapporterte kommunale tilbud; ikke all kulturaktivitet eller frivillig arbeid.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "13995:0",
+      "table": "13995",
+      "index": 0,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSFolkemengdeia0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Folkemengde i alt (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 904,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "SAM-01",
+      "boundary": "Stønadstilfeller, ikke antall konsultasjoner eller arbeidstimer; aggregert offentlig statistikk. Stønadsutbetaling er overføring, ikke arbeidskostnad.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "13995:1",
+      "table": "13995",
+      "index": 1,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSsosantkliente0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Sosialhjelpstilfeller (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 24,
+      "status": null,
+      "taskId": "SAM-01",
+      "relatedTaskId": "SAM-01",
+      "boundary": "Stønadstilfeller, ikke antall konsultasjoner eller arbeidstimer; aggregert offentlig statistikk. Stønadsutbetaling er overføring, ikke arbeidskostnad.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "13995:2",
+      "table": "13995",
+      "index": 2,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSandelsosmotta0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel av sosialhjelpstilfeller (prosent) (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 2.7,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "SAM-01",
+      "boundary": "Stønadstilfeller, ikke antall konsultasjoner eller arbeidstimer; aggregert offentlig statistikk. Stønadsutbetaling er overføring, ikke arbeidskostnad.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "13995:5",
+      "table": "13995",
+      "index": 5,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSsosgjantmnd0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Gjennomsnittlig stønadstid for sosialhjelpstilfeller  (måneder)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "måneder",
+        "decimals": 1
+      },
+      "value": 5.8,
+      "status": null,
+      "taskId": "SAM-01",
+      "relatedTaskId": "SAM-01",
+      "boundary": "Stønadstilfeller, ikke antall konsultasjoner eller arbeidstimer; aggregert offentlig statistikk. Stønadsutbetaling er overføring, ikke arbeidskostnad.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "13995:6",
+      "table": "13995",
+      "index": 6,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSsosgjstonadp0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Gjennomsnittlig utbetaling per stønadsmåned  (kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kr",
+        "decimals": 0
+      },
+      "value": 14612,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "SAM-01",
+      "boundary": "Stønadstilfeller, ikke antall konsultasjoner eller arbeidstimer; aggregert offentlig statistikk. Stønadsutbetaling er overføring, ikke arbeidskostnad.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "13995:24",
+      "table": "13995",
+      "index": 24,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSsostotstonads0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Samlet stønadssum (bidrag + lån)  (kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kr",
+        "decimals": 0
+      },
+      "value": 2016443,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "SAM-01",
+      "boundary": "Stønadstilfeller, ikke antall konsultasjoner eller arbeidstimer; aggregert offentlig statistikk. Stønadsutbetaling er overføring, ikke arbeidskostnad.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "13995:25",
+      "table": "13995",
+      "index": 25,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSBidrag0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Bidrag (kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kr",
+        "decimals": 0
+      },
+      "value": 2016443,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "SAM-01",
+      "boundary": "Stønadstilfeller, ikke antall konsultasjoner eller arbeidstimer; aggregert offentlig statistikk. Stønadsutbetaling er overføring, ikke arbeidskostnad.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "13995:26",
+      "table": "13995",
+      "index": 26,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSLaan0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Lån (kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kr",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "SAM-01",
+      "boundary": "Stønadstilfeller, ikke antall konsultasjoner eller arbeidstimer; aggregert offentlig statistikk. Stønadsutbetaling er overføring, ikke arbeidskostnad.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11787:0",
+      "table": "11787",
+      "index": 0,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSVREGVannverk0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall kommunale vannverk (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null,
+      "taskId": "ENE-02",
+      "relatedTaskId": "ENE-02",
+      "boundary": "Supplerer eksisterende oppgavereferanser; kapasitet og kvalitet er ikke faktisk driftstid. Innbyggertimer måler tjenestetilgjengelighet, ikke arbeidstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11787:1",
+      "table": "11787",
+      "index": 1,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSVREGSikkerhet0001",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall kommunale vannverk med beredskapsplan (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null,
+      "taskId": "ENE-02",
+      "relatedTaskId": "ENE-02",
+      "boundary": "Supplerer eksisterende oppgavereferanser; kapasitet og kvalitet er ikke faktisk driftstid. Innbyggertimer måler tjenestetilgjengelighet, ikke arbeidstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11787:2",
+      "table": "11787",
+      "index": 2,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSVREGAntperson0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall innbyggere tilknyttet kommunal vannforsyning (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 542,
+      "status": null,
+      "taskId": "ENE-02",
+      "relatedTaskId": "ENE-02",
+      "boundary": "Supplerer eksisterende oppgavereferanser; kapasitet og kvalitet er ikke faktisk driftstid. Innbyggertimer måler tjenestetilgjengelighet, ikke arbeidstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11787:4",
+      "table": "11787",
+      "index": 4,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSVREGInnbygger0003",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall innbyggertimer totalt (kommunal vannforsyning) (timer)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 4747920,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "ENE-02",
+      "boundary": "Supplerer eksisterende oppgavereferanser; kapasitet og kvalitet er ikke faktisk driftstid. Innbyggertimer måler tjenestetilgjengelighet, ikke arbeidstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11787:5",
+      "table": "11787",
+      "index": 5,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSVREGInnbygger0001",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall innbyggertimer uten avbrudd i den kommunale vannforsyningen (timer)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 4747920,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "ENE-02",
+      "boundary": "Supplerer eksisterende oppgavereferanser; kapasitet og kvalitet er ikke faktisk driftstid. Innbyggertimer måler tjenestetilgjengelighet, ikke arbeidstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11787:6",
+      "table": "11787",
+      "index": 6,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSVREGInnbygger0004",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall innbyggertimer med avbrudd i den kommunale vannforsyningen, uansett årsak (timer)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "ENE-02",
+      "boundary": "Supplerer eksisterende oppgavereferanser; kapasitet og kvalitet er ikke faktisk driftstid. Innbyggertimer måler tjenestetilgjengelighet, ikke arbeidstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11787:7",
+      "table": "11787",
+      "index": 7,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSVREGInnbygger0002",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall innbyggertimer med avbrudd i den kommunale vannforsyningen, ikke-planlagt (timer)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "ENE-02",
+      "boundary": "Supplerer eksisterende oppgavereferanser; kapasitet og kvalitet er ikke faktisk driftstid. Innbyggertimer måler tjenestetilgjengelighet, ikke arbeidstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11787:8",
+      "table": "11787",
+      "index": 8,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSVREGkapasitet0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Reguleringsvolum i kommunale høydebasseng (m3)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m3",
+        "decimals": 0
+      },
+      "value": 830,
+      "status": null,
+      "taskId": "ENE-02",
+      "relatedTaskId": "ENE-02",
+      "boundary": "Supplerer eksisterende oppgavereferanser; kapasitet og kvalitet er ikke faktisk driftstid. Innbyggertimer måler tjenestetilgjengelighet, ikke arbeidstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11787:17",
+      "table": "11787",
+      "index": 17,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSVREGSikkerhet0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel kommunale vannverk som har beredskapsplan (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 80,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "ENE-02",
+      "boundary": "Supplerer eksisterende oppgavereferanser; kapasitet og kvalitet er ikke faktisk driftstid. Innbyggertimer måler tjenestetilgjengelighet, ikke arbeidstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11787:18",
+      "table": "11787",
+      "index": 18,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSVREGBeredskap0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel kommunale vannverk som har utført beredskapsøvelse siste år (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 60,
+      "status": null,
+      "taskId": "ENE-02",
+      "relatedTaskId": "ENE-02",
+      "boundary": "Supplerer eksisterende oppgavereferanser; kapasitet og kvalitet er ikke faktisk driftstid. Innbyggertimer måler tjenestetilgjengelighet, ikke arbeidstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11787:19",
+      "table": "11787",
+      "index": 19,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSVREGSikkerhet0002",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel kommunale vannverk som har oppdatert beredskapsplan siste år (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 60,
+      "status": null,
+      "taskId": "ENE-02",
+      "relatedTaskId": "ENE-02",
+      "boundary": "Supplerer eksisterende oppgavereferanser; kapasitet og kvalitet er ikke faktisk driftstid. Innbyggertimer måler tjenestetilgjengelighet, ikke arbeidstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11787:20",
+      "table": "11787",
+      "index": 20,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSVREGgjsnavbru0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Gjennomsnittlig årlig avbruddstid i den kommunale vannforsyningen (totalt) (timer)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 2
+      },
+      "value": 0,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "ENE-02",
+      "boundary": "Supplerer eksisterende oppgavereferanser; kapasitet og kvalitet er ikke faktisk driftstid. Innbyggertimer måler tjenestetilgjengelighet, ikke arbeidstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11787:21",
+      "table": "11787",
+      "index": 21,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSVREGgjsnavbru0001",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Gjennomsnittlig årlig avbruddstid i den kommunale vannforsyningen (ikke-planlagt) (timer)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "timer",
+        "decimals": 2
+      },
+      "value": 0,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "ENE-02",
+      "boundary": "Supplerer eksisterende oppgavereferanser; kapasitet og kvalitet er ikke faktisk driftstid. Innbyggertimer måler tjenestetilgjengelighet, ikke arbeidstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    }
+  ],
+  "actualWorkMinutes": null
+}
