@@ -306,7 +306,7 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    for(const [k,v] of [['source','Test'],['definition','Syntetisk utbetaling'],['componentIds','cash-a'],['baseline','1000'],['recurring','700'],['transition','80'],['investment','400']])await page.locator('#gain-nok-'+k).fill(v);
    assert.ok((await page.locator('#gain-status').textContent()).includes('Avstemt scenario'));
    assert.ok((await page.locator('#gain-results').textContent()).includes('300 kr'));
-   assert.ok((await page.locator('#gain-results').textContent()).includes('-180 kr'));
+   assert.ok((await page.locator('#gain-results').textContent()).replace(/\u2212/g,'-').includes('-180 kr'));
    await page.locator('#gain-select-S03').check();
    assert.ok((await page.locator('#gain-status').textContent()).includes('Ufullstendig'));
    assert.ok((await page.locator('#gain-overlaps').textContent()).includes('S01 / S03'));
