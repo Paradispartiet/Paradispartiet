@@ -340,6 +340,15 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.waitForFunction(()=>document.querySelector('#service-work-reference')?.textContent.replace(/\s/g,'').includes('123840timer'));
    await work.locator('input[type="number"]').first().fill('');
    await page.waitForFunction(()=>document.querySelector('#service-work-reference')?.textContent.includes('Sum scenario: ukjent'));
+   const simplification=page.locator('#simplification-register');
+   await page.waitForFunction(()=>document.querySelectorAll('#simplification-rows article').length===8);
+   assert.ok((await simplification.textContent()).includes('ingen dokumenterte gevinster'));
+   await page.locator('#simplification-filter').selectOption('S04');
+   assert.equal(await page.locator('#simplification-rows article').count(),2);
+   await page.locator('#simplification-filter').selectOption('S05');
+   assert.equal(await page.locator('#simplification-rows article').count(),6);
+   await page.locator('#simplification-filter').selectOption('all');
+   assert.equal(await page.locator('#simplification-rows article').count(),8);
    await page.locator('#measurement-register summary').click();
    await page.locator('#measure-priority').selectOption('P1');
    assert.equal(await page.locator('#measure-rows article').count(),12);
