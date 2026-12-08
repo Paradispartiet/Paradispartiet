@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "status": "readiness-review-not-approval",
+  "domains": [
+    {
+      "id": "BOL",
+      "reference": "Areal- og boligstatistikk; ikke kartlagt tildelingsklar boligmasse.",
+      "missing": "Boligbehov per husholdning, faktisk brukbar boligflate, tilgjengelighet, byggetilstand, vedlikehold og ombygging.",
+      "report": "REGJERING-ASERAL-BOLIGREGNSKAP-R02.md"
+    },
+    {
+      "id": "MAT",
+      "reference": "Råvare- og arealreferanser; levert kumelk og slakt er ikke lokal matdekning.",
+      "missing": "Avstem spiselig mat, inn-/utleveranser, lager, svinn, foredling og transport i samme systemgrense.",
+      "report": "REGJERING-ASERAL-MATREGNSKAP-R03.md"
+    },
+    {
+      "id": "HEL",
+      "reference": "Aktivitets- og tjenestereferanser; ikke fullstendig bemannings- eller behovsregnskap.",
+      "missing": "Faglig bemanning, vedtak, døgnbehov, faktisk leverte timer og regional spesialistkapasitet.",
+      "report": "REGJERING-ASERAL-OPPGAVEREGNSKAP-R051.md"
+    },
+    {
+      "id": "UTD",
+      "reference": "Elev-, barnehage- og tjenestereferanser; ikke målt undervisnings- og omsorgstid.",
+      "missing": "Barnas oppholdstid, elevbehov, fagkrav, vaktplaner og faktisk leverte timer.",
+      "report": "REGJERING-ASERAL-OPPGAVEREGNSKAP-R051.md"
+    },
+    {
+      "id": "ENE",
+      "reference": "Registrert Elhub-uttrekk for 2025; kommunalt byggenergiutdrag er foreløpig.",
+      "missing": "Avstem faktisk produksjon, import/eksport, effekt, øvrige energibærere, vann og avløp. Kontrollér år/enhet/kolonner i byggenergi.",
+      "report": "REGJERING-ASERAL-ELHUB-2025.md"
+    },
+    {
+      "id": "TRA",
+      "reference": "Transportscenarier; ingen fullstendige lokale rutemålinger.",
+      "missing": "Leverte person- og varemengder, faktisk kjøring, tomkjøring, kjøretøy, arbeid og tilgjengelighet.",
+      "report": "REGJERING-ASERAL-MATLOGISTIKK-R082.md"
+    },
+    {
+      "id": "DIG",
+      "reference": "Produkt- og digitaliseringsscenarier; ingen målt lokal gevinst.",
+      "missing": "Produktbestand, levetid, reparasjoner, IT-drift, brukerarbeid, investering og leverandøravhengighet.",
+      "report": "REGJERING-PRODUKTLEVETID-R083.md"
+    },
+    {
+      "id": "SAM",
+      "reference": "Arbeids- og økonomireferanser med uavstemte grenser; ingen dokumentert ledig kapasitet.",
+      "missing": "Avstem arbeidstid, eksisterende oppgaver, frivillig deltakelse, kompetanse og finansiering. Grunnrettigheter uavhengig av arbeid.",
+      "report": "REGJERING-ASERAL-ARBEIDSREGNSKAP-R05.md"
+    },
+    {
+      "id": "VER",
+      "reference": "Hypoteser og beredskapsscenario; uavklart oppgavedekning.",
+      "missing": "Uavhengig rettighetskontroll, klageadgang, faktisk beredskapsdekning og nasjonale/regionale leveranser.",
+      "report": "REGJERING-BEREDSKAP-R087.md"
+    }
+  ],
+  "projects": [
+    {
+      "id": "R08.1",
+      "name": "Energieffektivisering",
+      "anchor": "building-energy",
+      "level": "provisional",
+      "missing": "Foreløpig SSB-tallrad; år, enhet, kolonner og energitype ikke avstemt. Før-/ettermåling mangler.",
+      "report": "REGJERING-ASERAL-BYGGENERGI-R081.md",
+      "verifiedGain": null
+    },
+    {
+      "id": "R08.2",
+      "name": "Matlogistikk",
+      "anchor": "food-logistics",
+      "level": "reference",
+      "missing": "Råvareleveranser registrert; faktiske ruter, drivstoff og sammenlignbar leveransekvalitet mangler.",
+      "report": "REGJERING-ASERAL-MATLOGISTIKK-R082.md",
+      "verifiedGain": null
+    },
+    {
+      "id": "R08.3",
+      "name": "Produktlevetid",
+      "anchor": "product-life",
+      "level": "scenario",
+      "missing": "Ingen målt produktbestand, levetid, vedlikehold eller innkjøp i samme grense.",
+      "report": "REGJERING-PRODUKTLEVETID-R083.md",
+      "verifiedGain": null
+    },
+    {
+      "id": "R08.4",
+      "name": "Digitalt arbeidsregnskap",
+      "anchor": "digital-support",
+      "level": "scenario",
+      "missing": "Ingen målt før-/ettertidsbruk, omarbeiding eller systemkostnader.",
+      "report": "REGJERING-DIGITAL-STOTTE-R084.md",
+      "verifiedGain": null
+    },
+    {
+      "id": "R08.5",
+      "name": "Sambruk av lokaler",
+      "anchor": "shared-rooms",
+      "level": "scenario",
+      "missing": "Ingen faktisk romkalender eller verifisert nybyggreduksjon.",
+      "report": "REGJERING-SAMBRUK-LOKALER-R085.md",
+      "verifiedGain": null
+    },
+    {
+      "id": "R08.6",
+      "name": "Kompetanse og opplæring",
+      "anchor": "skill-project",
+      "level": "scenario",
+      "missing": "Ingen avstemt kvalifisert kapasitet, opplærings- og mentorinnsats.",
+      "report": "REGJERING-KOMPETANSE-R086.md",
+      "verifiedGain": null
+    },
+    {
+      "id": "R08.7",
+      "name": "Beredskap",
+      "anchor": "reserve-project",
+      "level": "scenario",
+      "missing": "Ingen avstemt lokal reserve, leveringsrate eller øvelsesresultat.",
+      "report": "REGJERING-BEREDSKAP-R087.md",
+      "verifiedGain": null
+    }
+  ],
+  "gates": [
+    {
+      "id": "G1",
+      "name": "Samme systemgrense",
+      "missing": "Avstem innbyggere, faktisk geografi, lokal/regional/nasjonal leveranse, måleperioder og prisår."
+    },
+    {
+      "id": "G2",
+      "name": "Fullstendig tjenestedekning",
+      "missing": "Utvid og avstem oppgaveregisteret, inkludert F14–F16. 49 oppgaver er ikke bevis på fullstendig samfunnsdekning."
+    },
+    {
+      "id": "G3",
+      "name": "Fysisk ressursbalanse",
+      "missing": "Avstem bolig, mat, energi, vann, materialer og transport med faktiske inn-/utstrømmer, lager og reserve."
+    },
+    {
+      "id": "G4",
+      "name": "Arbeid og kompetanse",
+      "missing": "Mål faktisk arbeid og fagkrav. Avstem tilgjengelighet og hver tidskomponent én gang."
+    },
+    {
+      "id": "G5",
+      "name": "Økonomi og overgang",
+      "missing": "Avstem eksisterende utbetalinger, inntekter, investeringer, finansiering og overgangsår; ikke dobbeltfør fysiske gevinster."
+    },
+    {
+      "id": "G6",
+      "name": "Rettigheter, kvalitet og beredskap",
+      "missing": "Dokumenter likeverdig tilgang, uavhengig kontroll, frivillighet, sikkerhet, fagansvar og samtidige reservebehov."
+    },
+    {
+      "id": "G7",
+      "name": "Uavhengig etterkontroll",
+      "missing": "Mål virkning av avgrensede piloter før skalering. Kildereferanse, scenario og egenbekreftelse er ikke bevis."
+    }
+  ]
+}
