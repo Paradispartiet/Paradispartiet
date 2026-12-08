@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {readFte,scenario} from '../paradis-service-work.mjs';
+const row=(id,value)=>({id,value,unit:{base:'årsverk'},codes:{Tid:'2025',KOKkommuneregion0000:'4224'}});
+const f={region:'4224',year:'2025',rows:[row('school.total',39.7),row('school.excludingLongAbsence',34.4),row('kindergarten.total',12),row('care.total',31)]};
+const r=readFte(f);
+assert.equal(r.length,3);
+assert.equal(scenario(r).totalScenarioHours,null);
+assert.equal(scenario(r,{school:{hoursPerFte:1600}}).rows[0].scenarioHours,63520);
+assert.equal(scenario(r,{school:{hoursPerFte:1600,excludeLongAbsence:true}}).rows[0].scenarioHours,55040);
+assert.equal(scenario(r,Object.fromEntries(r.map(x=>[x.id,{hoursPerFte:1600}]))).totalScenarioHours,132320);
+assert.equal(scenario(r).actualWorkMinutes,null);
+assert.throws(()=>scenario(r,{school:{hoursPerFte:0}}));
+assert.throws(()=>scenario(r,{care:{hoursPerFte:NaN}}));
+assert.throws(()=>scenario(r.slice(1)));
+assert.throws(()=>readFte({...f,year:'2024'}));
+assert.throws(()=>readFte({...f,rows:[...f.rows,f.rows[0]]}));
+assert.throws(()=>readFte({...f,rows:f.rows.map(x=>({...x,unit:{base:'timer'}}))}));
+console.log('R09.3: 12 kontroller bestått');
