@@ -292,6 +292,33 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'R07 overflow '+engine+' '+width);
    assert.deepEqual(errors,[]);
+   const r07Before=await page.evaluate(()=>sessionStorage.getItem('paradispartiet.omstillingslaboratorium.r07'));
+   await page.locator('a[href="paradis-gevinstlaboratorium.html"]').click();
+   await page.waitForURL('**/paradis-gevinstlaboratorium.html');
+   await page.waitForFunction(()=>document.querySelector('#gain-load').textContent.startsWith('8 samordningspakker'));
+   assert.equal(await page.locator('#gain-count').textContent(),'0 / 0 valgte pakker avstemt');
+   await page.locator('#gain-select-S01').check();
+   for(const [k,v] of [['boundary','Test'],['baselinePeriod','2029'],['comparisonPeriod','2030'],['transitionPeriod','2030'],['priceYear','2030'],['source','Syntetisk test']])await page.locator('#gain-global-'+k).fill(v);
+   for(const k of ['comparable','qualityProtected','overlapReviewed'])await page.locator('#gain-flag-'+k).check();
+   await page.locator('#gain-copy').click();
+   for(const k of ['minutes','kWh','materials']){await page.locator('#gain-state-'+k).selectOption('na');await page.locator('#gain-'+k+'-reason').fill('Ikke relevant i syntetisk test');}
+   await page.locator('#gain-state-nok').selectOption('measured');
+   for(const [k,v] of [['source','Test'],['definition','Syntetisk utbetaling'],['componentIds','cash-a'],['baseline','1000'],['recurring','700'],['transition','80'],['investment','400']])await page.locator('#gain-nok-'+k).fill(v);
+   assert.ok((await page.locator('#gain-status').textContent()).includes('Avstemt scenario'));
+   assert.ok((await page.locator('#gain-results').textContent()).includes('300 kr'));
+   assert.ok((await page.locator('#gain-results').textContent()).replace(/\u2212/g,'-').includes('-180 kr'));
+   await page.locator('#gain-select-S03').check();
+   assert.ok((await page.locator('#gain-status').textContent()).includes('Ufullstendig'));
+   assert.ok((await page.locator('#gain-overlaps').textContent()).includes('S01 / S03'));
+   await page.locator('#gain-select-S03').uncheck();
+   await page.reload();
+   await page.waitForFunction(()=>document.querySelector('#gain-load').textContent.startsWith('8 samordningspakker'));
+   assert.equal(await page.locator('#gain-nok-baseline').inputValue(),'1000');
+   assert.ok((await page.locator('#gain-status').textContent()).includes('Avstemt scenario'));
+   assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.omstillingslaboratorium.r07')),r07Before);
+   assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'gain overflow '+engine+' '+width);
+   assert.deepEqual(errors,[]);
    await page.close();console.log('PASS simulator',engine,width,height);
   }
  }finally{await browser.close();}
