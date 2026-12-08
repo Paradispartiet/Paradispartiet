@@ -45,6 +45,8 @@ jobs:
         run: node tests/paradis-housing-reference.test.mjs
       - name: Kontroller matreferansens råvare- og behovsregnskap
         run: node tests/paradis-food-reference.test.mjs
+      - name: Kontroller matlogistikk R08.2
+        run: node tests/paradis-matlogistikk.test.mjs
       - name: Kontroller energireferansens separate kapasiteter
         run: node tests/paradis-energy-reference.test.mjs
       - name: Kontroller målt Elhub-årsforbruk og månedsavstemming
