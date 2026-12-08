@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "region": "4224",
+  "year": "2025",
+  "taskId": "SAM-05",
+  "status": "measurement-plan-not-results",
+  "categories": [
+    {
+      "id": "styring",
+      "label": "Politisk og administrativ styring",
+      "scope": "Møter, vedtak, ledelse og lovpålagt rapportering",
+      "actualMinutes": null,
+      "source": null
+    },
+    {
+      "id": "rettssikkerhet",
+      "label": "Saksbehandling og rettssikkerhet",
+      "scope": "Veiledning, enkeltvedtak, klager og innsyn",
+      "actualMinutes": null,
+      "source": null
+    },
+    {
+      "id": "okonomi",
+      "label": "Økonomi og regnskap",
+      "scope": "Budsjett, regnskap, lønn, faktura og revisjon",
+      "actualMinutes": null,
+      "source": null
+    },
+    {
+      "id": "personell",
+      "label": "Personal og arbeidsmiljø",
+      "scope": "Turnus, rekruttering, fravær og HMS",
+      "actualMinutes": null,
+      "source": null
+    },
+    {
+      "id": "anskaffelser",
+      "label": "Anskaffelser og kontrakter",
+      "scope": "Bestilling, avtaler, leverandørkontroll",
+      "actualMinutes": null,
+      "source": null
+    },
+    {
+      "id": "digital",
+      "label": "IT, arkiv og informasjonssikkerhet",
+      "scope": "Brukerstøtte, systemdrift, arkiv og personvern",
+      "actualMinutes": null,
+      "source": null
+    },
+    {
+      "id": "samordning",
+      "label": "Samordning og fellestjenester",
+      "scope": "Koordinering og fellesfunksjoner; avstem mot tjenestene",
+      "actualMinutes": null,
+      "source": null
+    },
+    {
+      "id": "ovrig",
+      "label": "Øvrig eller uklassifisert arbeid",
+      "scope": "Uklassifiserte minutter vises separat",
+      "actualMinutes": null,
+      "source": null
+    }
+  ],
+  "rule": "En faktisk arbeidsperiode registreres bare én gang; klassifisering er ikke en vurdering av nødvendighet. Avstem mot samme enhets faktiske utførte minutter.",
+  "actualWorkMinutes": null
+}

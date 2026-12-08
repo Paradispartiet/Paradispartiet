@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {validateSimplifications as v} from '../paradis-simplification-register.mjs';
+const read=n=>JSON.parse(readFileSync(new URL('../docs/'+n+'.json',import.meta.url),'utf8'));
+const r=read('REGJERING-FORENKLINGSREGISTER-R096'),p=read('REGJERING-OMSTILLINGSSAMORDNING-R074'),m=read('REGJERING-MAALEREGISTER-R091');
+const check=x=>v(x,p,m),change=x=>({...r,rows:[{...r.rows[0],...x},...r.rows.slice(1)]});
+assert.equal(check(r).count,8);assert.equal(check(r).actualSavedMinutes,null);assert.equal(check(r).packages.length,2);
+for(const x of [{savedMinutes:0},{source:'uavklart'},{taskIds:['HEL-08']},{packageId:'S99'},{safeguard:''},{id:r.rows[1].id},{adminCategory:'ukjent'},{status:'approved'},{baselineMinutes:0},{taskIds:['SAM-05','SAM-05']}])assert.throws(()=>check(change(x)));
+assert.throws(()=>check({...r,actualSavedMinutes:1}));assert.throws(()=>check({...r,year:'2024'}));
+console.log('R09.6: 15 kontroller bestått');

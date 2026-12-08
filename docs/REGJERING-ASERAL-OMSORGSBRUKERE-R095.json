@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "status": "source-cell-checked-reference-not-work-measurement",
+  "region": "4224",
+  "year": "2025",
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48101711627",
+  "table": {
+    "id": "11642",
+    "url": "https://www.ssb.no/statbank/table/11642/",
+    "sha256": "cd1b0aa472c890e4b4f5165087cf057121aab918e0bb4f16950c0a9c06969628"
+  },
+  "artifact": {
+    "id": 16186192337,
+    "sha256": "fe4afb632923aaef3477623b60b0e8e366233a710ca135e4e988701b45301b21"
+  },
+  "rows": [
+    {
+      "id": "11642:0",
+      "table": "11642",
+      "index": 0,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "00U",
+        "ContentsCode": "Brukere1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Unike brukarar",
+        "ContentsCode": "Brukarar av omsorgstenester",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "personar",
+        "decimals": 0
+      },
+      "value": 98,
+      "status": null,
+      "boundary": "Brukere gjennom kalenderåret. Unike brukere er totalen; tjenestekategorier kan overlappe. Ikke arbeidstid.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "11642:1",
+      "table": "11642",
+      "index": 1,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "01",
+        "ContentsCode": "Brukere1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Praktisk hjelp: daglege gjeremål",
+        "ContentsCode": "Brukarar av omsorgstenester",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "personar",
+        "decimals": 0
+      },
+      "value": 23,
+      "status": null,
+      "boundary": "Brukere gjennom kalenderåret. Unike brukere er totalen; tjenestekategorier kan overlappe. Ikke arbeidstid.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "11642:5",
+      "table": "11642",
+      "index": 5,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "05",
+        "ContentsCode": "Brukere1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Matombringing",
+        "ContentsCode": "Brukarar av omsorgstenester",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "personar",
+        "decimals": 0
+      },
+      "value": 12,
+      "status": null,
+      "boundary": "Brukere gjennom kalenderåret. Unike brukere er totalen; tjenestekategorier kan overlappe. Ikke arbeidstid.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "11642:10",
+      "table": "11642",
+      "index": 10,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "09",
+        "ContentsCode": "Brukere1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Støttekontakt",
+        "ContentsCode": "Brukarar av omsorgstenester",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "personar",
+        "decimals": 0
+      },
+      "value": 13,
+      "status": null,
+      "boundary": "Brukere gjennom kalenderåret. Unike brukere er totalen; tjenestekategorier kan overlappe. Ikke arbeidstid.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "11642:13",
+      "table": "11642",
+      "index": 13,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "29",
+        "ContentsCode": "Brukere1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Bustad som kommunen disponerer for helse- og omsorgsføremål",
+        "ContentsCode": "Brukarar av omsorgstenester",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "personar",
+        "decimals": 0
+      },
+      "value": 13,
+      "status": null,
+      "boundary": "Brukere gjennom kalenderåret. Unike brukere er totalen; tjenestekategorier kan overlappe. Ikke arbeidstid.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "11642:15",
+      "table": "11642",
+      "index": 15,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "15",
+        "ContentsCode": "Brukere1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Helsetenester i heimen",
+        "ContentsCode": "Brukarar av omsorgstenester",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "personar",
+        "decimals": 0
+      },
+      "value": 75,
+      "status": null,
+      "boundary": "Brukere gjennom kalenderåret. Unike brukere er totalen; tjenestekategorier kan overlappe. Ikke arbeidstid.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "11642:20",
+      "table": "11642",
+      "index": 20,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "20",
+        "ContentsCode": "Brukere1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Tidsavgrensa opphald - anna",
+        "ContentsCode": "Brukarar av omsorgstenester",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "personar",
+        "decimals": 0
+      },
+      "value": 11,
+      "status": null,
+      "boundary": "Brukere gjennom kalenderåret. Unike brukere er totalen; tjenestekategorier kan overlappe. Ikke arbeidstid.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "11642:21",
+      "table": "11642",
+      "index": 21,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "21",
+        "ContentsCode": "Brukere1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Langtidsopphald i institusjon",
+        "ContentsCode": "Brukarar av omsorgstenester",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "personar",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null,
+      "boundary": "Brukere gjennom kalenderåret. Unike brukere er totalen; tjenestekategorier kan overlappe. Ikke arbeidstid.",
+      "actualWorkMinutes": null
+    },
+    {
+      "id": "11642:25",
+      "table": "11642",
+      "index": 25,
+      "codes": {
+        "Region": "4224",
+        "Alder": "Ialt",
+        "TenesteType": "06",
+        "ContentsCode": "Brukere1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Alder": "I alt",
+        "TenesteType": "Tryggleiksalarm",
+        "ContentsCode": "Brukarar av omsorgstenester",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "personar",
+        "decimals": 0
+      },
+      "value": 16,
+      "status": null,
+      "boundary": "Brukere gjennom kalenderåret. Unike brukere er totalen; tjenestekategorier kan overlappe. Ikke arbeidstid.",
+      "actualWorkMinutes": null
+    }
+  ],
+  "actualWorkMinutes": null
+}
