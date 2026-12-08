@@ -47,6 +47,8 @@ jobs:
         run: node tests/paradis-food-reference.test.mjs
       - name: Kontroller matlogistikk R08.2
         run: node tests/paradis-matlogistikk.test.mjs
+      - name: Kontroller produktlevetid R08.3
+        run: node tests/paradis-produktlevetid.test.mjs
       - name: Kontroller energireferansens separate kapasiteter
         run: node tests/paradis-energy-reference.test.mjs
       - name: Kontroller målt Elhub-årsforbruk og månedsavstemming

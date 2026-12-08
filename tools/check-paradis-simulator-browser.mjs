@@ -245,6 +245,18 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'matlogistikk overflow '+engine+' '+width);
    await page.locator('#food-logistics summary').click();
+   await page.waitForFunction(()=>document.querySelector('#prod-load').textContent.startsWith('Produktregnskap klart'));
+   await page.locator('#product-life summary').click();
+   for(const [k,v] of [['years','10'],['units','100'],['priceYear','2025'],['function','Testfunksjon'],['material','Stål'],['boundary','Test'],['source','Syntetisk']])await page.locator('#prod-'+k).fill(v);
+   for(const [side,values] of [['before',[4,1000,50,30,10,20,1000,10]],['after',[10,1800,100,30,15,18,1500,20]]])for(const [i,k] of ['life','purchaseNok','maintenanceNok','purchaseMinutes','maintenanceMinutes','operatingKWh','materialGrams','maintenanceGrams'].entries())await page.locator('#prod-'+side+'-'+k).fill(String(values[i]));
+   for(const k of ['equalService','safe','disjoint'])await page.locator('#prod-'+k).check();
+   assert.equal(await page.locator('#prod-result-purchases').textContent(),'200 enheter');
+   assert.ok((await page.locator('#prod-result-cash').textContent()).replace(/\s/g,'').includes('70000kr'));
+   await page.locator('#prod-safe').uncheck();
+   assert.equal(await page.locator('#prod-result-cash').textContent(),'Ukjent');
+   assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'produktlevetid overflow '+engine+' '+width);
+   await page.locator('#product-life summary').click();
    await page.locator('a[href="paradis-omstillingslaboratorium.html"]').click();
    await page.waitForURL('**/paradis-omstillingslaboratorium.html');
    await page.waitForFunction(()=>document.querySelector('#r07-task').options.length===49);
