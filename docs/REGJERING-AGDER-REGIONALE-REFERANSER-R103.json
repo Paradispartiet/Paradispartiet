@@ -1,0 +1,494 @@
+{
+  "version": 1,
+  "status": "partial-source-cell-checked-regional-context",
+  "region": "42",
+  "regionName": "Agder",
+  "year": "2025",
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48150287300",
+  "sourceCommit": "b9619c97b95101d897c53d083f58f85c1a9fee6b",
+  "artifact": {
+    "id": 16210682778,
+    "sha256": "d87ceda32e52ad47a419947e02b21beda361228db5d7dda248ce3551f654c3f6"
+  },
+  "tables": {
+    "14824": {
+      "title": "14824: Pasienter, behandlinger og oppholdsdøgn i somatisk spesialisthelsetjeneste, etter region, kjønn, alder, aktører innen spesialisthelsetjenesten, diagnose, statistikkvariabel og år",
+      "sha256": "aa4659dbc24d9e12670771252e4f1c7afd9d8208e88c5cf2b04870e3feeda717",
+      "url": "https://www.ssb.no/statbank/table/14824/"
+    },
+    "06670": {
+      "title": "06670: Kollektivtransport med buss, etter region, statistikkvariabel og år",
+      "sha256": "0b9e3a57b47e4d203324fc8c3a86834de5df5f2fd547b3c447b2bb8c7b2df128",
+      "url": "https://www.ssb.no/statbank/table/06670/"
+    }
+  },
+  "rows": [
+    {
+      "id": "06670:0",
+      "table": "06670",
+      "index": 0,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "VognKM",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Vognkilometer (1 000 km)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 km",
+        "decimals": 0
+      },
+      "value": 22842,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "06670:1",
+      "table": "06670",
+      "index": 1,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "VognTimer",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Vogntimer (1 000 timer)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 timer",
+        "decimals": 0
+      },
+      "value": 681,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "06670:3",
+      "table": "06670",
+      "index": 3,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "SeteKM",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Setekm (1 000 km)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 km",
+        "decimals": 0
+      },
+      "value": 788389,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "06670:4",
+      "table": "06670",
+      "index": 4,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "Plasskm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Plasskm (1 000 km)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 km",
+        "decimals": 0
+      },
+      "value": 1023806,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "06670:5",
+      "table": "06670",
+      "index": 5,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "Passasjerer",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Passasjerer (1 000)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 passasjerer",
+        "decimals": 0
+      },
+      "value": 21340,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "06670:6",
+      "table": "06670",
+      "index": 6,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "PassasjerKM",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Passasjerkm (1 000 km)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 km",
+        "decimals": 0
+      },
+      "value": 190489,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "06670:7",
+      "table": "06670",
+      "index": 7,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "Billett",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Billettinntekt (1 000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 260963,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "06670:8",
+      "table": "06670",
+      "index": 8,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "OffKjop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Offentlige kjøp (1 000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 679559,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "14824:0",
+      "table": "14824",
+      "index": 0,
+      "codes": {
+        "Region": "42",
+        "Kjonn": "0",
+        "Alder": "999A",
+        "Aktor": "_T",
+        "Diagnose": "_T",
+        "ContentsCode": "Pasient",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "Kjonn": "Begge kjønn",
+        "Alder": "Alle aldre",
+        "Aktor": "I alt",
+        "Diagnose": "I alt",
+        "ContentsCode": "Pasienter",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 160071,
+      "status": null,
+      "relatedTaskId": "HEL-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Somatisk spesialisthelsetjeneste, alle valgte totalgrupper; pasientgrupper kan overlappe. Ingen lokal allokering."
+    },
+    {
+      "id": "14824:1",
+      "table": "14824",
+      "index": 1,
+      "codes": {
+        "Region": "42",
+        "Kjonn": "0",
+        "Alder": "999A",
+        "Aktor": "_T",
+        "Diagnose": "_T",
+        "ContentsCode": "PasientPolikl",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "Kjonn": "Begge kjønn",
+        "Alder": "Alle aldre",
+        "Aktor": "I alt",
+        "Diagnose": "I alt",
+        "ContentsCode": "Pasienter i poliklinikk",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 153243,
+      "status": null,
+      "relatedTaskId": "HEL-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Somatisk spesialisthelsetjeneste, alle valgte totalgrupper; pasientgrupper kan overlappe. Ingen lokal allokering."
+    },
+    {
+      "id": "14824:2",
+      "table": "14824",
+      "index": 2,
+      "codes": {
+        "Region": "42",
+        "Kjonn": "0",
+        "Alder": "999A",
+        "Aktor": "_T",
+        "Diagnose": "_T",
+        "ContentsCode": "PasientDognBeh",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "Kjonn": "Begge kjønn",
+        "Alder": "Alle aldre",
+        "Aktor": "I alt",
+        "Diagnose": "I alt",
+        "ContentsCode": "Pasienter i døgnbehandling",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 32655,
+      "status": null,
+      "relatedTaskId": "HEL-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Somatisk spesialisthelsetjeneste, alle valgte totalgrupper; pasientgrupper kan overlappe. Ingen lokal allokering."
+    },
+    {
+      "id": "14824:3",
+      "table": "14824",
+      "index": 3,
+      "codes": {
+        "Region": "42",
+        "Kjonn": "0",
+        "Alder": "999A",
+        "Aktor": "_T",
+        "Diagnose": "_T",
+        "ContentsCode": "KontaktPolikl",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "Kjonn": "Begge kjønn",
+        "Alder": "Alle aldre",
+        "Aktor": "I alt",
+        "Diagnose": "I alt",
+        "ContentsCode": "Kontakter i polklinikk",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 579576,
+      "status": null,
+      "relatedTaskId": "HEL-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Somatisk spesialisthelsetjeneste, alle valgte totalgrupper; pasientgrupper kan overlappe. Ingen lokal allokering."
+    },
+    {
+      "id": "14824:4",
+      "table": "14824",
+      "index": 4,
+      "codes": {
+        "Region": "42",
+        "Kjonn": "0",
+        "Alder": "999A",
+        "Aktor": "_T",
+        "Diagnose": "_T",
+        "ContentsCode": "DagBehandl",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "Kjonn": "Begge kjønn",
+        "Alder": "Alle aldre",
+        "Aktor": "I alt",
+        "Diagnose": "I alt",
+        "ContentsCode": "Dagbehandlinger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 40380,
+      "status": null,
+      "relatedTaskId": "HEL-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Somatisk spesialisthelsetjeneste, alle valgte totalgrupper; pasientgrupper kan overlappe. Ingen lokal allokering."
+    },
+    {
+      "id": "14824:5",
+      "table": "14824",
+      "index": 5,
+      "codes": {
+        "Region": "42",
+        "Kjonn": "0",
+        "Alder": "999A",
+        "Aktor": "_T",
+        "Diagnose": "_T",
+        "ContentsCode": "DognOpphold",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "Kjonn": "Begge kjønn",
+        "Alder": "Alle aldre",
+        "Aktor": "I alt",
+        "Diagnose": "I alt",
+        "ContentsCode": "Døgnopphold",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 48468,
+      "status": null,
+      "relatedTaskId": "HEL-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Somatisk spesialisthelsetjeneste, alle valgte totalgrupper; pasientgrupper kan overlappe. Ingen lokal allokering."
+    },
+    {
+      "id": "14824:6",
+      "table": "14824",
+      "index": 6,
+      "codes": {
+        "Region": "42",
+        "Kjonn": "0",
+        "Alder": "999A",
+        "Aktor": "_T",
+        "Diagnose": "_T",
+        "ContentsCode": "OppholdDogn",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "Kjonn": "Begge kjønn",
+        "Alder": "Alle aldre",
+        "Aktor": "I alt",
+        "Diagnose": "I alt",
+        "ContentsCode": "Oppholdsdøgn",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 181812,
+      "status": null,
+      "relatedTaskId": "HEL-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Somatisk spesialisthelsetjeneste, alle valgte totalgrupper; pasientgrupper kan overlappe. Ingen lokal allokering."
+    }
+  ],
+  "missingTables": [
+    "12274",
+    "11900"
+  ],
+  "actualWorkMinutes": null,
+  "localShare": null
+}

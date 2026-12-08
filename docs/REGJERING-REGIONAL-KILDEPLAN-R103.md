@@ -8,3 +8,7 @@ Agder (42), kalenderåret 2025. Fire tabeller, tre samfunnsoppgaver. Fylkesrefer
 - HEL-02: [14824 – Pasienter, behandlinger og oppholdsdøgn i somatisk spesialisthelsetjeneste](https://www.ssb.no/statbank/table/14824/). Bostedsfylke, pasienter og behandlinger er ikke samme størrelse. Diagnosegrupper og aktører kan overlappe.
 
 Importer identifiserer fylket ved både kode og etikett, velger 2025 og eventuelle entydige totalgrupper. Metadata, spørring, alle valgte cellekoder, enheter og kontrollsummer bevares. Fylkesverdier må ikke merkes som kommunale. Mangler eller for store uttrekk feiler eksplisitt. Tallene må fagkontrolleres og geografisk avstemmes før de kan brukes. Ingen personopplysninger, ingen individuelle poster.
+
+## Første import og korrigering
+
+[Kjøring 48150287300](https://github.com/Paradispartiet/Paradispartiet/actions/runs/48150287300): 06670 og 14824 bestod, 12274 og 11900 avvist på fylkesidentifikasjon. SSBs [11900](https://www.ssb.no/en/statbank/table/11900) viser faktisk kode 4200 Agder fylkeskommune. Importen tillater nå denne koden bare i KOKfylkesregion0000 med samsvarende etikett, med original kode bevart; fylkeskommune og geografisk fylke er ulike regnskapsgrenser. Ny import må bekrefte begge utdanningstabeller. Ingen geografisk substitusjon.

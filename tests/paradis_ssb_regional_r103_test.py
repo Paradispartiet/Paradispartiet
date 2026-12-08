@@ -25,6 +25,15 @@ class RegionalTest(unittest.TestCase):
         self.meta["variables"][0]["valueTexts"][0] = "Annet fylke"
         with self.assertRaises(ValueError): query_agder(self.meta)
 
+    def test_county_authority_code(self):
+        self.meta["variables"][0] = var("KOKfylkesregion0000", ["4200", "4224"], ["Agder fylkeskommune", "Åseral"])
+        q = {v["code"]:v["selection"]["values"] for v in query_agder(self.meta)["query"]}
+        self.assertEqual(q["KOKfylkesregion0000"], ["4200"])
+
+    def test_no_authority_code_in_other_dimension(self):
+        self.meta["variables"][0] = var("Bosted", ["4200"], ["Agder fylkeskommune"])
+        with self.assertRaises(ValueError): query_agder(self.meta)
+
     def test_year(self):
         self.meta["variables"][-1] = var("Tid", ["2024"], ["2024"])
         with self.assertRaises(ValueError): query_agder(self.meta)

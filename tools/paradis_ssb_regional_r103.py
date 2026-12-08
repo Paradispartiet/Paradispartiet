@@ -19,15 +19,17 @@ def query_agder(meta):
         vals, labels = v["values"], v["valueTexts"]
         if not vals or len(vals) != len(set(vals)) or len(vals) != len(labels):
             raise ValueError("Invalid metadata categories")
-        if REGION in vals and labels[vals.index(REGION)].strip().casefold() in {"agder", "agder (2020-)", "agder (2020–)"}:
-            candidates.append(v["code"])
+        for code, label in zip(vals, labels):
+            name = label.strip().casefold()
+            if (code == "42" and name in {"agder", "agder (2020-)", "agder (2020–)"}) or (code == "4200" and v["code"] == "KOKfylkesregion0000" and name in {"agder fylkeskommune", "agder", "4200 agder fylkeskommune"}):
+                candidates.append((v["code"], code))
     if len(candidates) != 1:
         raise ValueError("Agder not uniquely identified: " + ", ".join(codes))
     selected = {}
     for v in variables:
         k, vals, labels = v["code"], v["values"], v["valueTexts"]
-        if k == candidates[0]:
-            selected[k] = [REGION]
+        if k == candidates[0][0]:
+            selected[k] = [candidates[0][1]]
         elif k == "Tid":
             if YEAR not in vals:
                 raise ValueError("Requested year unavailable")
