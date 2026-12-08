@@ -7,3 +7,7 @@ R09.4: kobler tildelte timer for helsetjenester i hjemmet til HEL-03; praktisk b
 Arbeidsregnskapets eksisterende, beholdte, frigjorte, nye og overgangstimer kommer fra R05.1 og holdes ukjente når kilder mangler. Ingen summasjon før eksisterende avstemmingsmotor `reconcileTasks` har fullstendig grunnlag, separate tjeneste-/krediterte minutter, avstemt periode, grense, komponent-ID-er og kostnader. Årsverk, aktivitet, bruker- og oppholdstall er ikke arbeidstid. Dekningstall er ikke gjennomførbarhetsscore. Grunnrettigheter uavhengig av arbeid.
 
 Dekningsoversikten vises i samfunnslaboratoriet med filtre for samfunnsområde og manglende referanser. Neste: mål faktisk utført arbeid. Ingen nye faktiske målinger eller antatte gevinster.
+
+## R10.1 – utvidet dekning
+
+118 kildeceller totalt (70 + 48), 19 av 49 oppgaver med referanser, 30 uten. Fem nye oppgavekoblinger med 20 direkte kildeceller og 28 kontekstceller. R10.1s referanser vises med kildelenker, enheter og avgrensning. Ingen endring i målte arbeidstimer. Se [kildeplan og import](REGJERING-EMPIRISK-KILDEPLAN-R101.md).

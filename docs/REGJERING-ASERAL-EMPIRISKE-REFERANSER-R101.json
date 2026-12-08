@@ -1,0 +1,1301 @@
+{
+  "version": 1,
+  "status": "source-cell-checked-reference-not-work-measurement",
+  "region": "4224",
+  "year": "2025",
+  "sourceCommit": "78220ae24e2639018f6b0e43d67e4930e36afb0b",
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48131555895",
+  "artifact": {
+    "id": 16200176637,
+    "sha256": "dcd295e1bd9874708b6879847c6c36811b792daddccd2470e6fd42ff1961b0fa"
+  },
+  "tables": {
+    "11758": {
+      "title": "11758: Aktivitet i folkebibliotek, etter region, statistikkvariabel og år",
+      "sha256": "efc76bbfd55a0d9e907b0307a740db0aafaf66c567ecd32930f0772e03c54ba2",
+      "url": "https://www.ssb.no/statbank/table/11758/"
+    },
+    "11814": {
+      "title": "11814: Kommunale veier, utvalgte kjennetegn , etter region, statistikkvariabel og år",
+      "sha256": "e5ca93de49981ebd6bf1baf5bae203f12c47c1cc91f2d774053f5407b578f0b6",
+      "url": "https://www.ssb.no/statbank/table/11814/"
+    },
+    "11816": {
+      "title": "11816: Utvalgte nøkkeltall for samferdsel , etter region, statistikkvariabel og år",
+      "sha256": "bc1ea55568b301e3e6ac8db0654a1a300efa793270472ef4f1fc0f20760005d6",
+      "url": "https://www.ssb.no/statbank/table/11816/"
+    },
+    "12005": {
+      "title": "12005: Fastlegelister og fastlegekonsultasjoner, etter region, statistikkvariabel og år",
+      "sha256": "f850d138e9ac832c2590411cb3daa0291e2db53b3b7aa2c851d53c9515b7f49a",
+      "url": "https://www.ssb.no/statbank/table/12005/"
+    },
+    "12058": {
+      "title": "12058: Brann- og ulykkesvern - grunnlagstall og nøkkeltall, etter region, statistikkvariabel og år",
+      "sha256": "f2443b9ce3be183cc70a981bf40e0699417c0ded6e5305fb5c0e4b740c64bd43",
+      "url": "https://www.ssb.no/statbank/table/12058/"
+    },
+    "12241": {
+      "title": "12241: Hushaldsavfall og renovasjon, etter region, statistikkvariabel og år",
+      "sha256": "194bf5a392288c1b8dabca5c47b99418ace8207d383d8f26237ef9b2cd139c72",
+      "url": "https://www.ssb.no/statbank/table/12241/"
+    }
+  },
+  "importSummary": {
+    "tables": 6,
+    "cells": 89,
+    "numericCells": 87,
+    "missingCells": 2
+  },
+  "rows": [
+    {
+      "id": "12005:0",
+      "table": "12005",
+      "index": 0,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSantallavtaler0001",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall fastlegeavtaler (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null,
+      "taskId": "HEL-01",
+      "relatedTaskId": "HEL-01",
+      "boundary": "Kontakter, konsultasjoner og kapasitet; avstem bosted mot tjenestested og ikke konverter til minutter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12005:1",
+      "table": "12005",
+      "index": 1,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSantallpasient0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall pasienter på fastlegeliste med lege (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1019,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "HEL-01",
+      "boundary": "Kontakter, konsultasjoner og kapasitet; avstem bosted mot tjenestested og ikke konverter til minutter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12005:6",
+      "table": "12005",
+      "index": 6,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSgjsnlisteleng0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Gjennomsnittlig listelengde (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 510,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "HEL-01",
+      "boundary": "Kontakter, konsultasjoner og kapasitet; avstem bosted mot tjenestested og ikke konverter til minutter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12005:10",
+      "table": "12005",
+      "index": 10,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSkapasitet0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Kapasitet hos fastlegene (iht. liste) (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1150,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "HEL-01",
+      "boundary": "Kontakter, konsultasjoner og kapasitet; avstem bosted mot tjenestested og ikke konverter til minutter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12005:12",
+      "table": "12005",
+      "index": 12,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSreservekapasi0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Reservekapasitet fastlege (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 113,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "HEL-01",
+      "boundary": "Kontakter, konsultasjoner og kapasitet; avstem bosted mot tjenestested og ikke konverter til minutter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12005:13",
+      "table": "12005",
+      "index": 13,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSkonsultpasien0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall fastlegekonsultasjoner i pasientens bostedskommune  (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2142,
+      "status": null,
+      "taskId": "HEL-01",
+      "relatedTaskId": "HEL-01",
+      "boundary": "Kontakter, konsultasjoner og kapasitet; avstem bosted mot tjenestested og ikke konverter til minutter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12005:14",
+      "table": "12005",
+      "index": 14,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSkonsultlegeko0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall fastlegekonsultasjoner i legens praksiskommune (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2560,
+      "status": null,
+      "taskId": "HEL-01",
+      "relatedTaskId": "HEL-01",
+      "boundary": "Kontakter, konsultasjoner og kapasitet; avstem bosted mot tjenestested og ikke konverter til minutter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12058:0",
+      "table": "12058",
+      "index": 0,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSboligbranner0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall boligbranner (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "VER-03",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12058:2",
+      "table": "12058",
+      "index": 2,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbygningsbrann0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall bygningsbranner (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "VER-03",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12058:6",
+      "table": "12058",
+      "index": 6,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSutrykningerto0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall utrykninger  (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 16,
+      "status": null,
+      "taskId": "VER-03",
+      "relatedTaskId": "VER-03",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12058:8",
+      "table": "12058",
+      "index": 8,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSpiper0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall piper  (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3133,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "VER-03",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12058:10",
+      "table": "12058",
+      "index": 10,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSpiperfeiet0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall piper feiet  (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 268,
+      "status": null,
+      "taskId": "VER-03",
+      "relatedTaskId": "VER-03",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12058:12",
+      "table": "12058",
+      "index": 12,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSaarsverkialtp0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Årsverk i brann- og ulykkesvern per 1000 innbyggere (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 2
+      },
+      "value": 0.74,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "VER-03",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12058:13",
+      "table": "12058",
+      "index": 13,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSaarsv338fp1000000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Årsverk til forebygging, funksjon 338, per 1000 innbyggere (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 2
+      },
+      "value": 0.26,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "VER-03",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12058:15",
+      "table": "12058",
+      "index": 15,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSaarsv339bp1000000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Årsverk til beredskap, funksjon 339, per 1000 innbyggere (årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "årsverk",
+        "decimals": 2
+      },
+      "value": 0.48,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "VER-03",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12058:17",
+      "table": "12058",
+      "index": 17,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOStilsynaobjekt0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall A-objekt med tilsyn i løpet av året (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null,
+      "taskId": "VER-03",
+      "relatedTaskId": "VER-03",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12058:19",
+      "table": "12058",
+      "index": 19,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSBDUtot0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Brutto driftsutgifter til funksjon 338, 339, konsern (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 3618,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "VER-03",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12058:20",
+      "table": "12058",
+      "index": 20,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSBDU3380000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Brutto driftsutgifter til funksjon 338, forebygging, konsern (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 1449,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "VER-03",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12058:21",
+      "table": "12058",
+      "index": 21,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSBDU3390000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Brutto driftsutgifter til funksjon 339, beredskap, konsern (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 2169,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "VER-03",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12058:27",
+      "table": "12058",
+      "index": 27,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSNDUtot0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Netto driftsutgifter til funksjon 338, 339, konsern (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 1975,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "VER-03",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12058:28",
+      "table": "12058",
+      "index": 28,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSNDU3380000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Netto driftsutgifter til funksjon 338, forebygging, konsern (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 92,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "VER-03",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12058:29",
+      "table": "12058",
+      "index": 29,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSNDU3390000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Netto driftsutgifter til funksjon 339, beredskap, konsern (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 1883,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "VER-03",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12241:0",
+      "table": "12241",
+      "index": 0,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOShushavfaarsin0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Husholdningsavfall per årsinnbygger (kg)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 1
+      },
+      "value": 314.9,
+      "status": null,
+      "taskId": "ENE-03",
+      "relatedTaskId": "ENE-03",
+      "boundary": "Avfallsmengde og gjenvinning; avstem husholdningsavfall mot andre materialstrømmer og hytteabonnenter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12241:2",
+      "table": "12241",
+      "index": 2,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOShushavfbilaar0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Husholdningsavfall inkl vrakede biler per årsinnbygger (kg)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 1
+      },
+      "value": 333.5,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "ENE-03",
+      "boundary": "Avfallsmengde og gjenvinning; avstem husholdningsavfall mot andre materialstrømmer og hytteabonnenter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12241:4",
+      "table": "12241",
+      "index": 4,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSlevmatgjbioaa0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Levert til materialgjenvinning inkl. biologisk behandling per årsinnbygger (kg)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 1
+      },
+      "value": 140,
+      "status": null,
+      "taskId": "ENE-03",
+      "relatedTaskId": "ENE-03",
+      "boundary": "Avfallsmengde og gjenvinning; avstem husholdningsavfall mot andre materialstrømmer og hytteabonnenter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12241:8",
+      "table": "12241",
+      "index": 8,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSandelmatgjbio0001",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel levert til gjenvinning inkl. biologisk behandling og energiutnyttelse (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 85.3,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "ENE-03",
+      "boundary": "Avfallsmengde og gjenvinning; avstem husholdningsavfall mot andre materialstrømmer og hytteabonnenter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12241:9",
+      "table": "12241",
+      "index": 9,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSandelmatgjbio0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel levert til materialgjenvinning inkl. biologisk behandling (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 44.5,
+      "status": null,
+      "taskId": "ENE-03",
+      "relatedTaskId": "ENE-03",
+      "boundary": "Avfallsmengde og gjenvinning; avstem husholdningsavfall mot andre materialstrømmer og hytteabonnenter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12241:10",
+      "table": "12241",
+      "index": 10,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSandelforbrenn0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel levert til forbrenning (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 52.4,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "ENE-03",
+      "boundary": "Avfallsmengde og gjenvinning; avstem husholdningsavfall mot andre materialstrømmer og hytteabonnenter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12241:11",
+      "table": "12241",
+      "index": 11,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSandeldeponi0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel levert til deponi (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 3,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "ENE-03",
+      "boundary": "Avfallsmengde og gjenvinning; avstem husholdningsavfall mot andre materialstrømmer og hytteabonnenter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12241:12",
+      "table": "12241",
+      "index": 12,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSANTHENTMAT0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Hentingar av matavfall i løpet av eit år (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 25,
+      "status": null,
+      "taskId": "ENE-03",
+      "relatedTaskId": "ENE-03",
+      "boundary": "Avfallsmengde og gjenvinning; avstem husholdningsavfall mot andre materialstrømmer og hytteabonnenter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12241:13",
+      "table": "12241",
+      "index": 13,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSANTDAGERBRING0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Dagar per år med utvida opningstid på attvinningsstasjon (dager)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dager",
+        "decimals": 0
+      },
+      "value": 100,
+      "status": null,
+      "taskId": "ENE-03",
+      "relatedTaskId": "ENE-03",
+      "boundary": "Avfallsmengde og gjenvinning; avstem husholdningsavfall mot andre materialstrømmer og hytteabonnenter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12241:15",
+      "table": "12241",
+      "index": 15,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSandelbringeor0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel bringeordning levert til materialgjenvinning inkl. biologisk behandling (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 60,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "ENE-03",
+      "boundary": "Avfallsmengde og gjenvinning; avstem husholdningsavfall mot andre materialstrømmer og hytteabonnenter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "12241:16",
+      "table": "12241",
+      "index": 16,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSandelhenteord0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel henteordning levert til materialgjenvinning inkl. biologisk behandling (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 31.4,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "ENE-03",
+      "boundary": "Avfallsmengde og gjenvinning; avstem husholdningsavfall mot andre materialstrømmer og hytteabonnenter.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11758:0",
+      "table": "11758",
+      "index": 0,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbesoktotalt0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Fysiske besøk i folkebibliotek (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7350,
+      "status": null,
+      "taskId": "UTD-05",
+      "relatedTaskId": "UTD-05",
+      "boundary": "Besøk, arrangement og andre aktivitetsindikatorer; ikke utførte personal- eller åpningstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11758:1",
+      "table": "11758",
+      "index": 1,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSallearrang0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Alle typer arrangement (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 48,
+      "status": null,
+      "taskId": "UTD-05",
+      "relatedTaskId": "UTD-05",
+      "boundary": "Besøk, arrangement og andre aktivitetsindikatorer; ikke utførte personal- eller åpningstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11758:2",
+      "table": "11758",
+      "index": 2,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSdeltakerealle0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Deltakere på alle arrangementer (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 987,
+      "status": null,
+      "taskId": "UTD-05",
+      "relatedTaskId": "UTD-05",
+      "boundary": "Besøk, arrangement og andre aktivitetsindikatorer; ikke utførte personal- eller åpningstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11758:3",
+      "table": "11758",
+      "index": 3,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSantallbibliot0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Antall folkebibliotek (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null,
+      "taskId": "UTD-05",
+      "relatedTaskId": "UTD-05",
+      "boundary": "Besøk, arrangement og andre aktivitetsindikatorer; ikke utførte personal- eller åpningstimer.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11814:0",
+      "table": "11814",
+      "index": 0,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbtodrutglysko0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Brutto driftsutgifter til gatebelysning langs kommunale veier og gater (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 209,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "TRA-04",
+      "boundary": "Kommunale veier; ikke fylkes- eller riksveier, og ikke automatisk driftstid.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11814:1",
+      "table": "11814",
+      "index": 1,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSkmkommunevei0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Kommunal vei (km)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "km",
+        "decimals": 0
+      },
+      "value": 25,
+      "status": null,
+      "taskId": "TRA-04",
+      "relatedTaskId": "TRA-04",
+      "boundary": "Kommunale veier; ikke fylkes- eller riksveier, og ikke automatisk driftstid.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11814:2",
+      "table": "11814",
+      "index": 2,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSkmkvveibelysn0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Kommunale veier og gater med belysning (km)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "km",
+        "decimals": 0
+      },
+      "value": 10,
+      "status": null,
+      "taskId": "TRA-04",
+      "relatedTaskId": "TRA-04",
+      "boundary": "Kommunale veier; ikke fylkes- eller riksveier, og ikke automatisk driftstid.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11814:3",
+      "table": "11814",
+      "index": 3,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSkmsyklende0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Lengde  tilrettelagt for syklende som kommunen har ansvaret for (km)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "km",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null,
+      "taskId": "TRA-04",
+      "relatedTaskId": "TRA-04",
+      "boundary": "Kommunale veier; ikke fylkes- eller riksveier, og ikke automatisk driftstid.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11814:4",
+      "table": "11814",
+      "index": 4,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSkmufastdekke0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Lengden av det kommunale veinettet uten fast dekke (km)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "km",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null,
+      "taskId": "TRA-04",
+      "relatedTaskId": "TRA-04",
+      "boundary": "Kommunale veier; ikke fylkes- eller riksveier, og ikke automatisk driftstid.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11816:0",
+      "table": "11816",
+      "index": 0,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSandelgsavalle0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel km tilrettelagt for syklende som kommunen har ansvaret for av alle kommunale veier (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 4,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "TRA-04",
+      "boundary": "Forholdstall og kostnader er ikke arbeidstimer; hold nevner og enhet separat.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11816:1",
+      "table": "11816",
+      "index": 1,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSandelkvmedlys0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Andel kommunale veier og gater med belysning av alle kommunale veier og gater (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 40,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "TRA-04",
+      "boundary": "Forholdstall og kostnader er ikke arbeidstimer; hold nevner og enhet separat.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11816:2",
+      "table": "11816",
+      "index": 2,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSandelntodrutg0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Utgifter til vedlikehold av kommunale veier og gater av totale netto driftsutgifter til kommunale veier og gater (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 49.7,
+      "status": null,
+      "taskId": "TRA-04",
+      "relatedTaskId": "TRA-04",
+      "boundary": "Forholdstall og kostnader er ikke arbeidstimer; hold nevner og enhet separat.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11816:5",
+      "table": "11816",
+      "index": 5,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSbtodrutgavskr0001",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Brutto driftsutgifter til kommunale veier og gater ekskl. avskrivninger per km (kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kr",
+        "decimals": 0
+      },
+      "value": 260560,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "TRA-04",
+      "boundary": "Forholdstall og kostnader er ikke arbeidstimer; hold nevner og enhet separat.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11816:9",
+      "table": "11816",
+      "index": 9,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSntodrutgveiin0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Netto driftsutgifter til kommunale veier og gater per innbygger (kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kr",
+        "decimals": 0
+      },
+      "value": 7408,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "TRA-04",
+      "boundary": "Forholdstall og kostnader er ikke arbeidstimer; hold nevner og enhet separat.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    },
+    {
+      "id": "11816:10",
+      "table": "11816",
+      "index": 10,
+      "codes": {
+        "KOKkommuneregion0000": "4224",
+        "ContentsCode": "KOSntodrutgveikm0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKkommuneregion0000": "Åseral",
+        "ContentsCode": "Netto driftsutgifter til kommunale veier og gater per km (kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kr",
+        "decimals": 0
+      },
+      "value": 267880,
+      "status": null,
+      "taskId": null,
+      "relatedTaskId": "TRA-04",
+      "boundary": "Forholdstall og kostnader er ikke arbeidstimer; hold nevner og enhet separat.",
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null
+    }
+  ],
+  "actualWorkMinutes": null
+}
