@@ -1,6 +1,6 @@
 # R09.2 – offentlig tjenestestatistikk for Åseral
 
-Status: 8 av 8 tabeller teknisk validert i [CI-kjøring 48047949554](https://github.com/Paradispartiet/Paradispartiet/actions/runs/48047949554), 12/12 tester bestått. Ingen enkeltverdier faglig godkjent ennå. SSBs tabelloversikter kontrollert 8. desember 2026. Åseral 4224, referanseår 2025. Skoleår og kalenderår må avstemmes ved tolkning.
+Status: 8 av 8 tabeller teknisk validert i [CI-kjøring 48047949554](https://github.com/Paradispartiet/Paradispartiet/actions/runs/48047949554), 12/12 tester bestått. 28 utvalgte enkeltceller er nå kontrollert mot den nye CI-loggen; definisjons- og periodekontroll gjenstår. SSBs tabelloversikter kontrollert 8. desember 2026. Åseral 4224, referanseår 2025. Skoleår og kalenderår må avstemmes ved tolkning.
 
 | Tabell | Målegrunnlag |
 |---|---|
@@ -34,3 +34,7 @@ Etter vellykket uttrekk må variabelkoder, enheter, kildefotnoter, målegrense o
 | Sum | 799 | 382 | 417 |
 
 [Råartefakt](https://github.com/Paradispartiet/Paradispartiet/actions/runs/48047949554/artifacts/16162057725), ZIP SHA256 a8d54d8bbe663057e1226db64e100325188c4d24fa8fa8ae5703e71aa794d398. Artefakt utløper 2027-01-07. Celler er ikke unike samfunnsmålinger; kategorier overlapper. Ny celleeksport bevarer kode, etikett, enhet, verdi og status per rad; numeriske celler skrives også i CI-logg for faglig gjennomgang. Ingen konvertering til faktisk arbeidstid.
+
+## Første varige referanseregister
+
+[28 utvalgte kildeceller](REGJERING-ASERAL-TJENESTEREFERANSER-R092.json) fra [kjøring 48048527071](https://github.com/Paradispartiet/Paradispartiet/actions/runs/48048527071), 15/15 tester og 8/8 tabeller bestått. Hver rad har original indeks, kode, etikett, enhet, verdi, status og regnskapsgrense, tabellens rådata-SHA256 og kobling til måleplan der det er forsvarlig. Ingen endring i måleregisterets faktiske arbeidstid eller gjennomførbarhetsstatus. Utvalg av referanser er ikke en fullstendig faglig avstemming. Omsorgstotalen er ikke fordelt mellom hjemmetjenester og institusjoner. Artefakten utløper; de utvalgte cellene ligger varig i registeret.
