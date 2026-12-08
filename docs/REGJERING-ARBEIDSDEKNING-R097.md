@@ -11,3 +11,7 @@ Dekningsoversikten vises i samfunnslaboratoriet med filtre for samfunnsområde o
 ## R10.1 – utvidet dekning
 
 118 kildeceller totalt (70 + 48), 19 av 49 oppgaver med referanser, 30 uten. Fem nye oppgavekoblinger med 20 direkte kildeceller og 28 kontekstceller. R10.1s referanser vises med kildelenker, enheter og avgrensning. Ingen endring i målte arbeidstimer. Se [kildeplan og import](REGJERING-EMPIRISK-KILDEPLAN-R101.md).
+
+## R10.2 – bygg, plan, kultur, sosialtjenester og vann
+
+172 kildeceller totalt (118 + 54), 23 av 49 oppgaver med referanser og 26 uten. 19 direkte R10.2-celler knyttes til BOL-03, BOL-04, UTD-06, SAM-01 og allerede referansedekket ENE-02; 35 er kontekst. Kostnadsarter, funksjoner og eieform synliggjøres der kildetabellen bruker disse dimensjonene. Ingen summering på tvers av kostnadsarter eller utledning av arbeidstid. Se [kildeplan R10.2](REGJERING-EMPIRISK-KILDEPLAN-R102.md).
