@@ -1,6 +1,7 @@
 """Fetch bounded public municipal aggregates from SSB. No conversion to actual work hours."""
 import argparse
 import hashlib
+import itertools
 import json
 import math
 from datetime import datetime, timezone
@@ -78,6 +79,32 @@ def validate(dataset, query):
         raise ValueError("Non-numeric cell")
     return {"cells": cells, "numericCells": sum(v is not None for v in vals), "missingCells": cells - sum(v is not None for v in vals), "dimensions": ids}
 
+def cell_records(dataset, query):
+    """Keep category codes, labels, units and original missing-value status per cell."""
+    validate(dataset, query)
+    ids = dataset["id"]
+    cats = {code: dataset["dimension"][code]["category"] for code in ids}
+    orders = []
+    for code in ids:
+        ix = cats[code]["index"]
+        if isinstance(ix, dict) and sorted(ix.values()) != list(range(len(ix))):
+            raise ValueError("Invalid category positions: " + code)
+        orders.append(sorted(ix, key=ix.get) if isinstance(ix, dict) else ix)
+    values, statuses = dataset["value"], dataset.get("status", {})
+    def at(source, i):
+        if isinstance(source, list):
+            return source[i] if i < len(source) else None
+        if isinstance(source, dict):
+            return source.get(str(i))
+        return source if isinstance(source, str) else None
+    for i, coordinates in enumerate(itertools.product(*orders)):
+        dimensions = dict(zip(ids, coordinates))
+        measure = dimensions["ContentsCode"]
+        yield {"index": i, "codes": dimensions,
+               "labels": {code: cats[code]["label"][key] for code, key in dimensions.items()},
+               "unit": cats["ContentsCode"].get("unit", {}).get(measure),
+               "value": at(values, i), "status": at(statuses, i)}
+
 def sha(raw):
     return hashlib.sha256(raw).hexdigest()
 
@@ -95,15 +122,22 @@ def run(out):
             (out / (table + "-query.json")).write_bytes(raw_query)
             raw_data = fetch(url, raw_query)
             (out / (table + "-data-unvalidated.json")).write_bytes(raw_data)
-            stats = validate(json.loads(raw_data), query)
+            dataset = json.loads(raw_data)
+            stats = validate(dataset, query)
+            records = list(cell_records(dataset, query))
+            raw_cells = json.dumps(records, ensure_ascii=False, indent=2).encode("utf-8")
             (out / (table + "-data-unvalidated.json")).unlink()
             artifacts = {}
-            for kind, raw in (("metadata", raw_meta), ("query", raw_query), ("data", raw_data)):
+            for kind, raw in (("metadata", raw_meta), ("query", raw_query), ("data", raw_data), ("cells", raw_cells)):
                 filename = table + "-" + kind + ".json"
                 (out / filename).write_bytes(raw)
                 artifacts[kind] = {"file": filename, "sha256": sha(raw)}
             manifest["tables"].append({"table": table, "url": url, "title": meta["title"], **stats, "artifacts": artifacts})
             print(table, stats, flush=True)
+            print("TABLE", table, meta["title"], "DATA_SHA256", sha(raw_data), flush=True)
+            for record in records:
+                if record["value"] is not None:
+                    print("CELL", table, json.dumps(record, ensure_ascii=False, separators=(",", ":")), flush=True)
         except Exception as exc:
             manifest["errors"].append({"table": table, "error": str(exc)})
             print(table, "ERROR", str(exc), flush=True)
