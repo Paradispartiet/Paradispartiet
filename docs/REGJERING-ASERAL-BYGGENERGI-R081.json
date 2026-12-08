@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "municipality": "4224",
+  "name": "Åseral",
+  "year": 2025,
+  "status": "reported-table-excerpt",
+  "scope": "Kommunale formålsbygg; seks funksjoner i SSB 13231. Energitypeutvalg må kontrolleres i direkte uttrekk.",
+  "source": "https://www.ssb.no/statbank/table/13231/",
+  "sourceChecked": "2026-12-08",
+  "directApiVerified": false,
+  "totalMWh": 1728,
+  "rows": [
+    {
+      "code": "institution",
+      "label": "Institusjonslokaler",
+      "mwh": 498
+    },
+    {
+      "code": "culture",
+      "label": "Kulturbygg",
+      "mwh": 334
+    },
+    {
+      "code": "school",
+      "label": "Skolelokaler",
+      "mwh": 311
+    },
+    {
+      "code": "administration",
+      "label": "Administrasjonslokaler",
+      "mwh": 265
+    },
+    {
+      "code": "sports",
+      "label": "Idrettsbygg",
+      "mwh": 225
+    },
+    {
+      "code": "kindergarten",
+      "label": "Barnehagelokaler",
+      "mwh": 95
+    }
+  ],
+  "intensity": {
+    "kWhPerM2": 114,
+    "source": "Norgestat, sekundærkilde",
+    "verified": false
+  },
+  "verifiedSavings": null,
+  "actualAfter": null,
+  "investment": null,
+  "workMinutes": null
+}

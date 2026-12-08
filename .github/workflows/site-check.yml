@@ -47,6 +47,8 @@ jobs:
         run: node tests/paradis-food-reference.test.mjs
       - name: Kontroller energireferansens separate kapasiteter
         run: node tests/paradis-energy-reference.test.mjs
+      - name: Kontroller byggenergi R08.1
+        run: node tests/paradis-byggenergi.test.mjs
       - name: Kontroller målt Elhub-årsforbruk og månedsavstemming
         run: node tests/paradis-elhub-reference.test.mjs
       - name: Kontroller arbeids- og økonomireferansenes avgrensning
