@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "status": "hypotheses-not-gains",
+  "region": "4224",
+  "year": "2025",
+  "gainRegister": "REGJERING-OMSTILLINGSSAMORDNING-R074.json",
+  "rows": [
+    {
+      "id": "F01",
+      "name": "Gjenbruk av registrerte opplysninger",
+      "packageId": "S05",
+      "taskIds": [
+        "SAM-05",
+        "HEL-07"
+      ],
+      "adminCategory": "digital",
+      "hypothesis": "Registrer én gang, gjenbruk bare ved lovlig formål.",
+      "measurement": "Minutter til dobbeltregistrering før/etter; feilretting, tilgangsstyring og journalføring.",
+      "safeguard": "Dataminimering, sporbarhet, taushetsplikt og komplett journal.",
+      "status": "hypothesis",
+      "baselineMinutes": null,
+      "recurringMinutes": null,
+      "transitionMinutes": null,
+      "savedMinutes": null,
+      "source": null
+    },
+    {
+      "id": "F02",
+      "name": "Samordnet dokumentflyt",
+      "packageId": "S05",
+      "taskIds": [
+        "SAM-05",
+        "SAM-01"
+      ],
+      "adminCategory": "rettssikkerhet",
+      "hypothesis": "Standardiser maler og saksflyt der sakstypen tillater det.",
+      "measurement": "Minutter per sammenlignbar sak; ventetid, klager og omgjøringer.",
+      "safeguard": "Individuell vurdering, begrunnelse, klagerett og innsyn.",
+      "status": "hypothesis",
+      "baselineMinutes": null,
+      "recurringMinutes": null,
+      "transitionMinutes": null,
+      "savedMinutes": null,
+      "source": null
+    },
+    {
+      "id": "F03",
+      "name": "Samordnet innkjøp",
+      "packageId": "S04",
+      "taskIds": [
+        "SAM-05",
+        "MAT-04"
+      ],
+      "adminCategory": "anskaffelser",
+      "hypothesis": "Samordne bestillinger og kontraktsoppfølging.",
+      "measurement": "Bestillinger, kontraktstimer, avvik, leveransekvalitet og overgangsarbeid.",
+      "safeguard": "Forsvarlig konkurranse, habilitet, leveringssikkerhet og kvalitet.",
+      "status": "hypothesis",
+      "baselineMinutes": null,
+      "recurringMinutes": null,
+      "transitionMinutes": null,
+      "savedMinutes": null,
+      "source": null
+    },
+    {
+      "id": "F04",
+      "name": "Felles økonomirutiner",
+      "packageId": "S05",
+      "taskIds": [
+        "SAM-05"
+      ],
+      "adminCategory": "okonomi",
+      "hypothesis": "Forenkle repeterende avstemminger med kontrollerbare rutiner.",
+      "measurement": "Minutter til faktura, lønn og avstemming; feil, kontroll- og revisjonstid.",
+      "safeguard": "Fullstendig regnskap, etterprøvbarhet og uavhengig kontroll.",
+      "status": "hypothesis",
+      "baselineMinutes": null,
+      "recurringMinutes": null,
+      "transitionMinutes": null,
+      "savedMinutes": null,
+      "source": null
+    },
+    {
+      "id": "F05",
+      "name": "Felles digital støtte",
+      "packageId": "S05",
+      "taskIds": [
+        "DIG-03",
+        "DIG-04",
+        "SAM-05"
+      ],
+      "adminCategory": "digital",
+      "hypothesis": "Samle gjentakende brukeradministrasjon og driftsrutiner.",
+      "measurement": "Supportminutter, nedetid, sikkerhetshendelser og migreringsarbeid.",
+      "safeguard": "Tilgjengelighet, beredskap og informasjonssikkerhet.",
+      "status": "hypothesis",
+      "baselineMinutes": null,
+      "recurringMinutes": null,
+      "transitionMinutes": null,
+      "savedMinutes": null,
+      "source": null
+    },
+    {
+      "id": "F06",
+      "name": "Koordinerte møter og rapportering",
+      "packageId": "S05",
+      "taskIds": [
+        "SAM-05"
+      ],
+      "adminCategory": "styring",
+      "hypothesis": "Prøv færre overlappende statusmøter og gjenbruk av rapportgrunnlag.",
+      "measurement": "Deltakerminutter, oppfølgingstid og manglende beslutninger.",
+      "safeguard": "Demokratisk styring, medvirkning og lovpålagt rapportering.",
+      "status": "hypothesis",
+      "baselineMinutes": null,
+      "recurringMinutes": null,
+      "transitionMinutes": null,
+      "savedMinutes": null,
+      "source": null
+    },
+    {
+      "id": "F07",
+      "name": "Samordnet oppgaveformidling",
+      "packageId": "S05",
+      "taskIds": [
+        "SAM-02",
+        "SAM-05"
+      ],
+      "adminCategory": "samordning",
+      "hypothesis": "Prøv felles oversikt over oppgaver og ansvar.",
+      "measurement": "Minutter til formidling, avvik og udekkede oppgaver.",
+      "safeguard": "Frivillighet, like rettigheter og nødvendig fagkompetanse.",
+      "status": "hypothesis",
+      "baselineMinutes": null,
+      "recurringMinutes": null,
+      "transitionMinutes": null,
+      "savedMinutes": null,
+      "source": null
+    },
+    {
+      "id": "F08",
+      "name": "Vedlikehold og bestillingsflyt",
+      "packageId": "S04",
+      "taskIds": [
+        "BOL-03",
+        "DIG-02",
+        "SAM-05"
+      ],
+      "adminCategory": "samordning",
+      "hypothesis": "Samordne bestilling og oppfølging av reparasjon.",
+      "measurement": "Minutter per oppdrag, ventetid, gjentatte feil og lagerarbeid.",
+      "safeguard": "Forsvarlig teknisk standard og nødvendig reserve.",
+      "status": "hypothesis",
+      "baselineMinutes": null,
+      "recurringMinutes": null,
+      "transitionMinutes": null,
+      "savedMinutes": null,
+      "source": null
+    }
+  ],
+  "actualSavedMinutes": null
+}

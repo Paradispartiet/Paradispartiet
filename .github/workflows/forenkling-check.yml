@@ -1,0 +1,23 @@
+name: Forenklingsregister R09.6
+on:
+  pull_request:
+    paths:
+      - 'docs/REGJERING-FORENKLINGSREGISTER-R096.json'
+      - 'paradis-simplification-register.mjs'
+      - 'tests/paradis-simplification-register.test.mjs'
+      - '.github/workflows/forenkling-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'docs/REGJERING-FORENKLINGSREGISTER-R096.json'
+      - 'paradis-simplification-register.mjs'
+      - 'tests/paradis-simplification-register.test.mjs'
+      - '.github/workflows/forenkling-check.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-simplification-register.test.mjs
