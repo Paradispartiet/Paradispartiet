@@ -1,3 +1,4 @@
+import {initAdminReference} from './paradis-admin-reference-ui.mjs';
 import {initServiceWork} from './paradis-service-work-ui.mjs';
 import {readMeasurements,measurementRows} from './paradis-maaleregister.mjs';
 const el=id=>document.getElementById(id),make=(tag,t,c)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;if(c)n.className=c;return n;};
@@ -18,3 +19,5 @@ async function init(){
 init().catch(()=>{el('measure-load').textContent='Måleregisteret kunne ikke avstemmes. Ingen måleverdier.';});
 
 initServiceWork();
+
+initAdminReference();
