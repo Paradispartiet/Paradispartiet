@@ -65,6 +65,8 @@ jobs:
         run: node tests/paradis-omstillings-coordination.test.mjs
       - name: Kontroller gevinstregnskapets enheter og overlapp
         run: node tests/paradis-omstillings-gains.test.mjs
+      - name: Kontroller Gevinstlaboratoriets separate kladd
+        run: node tests/paradis-gevinst-draft.test.mjs
 
   illustration-browser:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'design/illustrasj')
