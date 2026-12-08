@@ -13,6 +13,19 @@ class ImportTest(unittest.TestCase):
         q=query_for(META)
         self.assertEqual(q["query"][0]["selection"]["values"],["4224"])
         self.assertEqual(q["query"][2]["selection"]["values"],["2025"])
+    def test_kostra_region(self):
+        d=copy.deepcopy(META);d["variables"][0]["code"]="KOKkommuneregion0000"
+        q=query_for(d)
+        self.assertEqual(q["query"][0]["code"],"KOKkommuneregion0000")
+        self.assertEqual(q["query"][0]["selection"]["values"],["4224"])
+        data=copy.deepcopy(DATA);data["id"][0]="KOKkommuneregion0000";data["dimension"]["KOKkommuneregion0000"]=data["dimension"].pop("Region")
+        self.assertEqual(validate(data,q)["numericCells"],1)
+    def test_ambiguous_region(self):
+        d=copy.deepcopy(META);extra=copy.deepcopy(d["variables"][0]);extra["code"]="KOKkommuneregion0000";d["variables"].append(extra)
+        with self.assertRaises(ValueError):query_for(d)
+    def test_wrong_kostra_region_label(self):
+        d=copy.deepcopy(META);d["variables"][0]["code"]="KOKkommuneregion0000";d["variables"][0]["valueTexts"][0]="Wrong municipality"
+        with self.assertRaises(ValueError):query_for(d)
     def test_zero_and_missing(self):
         self.assertEqual(validate(DATA,query_for(META))["numericCells"],1)
         self.assertEqual(validate(DATA,query_for(META))["missingCells"],1)

@@ -24,14 +24,16 @@ def fetch(url, payload=None):
 def query_for(meta):
     variables = meta["variables"]
     codes = [v["code"] for v in variables]
-    if len(codes) != len(set(codes)) or "Region" not in codes or "Tid" not in codes or "ContentsCode" not in codes:
-        raise ValueError("Unexpected dimensions")
+    regions = [c for c in codes if c == "Region" or c.startswith("KOKkommuneregion")]
+    if len(codes) != len(set(codes)) or len(regions) != 1 or "Tid" not in codes or "ContentsCode" not in codes:
+        raise ValueError("Unexpected dimensions: " + ", ".join(codes))
+    region_code = regions[0]
     selected = {}
     for v in variables:
         code, values = v["code"], v["values"]
         if not values or len(set(values)) != len(values) or len(values) != len(v["valueTexts"]):
             raise ValueError("Invalid metadata categories")
-        if code == "Region":
+        if code == region_code:
             if REGION not in values or "åseral" not in v["valueTexts"][values.index(REGION)].casefold():
                 raise ValueError("Åseral region not identified")
             selected[code] = [REGION]
@@ -86,11 +88,15 @@ def run(out):
         url = BASE + table + "/"
         try:
             raw_meta = fetch(url)
+            (out / (table + "-metadata.json")).write_bytes(raw_meta)
             meta = json.loads(raw_meta)
             query = query_for(meta)
             raw_query = json.dumps(query, ensure_ascii=False, indent=2).encode("utf-8")
+            (out / (table + "-query.json")).write_bytes(raw_query)
             raw_data = fetch(url, raw_query)
+            (out / (table + "-data-unvalidated.json")).write_bytes(raw_data)
             stats = validate(json.loads(raw_data), query)
+            (out / (table + "-data-unvalidated.json")).unlink()
             artifacts = {}
             for kind, raw in (("metadata", raw_meta), ("query", raw_query), ("data", raw_data)):
                 filename = table + "-" + kind + ".json"
