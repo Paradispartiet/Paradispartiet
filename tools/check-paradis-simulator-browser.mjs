@@ -340,6 +340,15 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.waitForFunction(()=>document.querySelector('#service-work-reference')?.textContent.replace(/\s/g,'').includes('123840timer'));
    await work.locator('input[type="number"]').first().fill('');
    await page.waitForFunction(()=>document.querySelector('#service-work-reference')?.textContent.includes('Sum scenario: ukjent'));
+   await page.waitForFunction(()=>document.querySelectorAll('#work-coverage-rows article').length===49);
+   assert.ok((await page.locator('#work-coverage-status').textContent()).includes('70 kildeceller'));
+   await page.locator('#work-coverage details summary').click();
+   await page.locator('#work-coverage-filter').selectOption('missing');
+   assert.equal(await page.locator('#work-coverage-rows article').count(),35);
+   await page.locator('#work-coverage-group').selectOption('DIG');
+   assert.equal(await page.locator('#work-coverage-rows article').count(),5);
+   assert.ok((await page.locator('[data-work-coverage-id="DIG-03"]').textContent()).includes('F05'));
+   await page.locator('#work-coverage details summary').click();
    const simplification=page.locator('#simplification-register');
    await page.waitForFunction(()=>document.querySelectorAll('#simplification-rows article').length===8);
    assert.ok((await simplification.textContent()).includes('ingen dokumenterte gevinster'));
