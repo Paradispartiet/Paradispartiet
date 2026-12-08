@@ -1,0 +1,10 @@
+# R10.3 – regionale tjenester
+
+Agder (42), kalenderåret 2025. Fire tabeller, tre samfunnsoppgaver. Fylkesreferanser er en egen kontekst og øker ikke automatisk lokal referansedekning. Åserals faktiske tjenesteandel, ressursbruk og arbeidstid er ukjent. Ingen folketallsfordeling. Kildeplanen er ikke et importresultat.
+
+- TRA-01: [06670 – Kollektivtransport med buss, fylkeskommunale ruter](https://www.ssb.no/statbank/table/06670/). Fylkeskommunal ruteproduksjon, ikke Åserals lokale ruter eller arbeidstimer.
+- UTD-02: [12274 – Personer i videregående opplæring, etter bostedsfylke](https://www.ssb.no/statbank/table/12274/). Bostedsfylke og skolefylke er forskjellige avgrensninger.
+- UTD-02: [11900 – Årsverk i videregående opplæring](https://www.ssb.no/statbank/table/11900/). Fylkeskommunal kapasitet er ikke faktisk tidsbruk eller Åserals andel.
+- HEL-02: [14824 – Pasienter, behandlinger og oppholdsdøgn i somatisk spesialisthelsetjeneste](https://www.ssb.no/statbank/table/14824/). Bostedsfylke, pasienter og behandlinger er ikke samme størrelse. Diagnosegrupper og aktører kan overlappe.
+
+Importer identifiserer fylket ved både kode og etikett, velger 2025 og eventuelle entydige totalgrupper. Metadata, spørring, alle valgte cellekoder, enheter og kontrollsummer bevares. Fylkesverdier må ikke merkes som kommunale. Mangler eller for store uttrekk feiler eksplisitt. Tallene må fagkontrolleres og geografisk avstemmes før de kan brukes. Ingen personopplysninger, ingen individuelle poster.

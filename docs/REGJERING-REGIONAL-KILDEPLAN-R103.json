@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "region": "42",
+  "regionName": "Agder",
+  "year": "2025",
+  "scope": "county-context-not-local-allocation",
+  "targets": [
+    {
+      "table": "06670",
+      "taskId": "TRA-01",
+      "title": "Kollektivtransport med buss, fylkeskommunale ruter",
+      "boundary": "Fylkeskommunal ruteproduksjon, ikke Åserals lokale ruter eller arbeidstimer.",
+      "url": "https://www.ssb.no/statbank/table/06670/",
+      "status": "source-identified-not-extracted",
+      "actualWorkMinutes": null,
+      "localShare": null
+    },
+    {
+      "table": "12274",
+      "taskId": "UTD-02",
+      "title": "Personer i videregående opplæring, etter bostedsfylke",
+      "boundary": "Bostedsfylke og skolefylke er forskjellige avgrensninger.",
+      "url": "https://www.ssb.no/statbank/table/12274/",
+      "status": "source-identified-not-extracted",
+      "actualWorkMinutes": null,
+      "localShare": null
+    },
+    {
+      "table": "11900",
+      "taskId": "UTD-02",
+      "title": "Årsverk i videregående opplæring",
+      "boundary": "Fylkeskommunal kapasitet er ikke faktisk tidsbruk eller Åserals andel.",
+      "url": "https://www.ssb.no/statbank/table/11900/",
+      "status": "source-identified-not-extracted",
+      "actualWorkMinutes": null,
+      "localShare": null
+    },
+    {
+      "table": "14824",
+      "taskId": "HEL-02",
+      "title": "Pasienter, behandlinger og oppholdsdøgn i somatisk spesialisthelsetjeneste",
+      "boundary": "Bostedsfylke, pasienter og behandlinger er ikke samme størrelse. Diagnosegrupper og aktører kan overlappe.",
+      "url": "https://www.ssb.no/statbank/table/14824/",
+      "status": "source-identified-not-extracted",
+      "actualWorkMinutes": null,
+      "localShare": null
+    }
+  ],
+  "actualWorkMinutes": null,
+  "localShare": null
+}

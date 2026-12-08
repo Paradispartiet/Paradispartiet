@@ -1,0 +1,27 @@
+name: Agder – regionale referanser R10.3
+on:
+  pull_request:
+    paths:
+      - tools/paradis_ssb_regional_r103.py
+      - tests/paradis_ssb_regional_r103_test.py
+      - docs/REGJERING-REGIONAL-KILDEPLAN-R103.json
+      - .github/workflows/agder-ssb-regional.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-regionale-referanser-r103'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/paradis_ssb_services_test.py
+      - run: python3 tests/paradis_ssb_regional_r103_test.py
+      - run: python3 tools/paradis_ssb_regional_r103.py --output agder-ssb-r103
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: agder-ssb-r103
+          path: agder-ssb-r103/
+          retention-days: 30
