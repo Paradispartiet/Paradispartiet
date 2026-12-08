@@ -329,6 +329,17 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.waitForFunction(()=>document.querySelectorAll('#measure-rows article').length===49);
    assert.equal(await page.locator('#measure-p1').textContent(),'12');
    assert.equal(await page.locator('#measure-completed').textContent(),'0 / 49');
+   const work=page.locator('#service-work-reference');
+   await work.locator('input[type="number"]').first().waitFor();
+   assert.equal(await work.locator('input[type="number"]').count(),3);
+   assert.ok((await work.textContent()).includes('ingen målte arbeidstimer'));
+   for(const input of await work.locator('input[type="number"]').all())assert.equal(await input.inputValue(),'');
+   for(const input of await work.locator('input[type="number"]').all())await input.fill('1600');
+   await page.waitForFunction(()=>document.querySelector('#service-work-reference')?.textContent.replace(/\s/g,'').includes('132320timer'));
+   await work.locator('input[type="checkbox"]').check();
+   await page.waitForFunction(()=>document.querySelector('#service-work-reference')?.textContent.replace(/\s/g,'').includes('123840timer'));
+   await work.locator('input[type="number"]').first().fill('');
+   await page.waitForFunction(()=>document.querySelector('#service-work-reference')?.textContent.includes('Sum scenario: ukjent'));
    await page.locator('#measurement-register summary').click();
    await page.locator('#measure-priority').selectOption('P1');
    assert.equal(await page.locator('#measure-rows article').count(),12);
