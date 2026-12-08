@@ -299,6 +299,18 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'kompetanse overflow '+engine+' '+width);
    await page.locator('#skill-project summary').click();
+   await page.waitForFunction(()=>document.querySelector('#reserve-load').textContent.startsWith('Beredskapsregnskap klart'));
+   await page.locator('#reserve-project summary').click();
+   for(const [k,v] of [['resource','Vann'],['unit','liter'],['boundary','Test'],['scenario','Syntetisk'],['source','Test'],['hours','24'],['stock','1000'],['protectedStock','100'],['rate','40']])await page.locator('#reserve-'+k).fill(v);
+   for(const [id,values] of [['A',['A',20,10,10]],['B',['B',30,10,15]],['C',['C',10,0,10]]])for(const [i,k] of ['name','need','dedicated','allocation'].entries())await page.locator('#reserve-'+id+'-'+k).fill(String(values[i]));
+   for(const k of ['compatible','disjoint','operable','approved'])await page.locator('#reserve-'+k).check();
+   assert.equal(await page.locator('#reserve-result-uncovered').textContent(),'120 liter');
+   assert.equal(await page.locator('#reserve-result-remainingUsableStock').textContent(),'60 liter');
+   await page.locator('#reserve-rate').fill('34');
+   assert.equal(await page.locator('#reserve-result-uncovered').textContent(),'Ukjent');
+   assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'beredskap overflow '+engine+' '+width);
+   await page.locator('#reserve-project summary').click();
    await page.locator('a[href="paradis-omstillingslaboratorium.html"]').click();
    await page.waitForURL('**/paradis-omstillingslaboratorium.html');
    await page.waitForFunction(()=>document.querySelector('#r07-task').options.length===49);

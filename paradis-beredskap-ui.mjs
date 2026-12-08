@@ -1,0 +1,11 @@
+import {services,serviceFields,assessReserve} from './paradis-beredskap.mjs';
+const el=id=>document.getElementById(id),fmt=n=>n.toLocaleString('nb-NO',{maximumFractionDigits:2}),num=id=>{const s=el(id).value.trim();return /^\d+$/.test(s)?Number(s):null;};
+for(const id of services){const s=document.createElement('section'),h=document.createElement('h3'),form=document.createElement('div');h.textContent='Tjeneste '+id;form.className='r07-form';s.append(h,form);el('reserve-services').append(s);for(const [k,name] of [['name','Tjenestenavn'],...serviceFields]){const l=document.createElement('label'),i=document.createElement('input');l.textContent=name;i.id='reserve-'+id+'-'+k;if(k!=='name')i.inputMode='numeric';l.append(i);form.append(l);}}
+function render(){
+ const p={...Object.fromEntries(['resource','unit','boundary','scenario','source'].map(k=>[k,el('reserve-'+k).value])),...Object.fromEntries(['hours','stock','protectedStock','rate'].map(k=>[k,num('reserve-'+k)])),...Object.fromEntries(['compatible','disjoint','operable','approved'].map(k=>[k,el('reserve-'+k).checked])),services:Object.fromEntries(services.map(id=>[id,{name:el('reserve-'+id+'-name').value,...Object.fromEntries(serviceFields.map(([k])=>[k,num('reserve-'+id+'-'+k)]))}]))},x=assessReserve(p),t=x.totals;
+ el('reserve-status').textContent=t?(x.allMinimumsCovered?'Alle angitte minimumsbehov dekket i scenarioet.':'Udekket minimumsbehov i scenarioet – ikke tilstrekkelig dekning.'):'Ufullstendig eller uforenlig: '+x.issues.join('; ');
+ for(const k of ['need','dedicated','allocated','uncovered','remainingStock','remainingUsableStock'])el('reserve-result-'+k).textContent=t?fmt(t[k])+' '+p.unit:'Ukjent';
+ el('reserve-coverage').textContent=x.coverage==null?'Ukjent / ikke relevant':fmt(x.coverage*100)+' %';
+ const list=el('reserve-rows');list.replaceChildren();if(t)for(const row of x.rows){const pEl=document.createElement('p');pEl.textContent=row.name+': udekket '+fmt(row.uncovered)+' '+p.unit+' i perioden ('+fmt(row.gapPerHour)+' per time).';list.append(pEl);}
+}
+el('reserve-project').addEventListener('input',render);el('reserve-project').addEventListener('change',render);render();el('reserve-load').textContent='Beredskapsregnskap klart – ingen forhåndsutfylte tall.';

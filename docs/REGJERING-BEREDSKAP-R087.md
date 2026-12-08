@@ -1,0 +1,9 @@
+# R08.7 – beredskap og kritisk forsyning
+
+Avgrenset scenario for S08. Ingen nye empiriske kilder, ingen faktiske beredskapsdata. Velg én homogen, lagringsbar ressurs og samme måleenhet (for eksempel liter vann, eller leverbar kWh fra energilager). Tre tjenester analyseres samtidig i et fast tidsvindu på 1–168 timer. Hver tjeneste oppgir minimumsbehov, gjenværende egen forsyning og manuelt valgt andel av felles reserve per time. Tallene forutsettes konstante gjennom vinduet; ikke en tidsoppløst beredskapsplan. Egen forsyning må være uavhengig av felleslager og andre tjenesters forsyning, og må kunne vedvare hele perioden. Ikke bland effekt og energi, vannkvaliteter eller uforenlige ressurser. Ingen automatisk omregning. 
+
+Felles reserve begrenses både av beholdning minus beskyttet restlager og maksimal samtidig leveringsrate. Tildeling kan ikke overstige tjenestens gap mellom behov og egen forsyning. Sum tildeling per time må være innenfor leveringsraten, og sum over perioden innenfor disponibelt lager. Egen forsyning utover minimumsbehov regnes ikke automatisk tilgjengelig for andre. Tildelinger skal avstemmes i alle relevante ressursscenarioer uten dobbeltføring. Ingen etterfylling er forutsatt. Restlager vises separat fra disponibel rest. 
+
+Ingen automatisk prioritering eller triage av tjenester. Scenarioet bygger på en faglig avstemt tildeling og minimumsbehov, ikke på egenberegnede normer. Selv når alle oppgitte minimumsbehov dekkes, er ikke beredskapen verifisert. Kontroller varierende behov, samtidige bortfall, reservekvalitet, transport, bemanning, responstid, nett og andre avhengigheter, manuell reserve og gjenoppretting i reelle øvelser. En reserve skal ikke avvikles fordi den står ubrukt i normaldrift. Bruk bare aggregerte, ikke-sensitive data; ingen faktiske sårbarhetskart. 
+
+Ingen dokumentert kapasitet, økonomisk gevinst eller automatisk overføring til øvrige regnskap. Testdata er syntetiske. Avstem mot S01/S02/S03/S08.
