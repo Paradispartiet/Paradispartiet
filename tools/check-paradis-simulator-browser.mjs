@@ -360,7 +360,7 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=3),'R091 overflow '+engine+' '+width);
    await page.locator('#measurement-register summary').click();
    assert.equal(await page.evaluate(()=>sessionStorage.getItem('paradispartiet.simulators.v4')),storedBefore);
-   await page.locator('a[href="paradis-omstillingslaboratorium.html"]').click();
+   await page.getByRole('link',{name:'Åpne Omstillingslaboratoriet',exact:true}).click();
    await page.waitForURL('**/paradis-omstillingslaboratorium.html');
    await page.waitForFunction(()=>document.querySelector('#r07-task').options.length===49);
    assert.equal(await page.locator('#r07-completed').textContent(),'0 / 49');
