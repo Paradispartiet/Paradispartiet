@@ -1,0 +1,23 @@
+name: Regional arbeidsdekning R10.4
+on:
+  pull_request:
+    paths:
+      - 'paradis-regional-coverage*.mjs'
+      - 'tests/paradis-regional-coverage.test.mjs'
+      - 'docs/REGJERING-AGDER-REGIONALE-REFERANSER-R103.json'
+      - '.github/workflows/regional-coverage-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-regional-coverage*.mjs'
+      - 'tests/paradis-regional-coverage.test.mjs'
+      - 'docs/REGJERING-AGDER-REGIONALE-REFERANSER-R103.json'
+      - '.github/workflows/regional-coverage-check.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-regional-coverage.test.mjs
