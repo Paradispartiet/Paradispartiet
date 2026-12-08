@@ -1,0 +1,29 @@
+name: Åseral – SSB tjenesteuttrekk R09.2
+on:
+  pull_request:
+    paths:
+      - tools/paradis_ssb_services.py
+      - tests/paradis_ssb_services_test.py
+      - .github/workflows/aseral-ssb-services.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-ssb-uttrekk-r092'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kontroller seleksjon, nullverdier og avgrensning
+        run: python3 tests/paradis_ssb_services_test.py
+      - name: Hent åtte avgrensede SSB-tabeller
+        run: python3 tools/paradis_ssb_services.py --output aseral-ssb-r092
+      - name: Bevar råuttrekk og manifest også ved delvis feil
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: aseral-ssb-r092
+          path: aseral-ssb-r092/
+          if-no-files-found: error
+          retention-days: 30

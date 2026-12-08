@@ -1,0 +1,111 @@
+"""Fetch bounded public municipal aggregates from SSB. No conversion to actual work hours."""
+import argparse
+import hashlib
+import json
+import math
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.request import Request, urlopen
+
+TABLES = ("11974", "11981", "12267", "12436", "12216", "14533", "14534", "12003")
+REGION, YEAR = "4224", "2025"
+BASE = "https://data.ssb.no/api/v0/no/table/"
+MAX_BYTES = 10_000_000
+MAX_CELLS = 20000
+
+def fetch(url, payload=None):
+    req = Request(url, data=payload, headers={"Accept": "application/json", "Content-Type": "application/json", "User-Agent": "Paradispartiet-research/1.0"})
+    with urlopen(req, timeout=60) as response:
+        raw = response.read(MAX_BYTES + 1)
+    if len(raw) > MAX_BYTES:
+        raise ValueError("Response exceeds limit")
+    return raw
+
+def query_for(meta):
+    variables = meta["variables"]
+    codes = [v["code"] for v in variables]
+    if len(codes) != len(set(codes)) or "Region" not in codes or "Tid" not in codes or "ContentsCode" not in codes:
+        raise ValueError("Unexpected dimensions")
+    selected = {}
+    for v in variables:
+        code, values = v["code"], v["values"]
+        if not values or len(set(values)) != len(values) or len(values) != len(v["valueTexts"]):
+            raise ValueError("Invalid metadata categories")
+        if code == "Region":
+            if REGION not in values or "åseral" not in v["valueTexts"][values.index(REGION)].casefold():
+                raise ValueError("Åseral region not identified")
+            selected[code] = [REGION]
+        elif code == "Tid":
+            if YEAR not in values:
+                raise ValueError("Requested year unavailable")
+            selected[code] = [YEAR]
+        else:
+            selected[code] = values
+    if math.prod(map(len, selected.values())) > MAX_CELLS:
+        raise ValueError("Query exceeds cell limit")
+    return {"query": [{"code": k, "selection": {"filter": "item", "values": v}} for k,v in selected.items()], "response": {"format": "json-stat2"}}
+
+def validate(dataset, query):
+    selected = {v["code"]: v["selection"]["values"] for v in query["query"]}
+    ids, sizes = dataset["id"], dataset["size"]
+    if dataset.get("class") != "dataset" or len(ids) != len(set(ids)) or set(ids) != set(selected) or len(ids) != len(sizes):
+        raise ValueError("Unexpected response dimensions")
+    for code, size in zip(ids, sizes):
+        category = dataset["dimension"][code]["category"]
+        ix = category["index"]
+        order = sorted(ix, key=ix.get) if isinstance(ix, dict) else ix
+        if len(order) != size or len(set(order)) != size or set(order) != set(selected[code]):
+            raise ValueError("Response categories do not match query: " + code)
+        if not isinstance(category.get("label"), dict) or set(category["label"]) != set(order):
+            raise ValueError("Missing category labels: " + code)
+    cells = math.prod(sizes)
+    if not 0 < cells <= MAX_CELLS:
+        raise ValueError("Invalid response size")
+    values = dataset["value"]
+    if isinstance(values, list):
+        if len(values) != cells:
+            raise ValueError("Value count mismatch")
+        vals = values
+    elif isinstance(values, dict):
+        if any(not k.isdigit() or not 0 <= int(k) < cells for k in values):
+            raise ValueError("Invalid sparse indices")
+        vals = list(values.values())
+    else:
+        raise ValueError("Unexpected values")
+    if any(v is not None and (type(v) not in (int, float) or not math.isfinite(v)) for v in vals):
+        raise ValueError("Non-numeric cell")
+    return {"cells": cells, "numericCells": sum(v is not None for v in vals), "missingCells": cells - sum(v is not None for v in vals), "dimensions": ids}
+
+def sha(raw):
+    return hashlib.sha256(raw).hexdigest()
+
+def run(out):
+    out.mkdir(parents=True, exist_ok=True)
+    manifest = {"version": 1, "source": "SSB Statistikkbanken PxWebApi v1", "region": REGION, "year": YEAR, "retrievedAtUtc": datetime.now(timezone.utc).isoformat(), "tables": [], "errors": [], "actualWorkMinutes": None}
+    for table in TABLES:
+        url = BASE + table + "/"
+        try:
+            raw_meta = fetch(url)
+            meta = json.loads(raw_meta)
+            query = query_for(meta)
+            raw_query = json.dumps(query, ensure_ascii=False, indent=2).encode("utf-8")
+            raw_data = fetch(url, raw_query)
+            stats = validate(json.loads(raw_data), query)
+            artifacts = {}
+            for kind, raw in (("metadata", raw_meta), ("query", raw_query), ("data", raw_data)):
+                filename = table + "-" + kind + ".json"
+                (out / filename).write_bytes(raw)
+                artifacts[kind] = {"file": filename, "sha256": sha(raw)}
+            manifest["tables"].append({"table": table, "url": url, "title": meta["title"], **stats, "artifacts": artifacts})
+            print(table, stats, flush=True)
+        except Exception as exc:
+            manifest["errors"].append({"table": table, "error": str(exc)})
+            print(table, "ERROR", str(exc), flush=True)
+    (out / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if manifest["errors"]:
+        raise SystemExit("Incomplete SSB import; inspect manifest and valid partial extracts")
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--output", type=Path, required=True)
+    run(parser.parse_args().output)
