@@ -1,0 +1,28 @@
+name: Åseral – empirisk kildeutvidelse R10.1
+on:
+  pull_request:
+    paths:
+      - tools/paradis_ssb_empirical.py
+      - tests/paradis_ssb_empirical_test.py
+      - docs/REGJERING-EMPIRISK-KILDEPLAN-R101.json
+      - .github/workflows/aseral-ssb-empirical.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-empirisk-dekning-r101'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/paradis_ssb_services_test.py
+      - run: python3 tests/paradis_ssb_empirical_test.py
+      - run: python3 tools/paradis_ssb_empirical.py --output aseral-ssb-r101
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aseral-ssb-r101
+          path: aseral-ssb-r101/
+          if-no-files-found: warn
+          retention-days: 30

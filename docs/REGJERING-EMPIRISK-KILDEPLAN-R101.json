@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "region": "4224",
+  "year": "2025",
+  "status": "source-plan-not-measured",
+  "targets": [
+    {
+      "table": "12005",
+      "taskId": "HEL-01",
+      "title": "Fastlegelister og fastlegekonsultasjoner",
+      "boundary": "Kontakter, konsultasjoner og kapasitet; avstem bosted mot tjenestested og ikke konverter til minutter.",
+      "url": "https://www.ssb.no/statbank/table/12005/",
+      "actualWorkMinutes": null,
+      "status": "source-identified-not-extracted"
+    },
+    {
+      "table": "12058",
+      "taskId": "VER-03",
+      "title": "Brann- og ulykkesvern",
+      "boundary": "Utrykninger, forebyggende aktiviteter og årsverksindikatorer; ikke likestill utrykninger med nødvendig vaktberedskap.",
+      "url": "https://www.ssb.no/statbank/table/12058/",
+      "actualWorkMinutes": null,
+      "status": "source-identified-not-extracted"
+    },
+    {
+      "table": "12241",
+      "taskId": "ENE-03",
+      "title": "Husholdningsavfall, nøkkeltall",
+      "boundary": "Avfallsmengde og gjenvinning; avstem husholdningsavfall mot andre materialstrømmer og hytteabonnenter.",
+      "url": "https://www.ssb.no/statbank/table/12241/",
+      "actualWorkMinutes": null,
+      "status": "source-identified-not-extracted"
+    },
+    {
+      "table": "11758",
+      "taskId": "UTD-05",
+      "title": "Aktivitet i folkebibliotek",
+      "boundary": "Besøk, arrangement og andre aktivitetsindikatorer; ikke utførte personal- eller åpningstimer.",
+      "url": "https://www.ssb.no/statbank/table/11758/",
+      "actualWorkMinutes": null,
+      "status": "source-identified-not-extracted"
+    },
+    {
+      "table": "11814",
+      "taskId": "TRA-04",
+      "title": "Kommunale veier, utvalgte kjennetegn",
+      "boundary": "Kommunale veier; ikke fylkes- eller riksveier, og ikke automatisk driftstid.",
+      "url": "https://www.ssb.no/statbank/table/11814/",
+      "actualWorkMinutes": null,
+      "status": "source-identified-not-extracted"
+    },
+    {
+      "table": "11816",
+      "taskId": "TRA-04",
+      "title": "Utvalgte nøkkeltall for samferdsel",
+      "boundary": "Forholdstall og kostnader er ikke arbeidstimer; hold nevner og enhet separat.",
+      "url": "https://www.ssb.no/statbank/table/11816/",
+      "actualWorkMinutes": null,
+      "status": "source-identified-not-extracted"
+    }
+  ],
+  "actualWorkMinutes": null
+}
