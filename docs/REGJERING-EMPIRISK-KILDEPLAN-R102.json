@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "region": "4224",
+  "year": "2025",
+  "status": "source-plan-not-measured",
+  "targets": [
+    {
+      "table": "11906",
+      "taskId": "BOL-03",
+      "title": "Areal for kommunale formålsbygg",
+      "boundary": "Areal er en ressursreferanse, ikke renholds- eller vedlikeholdstid. Ikke summer totaler og delgrupper.",
+      "url": "https://www.ssb.no/statbank/table/11906/",
+      "status": "source-identified-not-extracted",
+      "actualWorkMinutes": null
+    },
+    {
+      "table": "12905",
+      "taskId": "BOL-03",
+      "title": "Utgifter til forvaltning, drift og vedlikehold av utvalgte kommunale formålsbygg",
+      "boundary": "Avstem funksjon, art, kostnadsomfang og overlapp; kroner er ikke arbeidstid.",
+      "url": "https://www.ssb.no/statbank/table/12905/",
+      "status": "source-identified-not-extracted",
+      "actualWorkMinutes": null
+    },
+    {
+      "table": "14304",
+      "taskId": "BOL-04",
+      "title": "KOSTRA-nøkkeltall for plan- og byggesaksbehandling",
+      "boundary": "Saksbehandlingstid i kalenderdager er ikke faktisk personellinnsats; planarbeid og byggesak adskilles.",
+      "url": "https://www.ssb.no/statbank/table/14304/",
+      "status": "source-identified-not-extracted",
+      "actualWorkMinutes": null
+    },
+    {
+      "table": "12063",
+      "taskId": "UTD-06",
+      "title": "Kommunale fritidstilbud",
+      "boundary": "Avgrens til rapporterte kommunale tilbud; ikke all kulturaktivitet eller frivillig arbeid.",
+      "url": "https://www.ssb.no/statbank/table/12063/",
+      "status": "source-identified-not-extracted",
+      "actualWorkMinutes": null
+    },
+    {
+      "table": "13995",
+      "taskId": "SAM-01",
+      "title": "Sosialhjelpstilfeller, utbetalt beløp og stønadstid",
+      "boundary": "Stønadstilfeller, ikke antall konsultasjoner eller arbeidstimer; aggregert offentlig statistikk.",
+      "url": "https://www.ssb.no/statbank/table/13995/",
+      "status": "source-identified-not-extracted",
+      "actualWorkMinutes": null
+    },
+    {
+      "table": "11787",
+      "taskId": "ENE-02",
+      "title": "Vannforsyning og beredskap",
+      "boundary": "Supplerer eksisterende oppgavereferanser; kapasitet og kvalitet er ikke faktisk driftstid.",
+      "url": "https://www.ssb.no/statbank/table/11787/",
+      "status": "source-identified-not-extracted",
+      "actualWorkMinutes": null
+    }
+  ],
+  "actualWorkMinutes": null
+}
