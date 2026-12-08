@@ -59,6 +59,8 @@ jobs:
         run: node tests/paradis-beredskap.test.mjs
       - name: Kontroller gjennomførbarhetsoversikt R09
         run: node tests/paradis-gjennomforbarhet.test.mjs
+      - name: Kontroller måleregister R09.1
+        run: node tests/paradis-maaleregister.test.mjs
       - name: Kontroller energireferansens separate kapasiteter
         run: node tests/paradis-energy-reference.test.mjs
       - name: Kontroller byggenergi R08.1
