@@ -1,0 +1,38 @@
+import io
+import sys
+import unittest
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/"tools"))
+from paradis_physical_trade_r108 import parse_csv,load_plan,FIELDS
+
+HEADER=";".join(FIELDS)+"\n"
+def run(*rows):
+    return parse_csv(io.StringIO(HEADER+"\n".join(rows)+"\n"))
+
+class TradeMassTest(unittest.TestCase):
+    def test_aggregate(self):
+        raw,groups=run("2025;1;10010001;SE;1;10;;20","2025;1;10010002;DK;K;20;19;30","2025;2;10010001;SE;1;4;;5")
+        self.assertEqual(len(raw),3)
+        self.assertEqual(next(g for g in groups if g["hs4"]=="1001" and g["direction"]=="1")["value"],30)
+        self.assertEqual(next(g for g in groups if g["hs4"]=="1001" and g["direction"]=="2")["value"],4)
+    def test_absent(self):
+        _,g=run("2025;1;10010001;SE;1;10;;20")
+        self.assertIsNone(next(x for x in g if x["hs4"]=="1001" and x["direction"]=="2")["value"])
+    def test_missing(self):
+        _,g=run("2025;1;10010001;SE;1;10;;20","2025;1;10010002;DK;1;:;;20")
+        self.assertIsNone(next(x for x in g if x["hs4"]=="1001" and x["direction"]=="1")["value"])
+    def test_duplicate(self):
+        row="2025;1;10010001;SE;1;10;;20"
+        with self.assertRaises(ValueError):run(row,row)
+    def test_wrong_unit(self):
+        with self.assertRaises(ValueError):run("2025;1;10010001;SE;2;10;;20")
+    def test_wrong_year(self):
+        with self.assertRaises(ValueError):run("2024;1;10010001;SE;1;10;;20")
+    def test_no_total_country(self):
+        with self.assertRaises(ValueError):run("2025;1;10010001;00;1;10;;20")
+    def test_plan(self):
+        p=load_plan(ROOT/"docs/REGJERING-FYSISK-HANDEL-KILDEPLAN-R108.json")
+        self.assertEqual(len(p["groups"]),11)
+        self.assertIsNone(p["selfSufficiency"])
+if __name__=="__main__":unittest.main()

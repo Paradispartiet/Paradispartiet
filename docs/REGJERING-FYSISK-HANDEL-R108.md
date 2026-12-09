@@ -1,0 +1,17 @@
+# R10.8 – fysisk handel med matvarer
+
+[Kilde: SSBs komplette 08801-datasett]( https://www.ssb.no/utenriksokonomi/utenrikshandel/artikler/import-og-eksport-alle-land-og-varenummer ) for 2025. SSBs nedlastingsside merker 2025 som foreløpig. 11 ikke-overlappende HS4-grupper, import og eksport separat, 22 mulige beregnede gruppereferanser i kg. Ingen godkjente tall ennå. Nedlastingsfilen og skjemaet må bekreftes i CI. Råfilens kontrollsum, CSV-kontrollsum og valgte land-/varelinjer lagres. Mengde1 brukes bare der dokumentert enhetskode betyr kg; mengde2 og kroner brukes ikke. Manglende verdier eller fraværende grupper blir null (ukjent), ikke antatt null kg. Ingen summering av overlappende geografiske totaler. Landkoder må valideres nærmere mot KLASS før publisering av resultater. Gruppenivå kan inkludere såvarer, ulike kvaliteter og bearbeidingsgrader. Ikke direkte sammenlignbar med jordbruksavling, slaktevekt eller fisk i rundvekt uten konverteringsgrunnlag.
+
+- 1001: Hvete og meslin
+- 1003: Bygg
+- 1004: Havre
+- 0701: Poteter, friske eller kjølte
+- 0302: Fisk, fersk eller kjølt (unntatt filet mv.)
+- 0303: Fisk, fryst (unntatt filet mv.)
+- 0304: Fiskefilet og annet fiskekjøtt
+- 0201: Storfekjøtt, ferskt eller kjølt
+- 0202: Storfekjøtt, fryst
+- 0203: Svinekjøtt
+- 0207: Kjøtt og spiselig slakteavfall av fjørfe
+
+Ingen selvforsyningsgrad, lokal allokering eller faktisk arbeidstid. Kildeverdier og beregnede grupper holdes adskilt i referansetellingen.
