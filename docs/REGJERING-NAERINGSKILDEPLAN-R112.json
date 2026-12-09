@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "scope": "food-composition-reference-not-production",
+  "locale": "nb",
+  "source": "https://www.matvaretabellen.no/api/",
+  "endpoints": [
+    "https://www.matvaretabellen.no/api/nb/foods.json",
+    "https://www.matvaretabellen.no/api/nb/nutrients.json",
+    "https://www.matvaretabellen.no/api/nb/sources.json"
+  ],
+  "foods": [
+    {
+      "group": "grain",
+      "name": "Hvete, helkorn"
+    },
+    {
+      "group": "grain",
+      "name": "Byggryn"
+    },
+    {
+      "group": "grain",
+      "name": "Havregryn"
+    },
+    {
+      "group": "grain",
+      "name": "Havremel"
+    },
+    {
+      "group": "potato",
+      "name": "Potet, lagringspotet, rå"
+    },
+    {
+      "group": "potato",
+      "name": "Potet, tidligpotet, rå"
+    },
+    {
+      "group": "potato",
+      "name": "Potet, tidligpotet, kokt"
+    },
+    {
+      "group": "beef",
+      "name": "Karbonadedeig, storfe, 4,5 % fett, rå"
+    },
+    {
+      "group": "beef",
+      "name": "Storfe, kjøtt, kokt"
+    },
+    {
+      "group": "pork",
+      "name": "Svin, mørbrad, rå"
+    },
+    {
+      "group": "poultry",
+      "name": "Kylling, lår (overlår og lårklubbe), uten skinn, rå"
+    },
+    {
+      "group": "seafood",
+      "name": "Laks, oppdrett, rå"
+    },
+    {
+      "group": "seafood",
+      "name": "Laks, vill, rå"
+    },
+    {
+      "group": "seafood",
+      "name": "Ørret, oppdrett, rå"
+    },
+    {
+      "group": "seafood",
+      "name": "Hyse, kolje, rå"
+    },
+    {
+      "group": "seafood",
+      "name": "Makrell, august - desember, rå"
+    },
+    {
+      "group": "seafood",
+      "name": "Makrell, februar - juni, rå"
+    },
+    {
+      "group": "seafood",
+      "name": "Kveite, hellefisk, rå"
+    },
+    {
+      "group": "seafood",
+      "name": "Reker, rå"
+    },
+    {
+      "group": "seafood",
+      "name": "Kamskjell, rå"
+    }
+  ],
+  "metrics": [
+    "energy-kcal",
+    "edible-part",
+    "protein",
+    "fat",
+    "carbohydrate",
+    "fiber",
+    "water"
+  ],
+  "physicalSupply": null,
+  "selfSufficiency": null,
+  "actualWorkMinutes": null,
+  "localShare": null
+}
