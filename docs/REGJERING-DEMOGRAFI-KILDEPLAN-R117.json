@@ -12,5 +12,8 @@
   "localShare": null,
   "physicalSupply": null,
   "selfSufficiency": null,
-  "population": null
+  "population": null,
+  "totalTable": "06913",
+  "totalUrl": "https://www.ssb.no/statbank/table/06913/",
+  "totalMeasure": "Befolkning 1. januar"
 }

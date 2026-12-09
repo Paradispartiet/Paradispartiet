@@ -19,6 +19,20 @@ jobs:
       - run: node tests/paradis-demography-energy.test.mjs
       - run: python3 tests/paradis_ssb_demography_r117_test.py
       - run: python3 tools/paradis_ssb_demography_r117.py --output aseral-demografi-r117
+      - run: |
+          node --input-type=module <<'JS'
+          import {readFileSync,writeFileSync} from 'node:fs';
+          import {reconcileDemography} from './paradis-demography-energy.mjs';
+          const dir='aseral-demografi-r117/';
+          const read=name=>JSON.parse(readFileSync(dir+name,'utf8'));
+          const plan=JSON.parse(readFileSync('docs/REGJERING-DEMOGRAFI-KILDEPLAN-R117.json','utf8'));
+          const totals=read('06913-cells.json');
+          if(totals.length!==1)throw Error('Unexpected total count');
+          const data={...plan,rows:read('07459-cells.json'),totalReference:{table:'06913',...totals[0]}};
+          const result=reconcileDemography(data);
+          writeFileSync(dir+'reconciled.json',JSON.stringify(result,null,2)+'\n');
+          console.log('DEMOGRAPHY',JSON.stringify(result));
+          JS
       - uses: actions/upload-artifact@v4
         if: always()
         with:
