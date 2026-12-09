@@ -385,6 +385,16 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    const fish=page.locator('[data-food-balance-id="seafood"]');
    assert.ok((await fish.textContent()).includes('199 positive fangstceller'));
    await page.locator('#food-balance > details > summary').click();
+   await page.waitForFunction(()=>document.querySelectorAll('#food-context-rows article').length===4);
+   assert.ok((await page.locator('#food-context-status').textContent()).includes('34 nasjonale referanser'));
+   await page.locator('#food-context > details > summary').click();
+   const foodIndicators=page.locator('[data-food-context-id="indicators"]');
+   await foodIndicators.locator('details > summary').click();
+   assert.ok((await foodIndicators.locator('[data-food-context-ref="R111:self:self"]').textContent()).includes('40,7'));
+   const wasteContext=page.locator('[data-food-context-id="household-waste"]');
+   assert.ok((await wasteContext.textContent()).includes('ikke isolert spiselig matsvinn'));
+   assert.equal(await page.locator('#food-context-rows [data-food-context-ref]').count(),34);
+   await page.locator('#food-context > details > summary').click();
    const simplification=page.locator('#simplification-register');
    await page.waitForFunction(()=>document.querySelectorAll('#simplification-rows article').length===8);
    assert.ok((await simplification.textContent()).includes('ingen dokumenterte gevinster'));
