@@ -1,0 +1,27 @@
+name: Norge – villfiskfangst R10.9
+on:
+  pull_request:
+    paths:
+      - tools/paradis_wild_catch_r109.py
+      - tests/paradis_wild_catch_r109_test.py
+      - docs/REGJERING-VILLFISK-KILDEPLAN-R109.json
+      - .github/workflows/nasjonal-villfisk.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-villfiskfangst-r109'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/paradis_ssb_services_test.py
+      - run: python3 tests/paradis_wild_catch_r109_test.py
+      - run: python3 tools/paradis_wild_catch_r109.py --output norge-villfisk-r109
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: norge-villfisk-r109
+          path: norge-villfisk-r109/
+          retention-days: 30
