@@ -1,0 +1,3 @@
+# R11.9 – næringsprofiler i simulatoren
+
+20 matvareprofiler med 24 felt hver, 476 numeriske kildeverdier og 4 manglende spiselige andeler. 3 numeriske kildeverdier for kamskjell er flagget (omega-3, EPA, DHA). Sammenholder eksakte matvare-ID-er, nærings-ID-er, enheter, kildeversjon og kontrollsummer mellom R11.2 og R11.8. Ingen automatisk bruk i forsyningsberegninger, også for uflaggede verdier. Visningen har én matvarevelger og ett sammenleggbart kort med kilde-ID ved hvert felt. 16 isolerte registerkontroller bestått på de faktiske GitHub-registrene. Nettlesertest lagt til, ikke kjørt. Avhenger av PR #203; ingen ny PR mens køen er blokkert. Ingen nye referanser talt.

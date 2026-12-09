@@ -395,6 +395,16 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.ok((await wasteContext.textContent()).includes('ikke isolert spiselig matsvinn'));
    assert.equal(await page.locator('#food-context-rows [data-food-context-ref]').count(),34);
    await page.locator('#food-context > details > summary').click();
+   await page.waitForFunction(()=>document.querySelectorAll('#nutrition-profile-select option').length===20);
+   assert.ok((await page.locator('#nutrition-profile-status').textContent()).includes('476 numeriske verdier'));
+   await page.locator('#nutrition-profiles > details > summary').click();
+   await page.selectOption('#nutrition-profile-select','04.220');
+   assert.equal(await page.locator('#nutrition-profile-details [data-nutrition-metric]').count(),24);
+   assert.ok((await page.locator('[data-nutrition-metric="edible-part"]').textContent()).includes('Ukjent'));
+   await page.selectOption('#nutrition-profile-select','04.114');
+   assert.ok((await page.locator('#nutrition-profile-details').textContent()).includes('Kildeavvik'));
+   assert.ok((await page.locator('[data-nutrition-metric="epa"]').textContent()).includes('Kildeavvik'));
+   await page.locator('#nutrition-profiles > details > summary').click();
    const simplification=page.locator('#simplification-register');
    await page.waitForFunction(()=>document.querySelectorAll('#simplification-rows article').length===8);
    assert.ok((await simplification.textContent()).includes('ingen dokumenterte gevinster'));
