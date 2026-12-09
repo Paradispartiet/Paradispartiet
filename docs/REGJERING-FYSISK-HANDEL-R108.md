@@ -15,3 +15,7 @@
 - 0207: Kjøtt og spiselig slakteavfall av fjørfe
 
 Ingen selvforsyningsgrad, lokal allokering eller faktisk arbeidstid. Kildeverdier og beregnede grupper holdes adskilt i referansetellingen.
+
+## Første import
+
+[Kjøring 48279859006](https://github.com/Paradispartiet/Paradispartiet/actions/runs/48279859006): 23/23 isolerte tester, arkiv hentet, men skjema avvist. Faktisk CSV-header: AARGANG;IMPEKS;varenr_aar;OBLAND;VNR_M2;M1_SUM;M2_SUM;V_SUM. Importmotoren er korrigert til det observerte varenummerfeltet, og en regresjonstest bruker den faktiske headeren. Mengde- og landkodekontrollene beholdes. Ny kjøring må bekrefte reelle data; ingen handelsmengder registrert ennå.

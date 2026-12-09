@@ -11,6 +11,11 @@ def run(*rows):
     return parse_csv(io.StringIO(HEADER+"\n".join(rows)+"\n"))
 
 class TradeMassTest(unittest.TestCase):
+    def test_actual_source_header(self):
+        raw,groups=parse_csv(io.StringIO("AARGANG;IMPEKS;varenr_aar;OBLAND;VNR_M2;M1_SUM;M2_SUM;V_SUM\n2025;1;10010001;SE;1;10;;20\n"))
+        self.assertEqual(raw[0]["hs8"],"10010001")
+        self.assertEqual(groups[0]["value"],10)
+
     def test_aggregate(self):
         raw,groups=run("2025;1;10010001;SE;1;10;;20","2025;1;10010002;DK;K;20;19;30","2025;2;10010001;SE;1;4;;5")
         self.assertEqual(len(raw),3)

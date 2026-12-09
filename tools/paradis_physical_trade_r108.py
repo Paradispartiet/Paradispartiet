@@ -11,7 +11,7 @@ from urllib.request import Request,urlopen
 from paradis_ssb_services import sha
 
 YEAR="2025"
-FIELDS=("aargang","impeks","varenr","obland","vnr_m2","m1_sum","m2_sum","v_sum")
+FIELDS=("aargang","impeks","varenr_aar","obland","vnr_m2","m1_sum","m2_sum","v_sum")
 KG_CODES=set("1CFGKLMPSUV")
 MAX_ZIP=60_000_000
 MAX_CSV=200_000_000
@@ -41,7 +41,7 @@ def parse_csv(stream):
     for row in reader:
         if None in row or any(v is None for v in row.values()):
             raise ValueError("Invalid CSV row")
-        code=row["varenr"].strip()
+        code=row["varenr_aar"].strip()
         if code[:4] not in PREFIXES:
             continue
         direction=row["impeks"].strip()
