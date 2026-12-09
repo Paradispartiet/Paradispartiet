@@ -1,0 +1,23 @@
+name: Matforsyningsvisning R11.3
+on:
+  pull_request:
+    paths:
+      - 'paradis-food-context*.mjs'
+      - 'tests/paradis-food-context.test.mjs'
+      - 'docs/REGJERING-MATFORBRUK-SVINN-R111.json'
+      - '.github/workflows/matforsyningsvisning-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-food-context*.mjs'
+      - 'tests/paradis-food-context.test.mjs'
+      - 'docs/REGJERING-MATFORBRUK-SVINN-R111.json'
+      - '.github/workflows/matforsyningsvisning-check.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-food-context.test.mjs
