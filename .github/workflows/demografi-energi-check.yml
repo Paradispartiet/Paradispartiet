@@ -1,0 +1,27 @@
+name: Åseral – demografisk energigrunnlag R11.7
+on:
+  pull_request:
+    paths:
+      - 'tools/paradis_ssb_demography_r117.py'
+      - 'tests/paradis_ssb_demography_r117_test.py'
+      - 'paradis-demography-energy.mjs'
+      - 'tests/paradis-demography-energy.test.mjs'
+      - 'docs/REGJERING-DEMOGRAFI-KILDEPLAN-R117.json'
+      - '.github/workflows/demografi-energi-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-demography-energy.test.mjs
+      - run: python3 tests/paradis_ssb_demography_r117_test.py
+      - run: python3 tools/paradis_ssb_demography_r117.py --output aseral-demografi-r117
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aseral-demografi-r117
+          path: aseral-demografi-r117/
+          retention-days: 30
