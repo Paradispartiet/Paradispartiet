@@ -5,6 +5,7 @@ on:
       - tools/paradis_food_composition_r112.py
       - tests/paradis_food_composition_r112_test.py
       - docs/REGJERING-NAERINGSKILDEPLAN-R112.json
+      - docs/REGJERING-NAERINGSREFERANSER-R112.json
       - .github/workflows/naeringsreferanser-check.yml
   workflow_dispatch:
 permissions:

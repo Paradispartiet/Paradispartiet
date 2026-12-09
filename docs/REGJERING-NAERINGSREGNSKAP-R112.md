@@ -7,3 +7,7 @@
 ## Første API-kontroll
 
 [Kjøring 48298723021](https://github.com/Paradispartiet/Paradispartiet/actions/runs/48298723021): 10/10 isolerte tester, 2121 matvarer, 57 næringsstoffdefinisjoner, 568 kilder. Alle 20 matvarenavn ble entydig funnet, men nærings-ID-ene Karbohydrat og Kostfiber var feil. Faktisk metadata bekrefter Karbo og Fiber, begge i gram. Rettet med egen regresjonstest. Ingen næringsverdier er godkjent før ny import.
+
+## Bestått uttrekk
+
+[Kjøring 48320199980](https://github.com/Paradispartiet/Paradispartiet/actions/runs/48320199980): 11/11 tester, 20/20 eksakte matvareprofiler, 136 numeriske verdier, fire manglende spiselige andeler, 28 underliggende kildeobjekter. Rådataenes tre kontrollsummer er identiske med første import. Alle 140 felt lagres med eksakt ID, enhet, status og kilde-ID i [næringsregisteret](REGJERING-NAERINGSREFERANSER-R112.json). Manglende felt teller ikke som kildeverdier. Kildedata datert faktisk hentetid i 2026; ikke merket som 2025-observasjoner. Registeret gir ingen automatisk næringsforsyning. Ny CI kreves.

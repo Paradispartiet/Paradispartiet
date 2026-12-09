@@ -1,4 +1,5 @@
 import sys
+import json
 import unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -50,6 +51,26 @@ class CompositionTest(unittest.TestCase):
         for r in self.run_extract()["rows"]:
             for k in ("physicalSupply","selfSufficiency","actualWorkMinutes","localShare"):
                 self.assertIsNone(r[k])
+    def test_saved_register(self):
+        p=ROOT/"docs/REGJERING-NAERINGSREFERANSER-R112.json"
+        r=json.loads(p.read_text(encoding="utf-8"))
+        self.assertEqual(r["status"],"source-cell-checked-food-composition")
+        self.assertEqual(len(r["rows"]),140)
+        self.assertEqual(len({x["id"] for x in r["rows"]}),140)
+        self.assertEqual(len({x["foodId"] for x in r["rows"]}),20)
+        self.assertEqual(len(r["sourceRecords"]),28)
+        self.assertEqual(sum(x["value"] is not None for x in r["rows"]),136)
+        self.assertEqual(sum(x["value"] is None for x in r["rows"]),4)
+        for x in r["rows"]:
+            if x["value"] is None:
+                self.assertEqual(x["metric"],"edible-part")
+                self.assertEqual(x["status"],"missing")
+            else:
+                self.assertIn(x["sourceId"],r["sourceRecords"])
+                self.assertEqual(x["status"],"source-numeric")
+            self.assertEqual(x["id"],"MVT:"+x["foodId"]+":"+x["metric"])
+            for k in ("physicalSupply","selfSufficiency","actualWorkMinutes","localShare"):
+                self.assertIsNone(x[k])
     def test_plan(self):
         self.assertEqual(len(load_plan(ROOT/"docs/REGJERING-NAERINGSKILDEPLAN-R112.json")["foods"]),20)
 
