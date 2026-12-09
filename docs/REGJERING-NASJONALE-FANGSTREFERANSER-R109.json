@@ -1,0 +1,6229 @@
+{
+  "version": 1,
+  "status": "source-cell-checked-positive-catch-reference",
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48284367601",
+  "sourceCommit": "2fb1249b0c6cd7cf2d8fecd15d60ebc21d0a84f1",
+  "artifact": {
+    "id": 16272468594,
+    "sha256": "3589e7ca9dcac3f95c0e8b984916f237a122ae9ca27c6cd20a54504b05a956df"
+  },
+  "aggregation": "none",
+  "excludedGear": [
+    "90 Oppdrett"
+  ],
+  "selectedSpecies": [
+    "0102001 Norsk vårgytende sild",
+    "0103004 Nordsjøsild",
+    "0104001 Makrell",
+    "0105001 Kolmule",
+    "0201001 Torsk",
+    "0202001 Hyse",
+    "0203001 Sei",
+    "0301001 Blåkveite",
+    "0320068 Kveite",
+    "0501001 Snøkrabbe",
+    "0505001 Dypvannsreke",
+    "0901001 Stortare"
+  ],
+  "source": "https://www.fiskeridir.no/statistikk-tall-og-analyse/data-og-statistikk-om-yrkesfiske/fangst/om-dataene--fangst-offisiell-statistikk",
+  "table": "F06002.px",
+  "endpoint": "https://statistikkbanken.fiskeridir.no/PxWeb/api/v1/no/Fiskeridirektoratet/F_Fiskeri/F_06_Fangst/F_06_Fangst_av_norske_fart%C3%B8y_etter_landingsnasjon_art_og_redskap/F06002.px",
+  "title": "F.06.002 Fangst av norske fartøy etter landingsnasjon, art og redskap (2000-2025)",
+  "region": "NO",
+  "year": "2025",
+  "scope": "norwegian-vessel-wild-catch-round-mass",
+  "retrievedAtUtc": "2026-12-09T10:45:43.340008+00:00",
+  "metadataSha256": "f66471f40eb52de03127d7b845e079f427e1c7fd41f1b2653719ca9917d9f5b2",
+  "querySha256": "99ec2c03c240fff1b927b1ea678ebb215d6dcb411f9c10689de5237213d50d04",
+  "dataSha256": "bfbf95989963a47c11d72cb95508c27837fed442df6fbeb35c7d006c7da67432",
+  "measureDimension": "Statistisk variabel",
+  "yearDimension": "Fangstår",
+  "speciesDimension": "Art",
+  "cells": 9840,
+  "numericCells": 204,
+  "missingCells": 9636,
+  "dimensions": [
+    "Fangstår",
+    "Landingsnasjon",
+    "Art",
+    "Redskap",
+    "Statistisk variabel"
+  ],
+  "actualWorkMinutes": null,
+  "localShare": null,
+  "physicalSupply": null,
+  "selfSufficiency": null,
+  "positiveCells": 199,
+  "zeroCells": 5,
+  "rows": [
+    {
+      "id": "F06002:1",
+      "index": 1,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0102001 Norsk vårgytende sild",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0102001 Norsk vårgytende sild",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 213408.35,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2",
+      "index": 2,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0102001 Norsk vårgytende sild",
+        "Redskap": "12 Landnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0102001 Norsk vårgytende sild",
+        "Redskap": "12 Landnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1772.27,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:6",
+      "index": 6,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0102001 Norsk vårgytende sild",
+        "Redskap": "21 Drivgarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0102001 Norsk vårgytende sild",
+        "Redskap": "21 Drivgarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.44,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:22",
+      "index": 22,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0102001 Norsk vårgytende sild",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0102001 Norsk vårgytende sild",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 25844.01,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:29",
+      "index": 29,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0102001 Norsk vårgytende sild",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0102001 Norsk vårgytende sild",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 68.31,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:42",
+      "index": 42,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 20957.91,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:43",
+      "index": 43,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "12 Landnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "12 Landnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1.47,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:48",
+      "index": 48,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.05,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:61",
+      "index": 61,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 58.79,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:63",
+      "index": 63,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 96009.95,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:64",
+      "index": 64,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "54 Flytetrål par",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "54 Flytetrål par",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 3.2,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:83",
+      "index": 83,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 136080.82,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:84",
+      "index": 84,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "12 Landnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "12 Landnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 555.8,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:87",
+      "index": 87,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "20 Udefinert garn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "20 Udefinert garn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1.96,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:88",
+      "index": 88,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "21 Drivgarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "21 Drivgarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 13.77,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:89",
+      "index": 89,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 20.14,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:90",
+      "index": 90,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "30 Udefinert krokredskap",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "30 Udefinert krokredskap",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.05,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:92",
+      "index": 92,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "32 Andre liner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "32 Andre liner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.04,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:93",
+      "index": 93,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 13.91,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:94",
+      "index": 94,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "34 Dorg/harp/snik",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "34 Dorg/harp/snik",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 738.64,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:97",
+      "index": 97,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "41 Ruser",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "41 Ruser",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.02,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:98",
+      "index": 98,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.59,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:102",
+      "index": 102,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 179.36,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:104",
+      "index": 104,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 18139.43,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:105",
+      "index": 105,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "54 Flytetrål par",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "54 Flytetrål par",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 33.13,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:106",
+      "index": 106,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.02,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:108",
+      "index": 108,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.03,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:111",
+      "index": 111,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 2.43,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:116",
+      "index": 116,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "80 Annet",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0104001 Makrell",
+        "Redskap": "80 Annet",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1.36,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:124",
+      "index": 124,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0105001 Kolmule",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0105001 Kolmule",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 34.92,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:133",
+      "index": 133,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0105001 Kolmule",
+        "Redskap": "32 Andre liner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0105001 Kolmule",
+        "Redskap": "32 Andre liner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.02,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:143",
+      "index": 143,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0105001 Kolmule",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0105001 Kolmule",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 3892.43,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:145",
+      "index": 145,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0105001 Kolmule",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0105001 Kolmule",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 267591.45,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:165",
+      "index": 165,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 75.88,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:166",
+      "index": 166,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "12 Landnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "12 Landnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.44,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:169",
+      "index": 169,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "20 Udefinert garn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "20 Udefinert garn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 3815.79,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:170",
+      "index": 170,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "21 Drivgarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "21 Drivgarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 5.74,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:171",
+      "index": 171,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 46745.14,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:172",
+      "index": 172,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "30 Udefinert krokredskap",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "30 Udefinert krokredskap",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 392.18,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:173",
+      "index": 173,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "31 Flyteline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "31 Flyteline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 391.74,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:174",
+      "index": 174,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "32 Andre liner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "32 Andre liner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 6354.16,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:175",
+      "index": 175,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 6122,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:176",
+      "index": 176,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "34 Dorg/harp/snik",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "34 Dorg/harp/snik",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.7,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:177",
+      "index": 177,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "35 Autoline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "35 Autoline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 15225.39,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:179",
+      "index": 179,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "41 Ruser",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "41 Ruser",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 46.14,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:180",
+      "index": 180,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 352.99,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:182",
+      "index": 182,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "44 Havteiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "44 Havteiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.11,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:183",
+      "index": 183,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "50 Udefinert trål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "50 Udefinert trål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.18,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:184",
+      "index": 184,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 42676.33,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:185",
+      "index": 185,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "52 Bunntrål par",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "52 Bunntrål par",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 2.59,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:186",
+      "index": 186,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 74.95,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:188",
+      "index": 188,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 97.93,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:190",
+      "index": 190,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.41,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:191",
+      "index": 191,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "58 Dobbeltrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "58 Dobbeltrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.35,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:193",
+      "index": 193,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 48151.2,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:198",
+      "index": 198,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "80 Annet",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "80 Annet",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1.06,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:206",
+      "index": 206,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 17.1,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:210",
+      "index": 210,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "20 Udefinert garn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "20 Udefinert garn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 335.21,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:211",
+      "index": 211,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "21 Drivgarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "21 Drivgarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1.83,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:212",
+      "index": 212,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 2061.44,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:213",
+      "index": 213,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "30 Udefinert krokredskap",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "30 Udefinert krokredskap",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 136.47,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:214",
+      "index": 214,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "31 Flyteline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "31 Flyteline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 396.41,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:215",
+      "index": 215,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "32 Andre liner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "32 Andre liner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 5352.42,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:216",
+      "index": 216,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 52.54,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:217",
+      "index": 217,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "34 Dorg/harp/snik",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "34 Dorg/harp/snik",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.15,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:218",
+      "index": 218,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "35 Autoline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "35 Autoline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 10210.86,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:220",
+      "index": 220,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "41 Ruser",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "41 Ruser",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.35,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:221",
+      "index": 221,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 11.12,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:224",
+      "index": 224,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "50 Udefinert trål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "50 Udefinert trål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.04,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:225",
+      "index": 225,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 26899.26,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:226",
+      "index": 226,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "52 Bunntrål par",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "52 Bunntrål par",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1.16,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:227",
+      "index": 227,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 625,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:229",
+      "index": 229,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 39.49,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:230",
+      "index": 230,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "56 Bomtrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "56 Bomtrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 41.52,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:231",
+      "index": 231,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.18,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:232",
+      "index": 232,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "58 Dobbeltrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "58 Dobbeltrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.47,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:234",
+      "index": 234,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 22533.26,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:239",
+      "index": 239,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "80 Annet",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "80 Annet",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.05,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:246",
+      "index": 246,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "10 Udefinert not",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "10 Udefinert not",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 379.49,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:247",
+      "index": 247,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 33980.26,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:248",
+      "index": 248,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "12 Landnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "12 Landnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 103.26,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:251",
+      "index": 251,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "20 Udefinert garn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "20 Udefinert garn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 8999.22,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:252",
+      "index": 252,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "21 Drivgarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "21 Drivgarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 13.63,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:253",
+      "index": 253,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 23616.87,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:254",
+      "index": 254,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "30 Udefinert krokredskap",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "30 Udefinert krokredskap",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 58.88,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:255",
+      "index": 255,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "31 Flyteline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "31 Flyteline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 301.15,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:256",
+      "index": 256,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "32 Andre liner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "32 Andre liner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 757.96,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:257",
+      "index": 257,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 2742.39,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:258",
+      "index": 258,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "34 Dorg/harp/snik",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "34 Dorg/harp/snik",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 2.27,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:259",
+      "index": 259,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "35 Autoline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "35 Autoline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 559.45,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:261",
+      "index": 261,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "41 Ruser",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "41 Ruser",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 3.65,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:262",
+      "index": 262,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 54.21,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:264",
+      "index": 264,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "44 Havteiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "44 Havteiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.02,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:265",
+      "index": 265,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "50 Udefinert trål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "50 Udefinert trål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.57,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:266",
+      "index": 266,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 76078.02,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:267",
+      "index": 267,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "52 Bunntrål par",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "52 Bunntrål par",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 52.78,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:268",
+      "index": 268,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 777.97,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:270",
+      "index": 270,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 173.8,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:272",
+      "index": 272,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.07,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:273",
+      "index": 273,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "58 Dobbeltrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "58 Dobbeltrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 44.76,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:275",
+      "index": 275,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 25078.1,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:280",
+      "index": 280,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "80 Annet",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0203001 Sei",
+        "Redskap": "80 Annet",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 5.09,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:292",
+      "index": 292,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "20 Udefinert garn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "20 Udefinert garn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 596.56,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:294",
+      "index": 294,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1923.65,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:295",
+      "index": 295,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "30 Udefinert krokredskap",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "30 Udefinert krokredskap",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 19.62,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:296",
+      "index": 296,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "31 Flyteline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "31 Flyteline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 90.21,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:297",
+      "index": 297,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "32 Andre liner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "32 Andre liner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 2190.39,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:298",
+      "index": 298,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 26.53,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:300",
+      "index": 300,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "35 Autoline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "35 Autoline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 2156.34,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:303",
+      "index": 303,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.02,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:307",
+      "index": 307,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 4191.68,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:309",
+      "index": 309,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 50.15,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:311",
+      "index": 311,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.01,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:316",
+      "index": 316,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 926.97,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:329",
+      "index": 329,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.16,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:333",
+      "index": 333,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "20 Udefinert garn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "20 Udefinert garn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 105.67,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:334",
+      "index": 334,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "21 Drivgarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "21 Drivgarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.26,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:335",
+      "index": 335,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1469.92,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:336",
+      "index": 336,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "30 Udefinert krokredskap",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "30 Udefinert krokredskap",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 21.82,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:337",
+      "index": 337,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "31 Flyteline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "31 Flyteline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 49.41,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:338",
+      "index": 338,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "32 Andre liner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "32 Andre liner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 470.69,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:339",
+      "index": 339,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 44.48,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:341",
+      "index": 341,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "35 Autoline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "35 Autoline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 218.14,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:343",
+      "index": 343,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "41 Ruser",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "41 Ruser",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.07,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:344",
+      "index": 344,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1.54,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:348",
+      "index": 348,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 196.4,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:349",
+      "index": 349,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "52 Bunntrål par",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "52 Bunntrål par",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.05,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:350",
+      "index": 350,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.32,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:352",
+      "index": 352,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 3.16,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:354",
+      "index": 354,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.02,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:355",
+      "index": 355,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "58 Dobbeltrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "58 Dobbeltrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.01,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:357",
+      "index": 357,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 82.97,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:367",
+      "index": 367,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "85 Håndplukking",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0320068 Kveite",
+        "Redskap": "85 Håndplukking",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.01,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:385",
+      "index": 385,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0501001 Snøkrabbe",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0501001 Snøkrabbe",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 12444.85,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:387",
+      "index": 387,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0501001 Snøkrabbe",
+        "Redskap": "44 Havteiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0501001 Snøkrabbe",
+        "Redskap": "44 Havteiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 985.92,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:426",
+      "index": 426,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0505001 Dypvannsreke",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0505001 Dypvannsreke",
+        "Redskap": "42 Teiner",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 15.16,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:430",
+      "index": 430,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0505001 Dypvannsreke",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0505001 Dypvannsreke",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 189.56,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:432",
+      "index": 432,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0505001 Dypvannsreke",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0505001 Dypvannsreke",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 3.89,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:434",
+      "index": 434,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0505001 Dypvannsreke",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0505001 Dypvannsreke",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 38206.79,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:488",
+      "index": 488,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0901001 Stortare",
+        "Redskap": "83 Taretrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0901001 Stortare",
+        "Redskap": "83 Taretrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 147535.47,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Stortare, egen ikke-mat-referanse. Ikke spiselig mengde.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:490",
+      "index": 490,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0901001 Stortare",
+        "Redskap": "85 Håndplukking",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "NORGE",
+        "Art": "0901001 Stortare",
+        "Redskap": "85 Håndplukking",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.18,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Stortare, egen ikke-mat-referanse. Ikke spiselig mengde.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:1969",
+      "index": 1969,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0102001 Norsk vårgytende sild",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0102001 Norsk vårgytende sild",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 16797.18,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:1990",
+      "index": 1990,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0102001 Norsk vårgytende sild",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0102001 Norsk vårgytende sild",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 838.95,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2010",
+      "index": 2010,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 685.56,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2031",
+      "index": 2031,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 3045.02,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2051",
+      "index": 2051,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0104001 Makrell",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0104001 Makrell",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 4.05,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2057",
+      "index": 2057,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0104001 Makrell",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0104001 Makrell",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.67,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2061",
+      "index": 2061,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0104001 Makrell",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0104001 Makrell",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.13,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2070",
+      "index": 2070,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0104001 Makrell",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0104001 Makrell",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.58,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2072",
+      "index": 2072,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0104001 Makrell",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0104001 Makrell",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 99.25,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2079",
+      "index": 2079,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0104001 Makrell",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0104001 Makrell",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1.36,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2113",
+      "index": 2113,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0105001 Kolmule",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0105001 Kolmule",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 29657.24,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2133",
+      "index": 2133,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0201001 Torsk",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0201001 Torsk",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 5.03,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2139",
+      "index": 2139,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0201001 Torsk",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0201001 Torsk",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 59.06,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2143",
+      "index": 2143,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0201001 Torsk",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0201001 Torsk",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 2.75,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2152",
+      "index": 2152,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0201001 Torsk",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0201001 Torsk",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 176.1,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2157",
+      "index": 2157,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0201001 Torsk",
+        "Redskap": "56 Bomtrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0201001 Torsk",
+        "Redskap": "56 Bomtrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.69,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2158",
+      "index": 2158,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0201001 Torsk",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0201001 Torsk",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1.34,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2161",
+      "index": 2161,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0201001 Torsk",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0201001 Torsk",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 116.35,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2174",
+      "index": 2174,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0202001 Hyse",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0202001 Hyse",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.16,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2180",
+      "index": 2180,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0202001 Hyse",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0202001 Hyse",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1.5,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2193",
+      "index": 2193,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0202001 Hyse",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0202001 Hyse",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 744.33,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2195",
+      "index": 2195,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0202001 Hyse",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0202001 Hyse",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 5.02,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2198",
+      "index": 2198,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0202001 Hyse",
+        "Redskap": "56 Bomtrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0202001 Hyse",
+        "Redskap": "56 Bomtrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 16.35,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2199",
+      "index": 2199,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0202001 Hyse",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0202001 Hyse",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.02,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2202",
+      "index": 2202,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0202001 Hyse",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0202001 Hyse",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 204.16,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2215",
+      "index": 2215,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 7.46,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2221",
+      "index": 2221,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 10.41,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2225",
+      "index": 2225,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "33 Juksa/pilk",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.26,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2234",
+      "index": 2234,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1843.22,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2236",
+      "index": 2236,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 2.57,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2239",
+      "index": 2239,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "56 Bomtrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "56 Bomtrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1.14,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2240",
+      "index": 2240,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "57 Krepsetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 2.73,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2243",
+      "index": 2243,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0203001 Sei",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 215.05,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2303",
+      "index": 2303,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0320068 Kveite",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0320068 Kveite",
+        "Redskap": "22 Settegarn",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1.25,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2316",
+      "index": 2316,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0320068 Kveite",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0320068 Kveite",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 4.35,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2325",
+      "index": 2325,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0320068 Kveite",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "DANMARK",
+        "Art": "0320068 Kveite",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.62,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:2605",
+      "index": 2605,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "FÆRØYENE",
+        "Art": "0105001 Kolmule",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "FÆRØYENE",
+        "Art": "0105001 Kolmule",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 5762.21,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:4081",
+      "index": 4081,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "IRLAND",
+        "Art": "0105001 Kolmule",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "IRLAND",
+        "Art": "0105001 Kolmule",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 40328.22,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:4573",
+      "index": 4573,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "ISLAND",
+        "Art": "0105001 Kolmule",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "ISLAND",
+        "Art": "0105001 Kolmule",
+        "Redskap": "53 Flytetrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 49035.74,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:4728",
+      "index": 4728,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "ISLAND",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "35 Autoline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "ISLAND",
+        "Art": "0301001 Blåkveite",
+        "Redskap": "35 Autoline",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 73.75,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:7914",
+      "index": 7914,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0103004 Nordsjøsild",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.53,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:7955",
+      "index": 7955,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0104001 Makrell",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0104001 Makrell",
+        "Redskap": "11 Snurpenot/ringnot",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 272.71,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:7966",
+      "index": 7966,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0104001 Makrell",
+        "Redskap": "34 Dorg/harp/snik",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0104001 Makrell",
+        "Redskap": "34 Dorg/harp/snik",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 74.18,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:8056",
+      "index": 8056,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0201001 Torsk",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0201001 Torsk",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 15.55,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:8065",
+      "index": 8065,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0201001 Torsk",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0201001 Torsk",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 31.82,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:8097",
+      "index": 8097,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0202001 Hyse",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0202001 Hyse",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 24.22,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:8106",
+      "index": 8106,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0202001 Hyse",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0202001 Hyse",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 185.21,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:8138",
+      "index": 8138,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0203001 Sei",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0203001 Sei",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 67.61,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:8147",
+      "index": 8147,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0203001 Sei",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0203001 Sei",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 51.22,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:8220",
+      "index": 8220,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0320068 Kveite",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0320068 Kveite",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 1.02,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:8229",
+      "index": 8229,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0320068 Kveite",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "STORBRITANNIA",
+        "Art": "0320068 Kveite",
+        "Redskap": "61 Snurrevad",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.72,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:8548",
+      "index": 8548,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "SVERIGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "SVERIGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.03,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:8552",
+      "index": 8552,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "SVERIGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "SVERIGE",
+        "Art": "0201001 Torsk",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 2.72,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:8589",
+      "index": 8589,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "SVERIGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "SVERIGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.2,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:8593",
+      "index": 8593,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "SVERIGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "SVERIGE",
+        "Art": "0202001 Hyse",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 2.38,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:8630",
+      "index": 8630,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "SVERIGE",
+        "Art": "0203001 Sei",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "SVERIGE",
+        "Art": "0203001 Sei",
+        "Redskap": "51 Bunntrål",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 0.08,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:8634",
+      "index": 8634,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "SVERIGE",
+        "Art": "0203001 Sei",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "SVERIGE",
+        "Art": "0203001 Sei",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 3.83,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "F06002:8798",
+      "index": 8798,
+      "codes": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "SVERIGE",
+        "Art": "0505001 Dypvannsreke",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "labels": {
+        "Fangstår": "2025",
+        "Landingsnasjon": "SVERIGE",
+        "Art": "0505001 Dypvannsreke",
+        "Redskap": "55 Reketrål (herunder sputniktrål)",
+        "Statistisk variabel": "Rundvekt (tonn)"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": -1
+      },
+      "value": 223.98,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "quantityKind": "landed-catch-round-mass",
+      "boundary": "Norske fartøy, angitt landingsnasjon, art og redskap. Rundvekt, ikke netto produktvekt, menneskemat eller totalfangst.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    }
+  ]
+}
