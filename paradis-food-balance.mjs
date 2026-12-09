@@ -9,7 +9,14 @@ const groups=[
  ['poultry','Fjørfe',['03551:4'],['0207'],'Slaktevekt versus kjøtt og spiselig slakteavfall; avgrensning må avstemmes.'],
  ['seafood','Fisk og sjømat',[],['0302','0303','0304'],'Solgt oppdrettsmengde og fangstens rundvekt versus produktvekt; fangstuttrekket er ufullstendig og tare er ikke automatisk mat.']
 ];
-const kg=r=>r.unit.base.replace(/\s/g,'').toLowerCase()==='1000tonn'?r.value*1e6:r.unit.base.toLowerCase()==='tonn'?r.value*1000:null;
+// Convert decimal source quantities to kg without binary floating-point noise.
+const kg=r=>{
+ const u=r.unit.base.replace(/\s/g,'').toLowerCase(),factor=u==='1000tonn'?1e6:u==='tonn'?1000:null;
+ if(factor===null)return null;
+ const value=r.value*factor,rounded=Math.round(value);
+ check(Number.isSafeInteger(rounded)&&Math.abs(value-rounded)<1e-6,'Kildemengden kan ikke representeres som hele kg');
+ return rounded;
+};
 export function readFoodBalance(production,trade,catchReg){
  check(production?.region==='NO'&&production.year==='2025'&&production.status==='source-cell-checked-physical-reference'&&production.rows.length===35&&production.missingTables.length===0&&unknown(production,[...nulls,'physicalSupply']),'Ugyldig produksjonsregister');
  check(trade?.region==='NO'&&trade.year==='2025'&&trade.status==='derived-trade-mass-country-audited'&&trade.countryAudit?.count===141&&trade.groups.length===22&&unknown(trade,nulls),'Ugyldig handelsregister');

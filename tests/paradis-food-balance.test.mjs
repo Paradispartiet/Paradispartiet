@@ -20,4 +20,6 @@ assert.throws(()=>readFoodBalance(p,t,{...c,missingCells:0}));
 assert.throws(()=>readFoodBalance({...p,rows:p.rows.map((x,i)=>i===1?{...x,quantityKind:'yield-per-decare'}:x)},t,c));
 assert.throws(()=>readFoodBalance(p,{...t,groups:t.groups.map((x,i)=>i===0?{...x,value:0,missingRows:1}:x)},c));
 assert.throws(()=>readFoodBalance(p,t,{...c,rows:c.rows.map((x,i)=>i===0?{...x,codes:{...x.codes,Redskap:'90 Oppdrett'}}:x)}));
-console.log('R11.0: 18 kontroller bestått');
+assert.ok(r.cards.flatMap(x=>x.production).every(x=>Number.isSafeInteger(x.kg)));
+assert.throws(()=>readFoodBalance({...p,rows:p.rows.map(x=>x.id==='03551:1'?{...x,value:1.0001}:x)},t,c));
+console.log('R11.0: enhets- og registerkontroller bestått');
