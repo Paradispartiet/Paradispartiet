@@ -1,0 +1,27 @@
+name: Norge – fysisk varehandel R10.8
+on:
+  pull_request:
+    paths:
+      - tools/paradis_physical_trade_r108.py
+      - tests/paradis_physical_trade_r108_test.py
+      - docs/REGJERING-FYSISK-HANDEL-KILDEPLAN-R108.json
+      - .github/workflows/nasjonal-fysisk-handel.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-fysisk-handel-r108'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/paradis_ssb_services_test.py
+      - run: python3 tests/paradis_physical_trade_r108_test.py
+      - run: python3 tools/paradis_physical_trade_r108.py --output norge-fysisk-handel-r108
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: norge-fysisk-handel-r108
+          path: norge-fysisk-handel-r108/
+          retention-days: 30

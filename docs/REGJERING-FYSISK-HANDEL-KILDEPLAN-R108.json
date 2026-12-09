@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "year": "2025",
+  "region": "NO",
+  "scope": "national-hs-trade-mass-reference",
+  "source": "https://www.ssb.no/utenriksokonomi/utenrikshandel/artikler/import-og-eksport-alle-land-og-varenummer",
+  "downloadUrl": "https://www.ssb.no/utenriksokonomi/utenrikshandel/artikler/import-og-eksport-alle-land-og-varenummer/_/attachment/download/02f09472-4735-42e5-8c04-f828f02d5e0c%3A8bbf8a22cf5a3cba3e0068cad723ff05dcbe3ac4/Tabell_08801_2025.zip",
+  "sourceStatus": "preliminary-as-labelled-by-SSB",
+  "groups": [
+    {
+      "prefix": "1001",
+      "label": "Hvete og meslin"
+    },
+    {
+      "prefix": "1003",
+      "label": "Bygg"
+    },
+    {
+      "prefix": "1004",
+      "label": "Havre"
+    },
+    {
+      "prefix": "0701",
+      "label": "Poteter, friske eller kjølte"
+    },
+    {
+      "prefix": "0302",
+      "label": "Fisk, fersk eller kjølt (unntatt filet mv.)"
+    },
+    {
+      "prefix": "0303",
+      "label": "Fisk, fryst (unntatt filet mv.)"
+    },
+    {
+      "prefix": "0304",
+      "label": "Fiskefilet og annet fiskekjøtt"
+    },
+    {
+      "prefix": "0201",
+      "label": "Storfekjøtt, ferskt eller kjølt"
+    },
+    {
+      "prefix": "0202",
+      "label": "Storfekjøtt, fryst"
+    },
+    {
+      "prefix": "0203",
+      "label": "Svinekjøtt"
+    },
+    {
+      "prefix": "0207",
+      "label": "Kjøtt og spiselig slakteavfall av fjørfe"
+    }
+  ],
+  "actualWorkMinutes": null,
+  "localShare": null,
+  "selfSufficiency": null
+}
