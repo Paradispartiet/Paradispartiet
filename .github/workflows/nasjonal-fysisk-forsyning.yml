@@ -1,0 +1,27 @@
+name: Norge – fysiske matproduksjonsreferanser R10.7
+on:
+  pull_request:
+    paths:
+      - tools/paradis_ssb_physical_r107.py
+      - tests/paradis_ssb_physical_r107_test.py
+      - docs/REGJERING-FYSISK-KILDEPLAN-R107.json
+      - .github/workflows/nasjonal-fysisk-forsyning.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-fysisk-forsyning-r107'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/paradis_ssb_services_test.py
+      - run: python3 tests/paradis_ssb_physical_r107_test.py
+      - run: python3 tools/paradis_ssb_physical_r107.py --output norge-fysisk-r107
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: norge-fysisk-r107
+          path: norge-fysisk-r107/
+          retention-days: 30

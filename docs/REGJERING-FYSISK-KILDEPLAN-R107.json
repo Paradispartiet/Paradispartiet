@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "region": "NO",
+  "year": "2025",
+  "scope": "national-physical-production-reference",
+  "targets": [
+    {
+      "id": "07479",
+      "provider": "SSB",
+      "url": "https://www.ssb.no/statbank/table/07479/",
+      "api": "https://data.ssb.no/api/v0/no/table/07479/",
+      "title": "Kornavling (1 000 tonn)",
+      "taskId": "MAT-01",
+      "boundary": "Avling, ikke spiselig mengde. Kornarter og totaler overlapper.",
+      "status": "source-identified-not-extracted"
+    },
+    {
+      "id": "07480",
+      "provider": "SSB",
+      "url": "https://www.ssb.no/statbank/table/07480/",
+      "api": "https://data.ssb.no/api/v0/no/table/07480/",
+      "title": "Avling per dekar (kg)",
+      "taskId": "MAT-01",
+      "boundary": "Avling per areal, ikke totalproduksjon.",
+      "status": "source-identified-not-extracted"
+    },
+    {
+      "id": "03551",
+      "provider": "SSB",
+      "url": "https://www.ssb.no/statbank/table/03551/",
+      "api": "https://data.ssb.no/api/v0/no/table/03551/",
+      "title": "Slakt godkjent til folkemat, etter type slakt (tonn)",
+      "taskId": "MAT-03",
+      "boundary": "Godkjent slaktevekt, ikke spiselig sluttprodukt eller forbruk.",
+      "status": "source-identified-not-extracted"
+    },
+    {
+      "id": "13648",
+      "provider": "SSB",
+      "url": "https://www.ssb.no/statbank/table/13648/",
+      "api": "https://data.ssb.no/api/v0/no/table/13648/",
+      "title": "Potet- og grovfôravlinger",
+      "taskId": "MAT-01",
+      "boundary": "Avling og areal er ulike størrelser; grovfôr er ikke mat til mennesker.",
+      "status": "source-identified-not-extracted"
+    },
+    {
+      "id": "A06001",
+      "provider": "Fiskeridirektoratet",
+      "url": "https://statistikkbanken.fiskeridir.no/PxWeb/pxweb/no/Fiskeridirektoratet/Fiskeridirektoratet__A_Akvakultur__A_06_Salg/A06001.px/",
+      "api": "https://statistikkbanken.fiskeridir.no/PxWeb/api/v1/no/Fiskeridirektoratet/Fiskeridirektoratet__A_Akvakultur__A_06_Salg/A06001.px",
+      "title": "Salg av oppdrettet fisk, bløtdyr, krepsdyr, pigghuder og alger",
+      "taskId": "MAT-02",
+      "boundary": "Solgt mengde, ikke total biologisk produksjon eller norsk forbruk. Fisk i rundvekt etter sulting og bløgging; artsgrupper kan overlappe.",
+      "status": "source-identified-not-extracted"
+    }
+  ],
+  "actualWorkMinutes": null,
+  "localShare": null,
+  "physicalSupply": null,
+  "selfSufficiency": null
+}
