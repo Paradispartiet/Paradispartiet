@@ -1,0 +1,27 @@
+name: Fysisk matregnskap R11.0
+on:
+  pull_request:
+    paths:
+      - 'paradis-food-balance*.mjs'
+      - 'tests/paradis-food-balance.test.mjs'
+      - 'docs/REGJERING-NASJONALE-FYSISKE-REFERANSER-R107.json'
+      - 'docs/REGJERING-NASJONALE-HANDELSMENGDER-R108.json'
+      - 'docs/REGJERING-NASJONALE-FANGSTREFERANSER-R109.json'
+      - '.github/workflows/fysisk-matregnskap-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-food-balance*.mjs'
+      - 'tests/paradis-food-balance.test.mjs'
+      - 'docs/REGJERING-NASJONALE-FYSISKE-REFERANSER-R107.json'
+      - 'docs/REGJERING-NASJONALE-HANDELSMENGDER-R108.json'
+      - 'docs/REGJERING-NASJONALE-FANGSTREFERANSER-R109.json'
+      - '.github/workflows/fysisk-matregnskap-check.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-food-balance.test.mjs
