@@ -1,0 +1,21 @@
+name: Matvarebalanse R11.4
+on:
+  pull_request:
+    paths:
+      - 'paradis-food-stream.mjs'
+      - 'tests/paradis-food-stream.test.mjs'
+      - '.github/workflows/matvarebalanse-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-food-stream.mjs'
+      - 'tests/paradis-food-stream.test.mjs'
+      - '.github/workflows/matvarebalanse-check.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-food-stream.test.mjs

@@ -1,0 +1,5 @@
+# R11.4 – avstemming av enkeltvarestrømmer
+
+Beregner kun massebalanse for én produktavgrensning med samme vektgrunnlag, periode, geografi og systemgrense. Inngang: produksjon, import/tilførsel og åpningslager. Utgang: eksport/utførsel, sluttlager, fôr, såvarer, utgang til bearbeiding, tap, annen ikke-matbruk og eksplisitt registrert mengde til menneskemat. Bearbeiding er utgang fra dette produktet, ikke nytt produkt i samme regnskap. Alle 11 felt må være eksplisitt angitt i hele kg, med unik post-ID og forklaring. Null er tillatt med begrunnelse; manglende verdier er ikke null. Ved observert grunnlag kreves kildereferanse, lokator og kvalitetskontroll for hver post. Dette validerer dokumentasjonsfeltene, ikke uavhengig sannhet i oppgitte kilder. Uavstemt rest blir aldri automatisk mat. Overlapp og vektgrunnlag krever eksplisitt kontroll.
+
+27 syntetiske tester. Ingen nye samfunnsdata, ingen automatiske tall fra R10.7–R11.2. Ingen beregnet selvforsyningsgrad, lokal andel, faktisk arbeidstid eller ernæringsforsyning. Motoren er et grunnlag for senere produktspesifikk kobling; ingen ny UI i denne pakken.
