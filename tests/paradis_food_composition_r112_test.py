@@ -13,6 +13,12 @@ class CompositionTest(unittest.TestCase):
         self.food={"foodId":"01.001","foodName":"Testmat, rå","foodGroupId":"1","calories":{"quantity":120,"unit":"kcal","sourceId":"s"},"ediblePart":{"percent":90,"sourceId":"s"},"constituents":[{"nutrientId":k,"quantity":10,"unit":u,"sourceId":"s"} for k,u in METRICS.values()]}
     def run_extract(self,food=None):
         return extract(self.plan,[self.food] if food is None else food,self.nutrients,self.sources)
+    def test_observed_api_nutrient_ids(self):
+        self.assertEqual(METRICS["carbohydrate"],("Karbo","g"))
+        self.assertEqual(METRICS["fiber"],("Fiber","g"))
+        self.assertEqual(METRICS["protein"],("Protein","g"))
+        self.assertEqual(METRICS["fat"],("Fett","g"))
+        self.assertEqual(METRICS["water"],("Vann","g"))
     def test_exact(self):
         r=self.run_extract()
         self.assertEqual(len(r["rows"]),7)

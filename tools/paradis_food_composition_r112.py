@@ -9,7 +9,7 @@ from urllib.request import Request,urlopen
 
 BASE="https://www.matvaretabellen.no/api/nb/"
 KEYS=("foods","nutrients","sources")
-METRICS={"protein":("Protein","g"),"fat":("Fett","g"),"carbohydrate":("Karbohydrat","g"),"fiber":("Kostfiber","g"),"water":("Vann","g")}
+METRICS={"protein":("Protein","g"),"fat":("Fett","g"),"carbohydrate":("Karbo","g"),"fiber":("Fiber","g"),"water":("Vann","g")}
 NULLS={"physicalSupply":None,"selfSufficiency":None,"actualWorkMinutes":None,"localShare":None}
 MAX_BYTES=50_000_000
 

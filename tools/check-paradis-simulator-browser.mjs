@@ -375,6 +375,16 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.locator('#regional-filter').selectOption('missing');
    assert.equal(await page.locator('#regional-rows article').count(),20);
    await page.locator('#regional-coverage > details > summary').click();
+   await page.waitForFunction(()=>document.querySelectorAll('#food-balance-rows article').length===6);
+   assert.ok((await page.locator('#food-balance-status').textContent()).includes('199 positive fangstceller'));
+   await page.locator('#food-balance > details > summary').click();
+   const grain=page.locator('[data-food-balance-id="grain"]');
+   assert.ok((await grain.textContent()).includes('Faktisk tilgjengelig menneskemat: ukjent'));
+   await grain.locator('details').nth(1).locator('summary').click();
+   assert.ok((await grain.textContent()).includes('1001'));
+   const fish=page.locator('[data-food-balance-id="seafood"]');
+   assert.ok((await fish.textContent()).includes('199 positive fangstceller'));
+   await page.locator('#food-balance > details > summary').click();
    const simplification=page.locator('#simplification-register');
    await page.waitForFunction(()=>document.querySelectorAll('#simplification-rows article').length===8);
    assert.ok((await simplification.textContent()).includes('ingen dokumenterte gevinster'));
