@@ -64,7 +64,11 @@ class TradeMassTest(unittest.TestCase):
         self.assertEqual(len(r["groups"]),22)
         self.assertEqual(len({g["id"] for g in r["groups"]}),22)
         self.assertEqual(sum(g["sourceRows"] for g in r["groups"]),2841)
-        self.assertEqual(r["countryAudit"],"pending")
+        self.assertEqual(r["countryAudit"]["classification"],100)
+        self.assertEqual(r["countryAudit"]["date"],"2025-12-31")
+        self.assertEqual(r["countryAudit"]["count"],141)
+        self.assertEqual(len(r["countryAudit"]["codes"]),141)
+        self.assertRegex(r["countryAudit"]["sha256"],r"^[a-f0-9]{64}$")
         for g in r["groups"]:
             self.assertEqual(g["unit"],"kg")
             self.assertIsNone(g["selfSufficiency"])
