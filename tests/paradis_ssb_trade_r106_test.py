@@ -44,6 +44,29 @@ class TradeTest(unittest.TestCase):
         self.meta["variables"].append(var("Region", ["42"], ["Agder"]))
         with self.assertRaises(ValueError): query_trade(self.meta, self.plan)
 
+    def test_reference_reconciliation(self):
+        reg=json.loads((ROOT/"docs/REGJERING-NASJONAL-FORSYNINGSHANDEL-R106.json").read_text(encoding="utf-8"))
+        base=json.loads((ROOT/"docs/REGJERING-NASJONALE-REFERANSER-R105.json").read_text(encoding="utf-8"))
+        refs={r["id"]:r for r in base["rows"] if r["table"]=="08819"}
+        self.assertEqual(len(reg["groups"]),49)
+        self.assertEqual(len({g["exportReference"]["id"] for g in reg["groups"]}),49)
+        self.assertEqual({g["baselineId"] for g in reg["groups"]},set(refs))
+        for g in reg["groups"]:
+            i,e=g["importVerification"],g["exportReference"]
+            old=refs[g["baselineId"]]
+            self.assertEqual(i["value"],old["value"])
+            self.assertEqual(i["codes"],old["codes"])
+            self.assertEqual(i["unit"],old["unit"])
+            self.assertTrue(i["baselineMatched"])
+            self.assertEqual(e["codes"],{**i["codes"],"ImpEks":"2"})
+            self.assertEqual(e["unit"],i["unit"])
+            self.assertEqual(e["labels"]["SITC"],g["label"])
+            self.assertIsNone(g["actualWorkMinutes"])
+            self.assertIsNone(g["localShare"])
+            self.assertIsNone(g["physicalSupply"])
+        total=next(g for g in reg["groups"] if g["code"]=="-")
+        self.assertEqual(total["exportReference"]["value"]-total["importVerification"]["value"],660852434)
+
     def test_no_allocation(self):
         self.plan["physicalSupply"] = 0
         with tempfile.TemporaryDirectory() as d:

@@ -1,0 +1,2660 @@
+{
+  "version": 1,
+  "status": "source-cell-checked-national-context",
+  "region": "NO",
+  "year": "2025",
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48166479209",
+  "sourceCommit": "12679af3941a3d4c041774fe6478dd18c234bf3c",
+  "artifact": {
+    "id": 16226335632,
+    "sha256": "1b2216e808d5139148db5428b1b5a2776fb9958b21706f6ac8b2d79fe1f4e6f2"
+  },
+  "tables": {
+    "14669": {
+      "title": "14669: Offentlig forvaltnings utgifter (mill. kr), etter sektor, art, formål, statistikkvariabel og år",
+      "sha256": "8dbe8560c8aa0f3152534d00c3c238b0a39f9016645ef08a48a94664d5b4fa2b",
+      "url": "https://www.ssb.no/statbank/table/14669/"
+    },
+    "07345": {
+      "title": "07345: Solgt produksjon av varer for store foretak i industri, etter prodcomkode, statistikkvariabel og år",
+      "sha256": "57ac52ae404efbc650874a1479470cced9e37be3667206d0230eb02165c5cae3",
+      "url": "https://www.ssb.no/statbank/table/07345/"
+    },
+    "08819": {
+      "title": "08819: Utenrikshandel med varer (1 000 kr), etter import/eksport, varegruppe, statistikkvariabel og år",
+      "sha256": "7f3589f0fbd400ed463226f1ae8162b5d8769bfb925dd660b83856a87d13fc1b",
+      "url": "https://www.ssb.no/statbank/table/08819/"
+    }
+  },
+  "rows": [
+    {
+      "id": "07345:0",
+      "table": "07345",
+      "index": 0,
+      "codes": {
+        "ProdCom": "05_07_08_09.9",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Bergverksdrift",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 10416466,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:2",
+      "table": "07345",
+      "index": 2,
+      "codes": {
+        "ProdCom": "05_07_08_09.9_10-33",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Industri og bergverksdrift",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 966287417,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:4",
+      "table": "07345",
+      "index": 4,
+      "codes": {
+        "ProdCom": "10-12",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Nærings-, drikkevare- og tob.ind.",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 292549114,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:6",
+      "table": "07345",
+      "index": 6,
+      "codes": {
+        "ProdCom": "10-33",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Industri",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 955870951,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:8",
+      "table": "07345",
+      "index": 8,
+      "codes": {
+        "ProdCom": "13-15",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Tekstil-, bekledn.-, lærvareind.",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 4889425,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:10",
+      "table": "07345",
+      "index": 10,
+      "codes": {
+        "ProdCom": "16",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Trelast- og trevareindustri",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 28273663,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:12",
+      "table": "07345",
+      "index": 12,
+      "codes": {
+        "ProdCom": "17",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Papir- og papirvareindustri",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 17933289,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:14",
+      "table": "07345",
+      "index": 14,
+      "codes": {
+        "ProdCom": "18",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Trykking, grafisk industri",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 4284394,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:16",
+      "table": "07345",
+      "index": 16,
+      "codes": {
+        "ProdCom": "19-21",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Oljeraff., kjemisk farmas. industri",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 131096716,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:18",
+      "table": "07345",
+      "index": 18,
+      "codes": {
+        "ProdCom": "22",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Gummivare- og plastindustri",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 12857257,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:20",
+      "table": "07345",
+      "index": 20,
+      "codes": {
+        "ProdCom": "23",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Mineralproduktindustri",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 21584309,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:22",
+      "table": "07345",
+      "index": 22,
+      "codes": {
+        "ProdCom": "24",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Metallindustri",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 68767435,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:24",
+      "table": "07345",
+      "index": 24,
+      "codes": {
+        "ProdCom": "25",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Metallvareindustri",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 76105523,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:26",
+      "table": "07345",
+      "index": 26,
+      "codes": {
+        "ProdCom": "26-27",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Data-, elektrisk utstyrsindustri",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 58471935,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:28",
+      "table": "07345",
+      "index": 28,
+      "codes": {
+        "ProdCom": "28",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Maskinindustri",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 45129481,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:30",
+      "table": "07345",
+      "index": 30,
+      "codes": {
+        "ProdCom": "29-30",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Annen verkstedsindustri (unntatt 30.1)",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 8030740,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:32",
+      "table": "07345",
+      "index": 32,
+      "codes": {
+        "ProdCom": "30.1",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Bygging av skip og oljeplattformer",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 118984805,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:34",
+      "table": "07345",
+      "index": 34,
+      "codes": {
+        "ProdCom": "31-32",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Møbel- og annen industri",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 10904553,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "07345:36",
+      "table": "07345",
+      "index": 36,
+      "codes": {
+        "ProdCom": "33",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ProdCom": "Maskinreparasjon og -installasjon",
+        "ContentsCode": "Solgt egenproduksjon, verdi (1000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 kr",
+        "decimals": 0
+      },
+      "value": 56008312,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Solgt egenproduksjon, store foretak. Totaler og industrigrupper overlapper. Ikke fysisk produksjon eller arbeidsinnsats."
+    },
+    {
+      "id": "08819:0",
+      "table": "08819",
+      "index": 0,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "-",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Varer i alt",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 1117938305,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:10",
+      "table": "08819",
+      "index": 10,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "034",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Fisk, fersk, kjølt el. fryst",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 5654434,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:11",
+      "table": "08819",
+      "index": 11,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "035",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Fisk, tørket, saltet, i saltlake el. røkt",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 100592,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:12",
+      "table": "08819",
+      "index": 12,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "036",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Krepsdyr og bløtdyr",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 863505,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:13",
+      "table": "08819",
+      "index": 13,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "037",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Fisk, krepsdyr, bløtdyr og andre virvelløse sjødyr, tilberedt eller konservert, i.e.n.",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 1480817,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:14",
+      "table": "08819",
+      "index": 14,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "041",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Hvete (herunder triticum spelta), umalt",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 1244434,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:15",
+      "table": "08819",
+      "index": 15,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "042",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Ris",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 524229,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:16",
+      "table": "08819",
+      "index": 16,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "043",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Bygg, umalt",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 52539,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:17",
+      "table": "08819",
+      "index": 17,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "044",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Mais (unntatt sukkermais), umalt",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 318924,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:18",
+      "table": "08819",
+      "index": 18,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "045",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Annet korn, umalt",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 142577,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:22",
+      "table": "08819",
+      "index": 22,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "054",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Grønnsaker, friske, kjølte, fryste eller midlertidig konserverte (herunder tørkede belgfrukter), røtter, knoller og andre spiselige grønnsakprodukter, i.e.n., friske eller tørkede",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 5627274,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:24",
+      "table": "08819",
+      "index": 24,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "057",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Frukter og nøtter, unntatt oljenøtter, friske eller tørkede",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 9608603,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:27",
+      "table": "08819",
+      "index": 27,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "061",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Sukker, melasse og honning",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 1351111,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:34",
+      "table": "08819",
+      "index": 34,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "081",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Dyrefor (unntatt umalt korn)",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 20001385,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:105",
+      "table": "08819",
+      "index": 105,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "541",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Medisinske og farmasøytiske produkter, unntatt medikamenter som hører under gruppe 542",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 14039646,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:106",
+      "table": "08819",
+      "index": 106,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "542",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Legemidler, herunder veterinære legemidler",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 21984334,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:137",
+      "table": "08819",
+      "index": 137,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "651",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Tekstilgarn",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 1454026,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:138",
+      "table": "08819",
+      "index": 138,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "652",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Vevnader av bomull",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 81528,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:139",
+      "table": "08819",
+      "index": 139,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "653",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Vevnader av syntetiske eller kunstige tekstilfibrer",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 249760,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:146",
+      "table": "08819",
+      "index": 146,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "661",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Kalk, sement og bygningsmaterialer (unntatt glass og leirvarer)",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 1903212,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:156",
+      "table": "08819",
+      "index": 156,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "674",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Flatvalsede produkter av jern eller ulegert stål, med plettering, belegg eller overdrag",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 1090102,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:163",
+      "table": "08819",
+      "index": 163,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "682",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Kopper",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 3327155,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:165",
+      "table": "08819",
+      "index": 165,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "684",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Aluminium",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 8305821,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:170",
+      "table": "08819",
+      "index": 170,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "691",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Konstruksjoner og deler til disse av jern, stål eller aluminium",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 20245819,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:177",
+      "table": "08819",
+      "index": 177,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "699",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Varer av uedle metaller, i.e.n.",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 14996540,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:180",
+      "table": "08819",
+      "index": 180,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "713",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Stempeldrevne forbrenningsmotorer og deler dertil, i.e.n.",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 3512791,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:182",
+      "table": "08819",
+      "index": 182,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "716",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Roterende elektriske maskiner og apparater og deler dertil, i.e.n.",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 5280289,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:184",
+      "table": "08819",
+      "index": 184,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "721",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Landbruksmaskiner (unntatt traktorer) og deler dertil",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 4852159,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:185",
+      "table": "08819",
+      "index": 185,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "722",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Traktorer (unntatt de som hører under varepostene 744.14 og 744.15)",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 2455317,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:186",
+      "table": "08819",
+      "index": 186,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "723",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Anleggsmaskiner og -utstyr samt deler dertil",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 14566632,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:191",
+      "table": "08819",
+      "index": 191,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "728",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Andre maskiner og utstyr for spesielle industrier, og deler dertil, i.e.n.",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 11521713,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:196",
+      "table": "08819",
+      "index": 196,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "741",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Varme- og kjøleutstyr, samt deler dertil, i.e.n.",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 11442562,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:197",
+      "table": "08819",
+      "index": 197,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "742",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Pumper for væsker, også med måleutstyr: væskeelevatorer: deler til slike pumper og væskeelevatorer",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 5362085,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:198",
+      "table": "08819",
+      "index": 198,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "743",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Pumper (unntatt pumper for væsker), luft- eller andre gasskompressorer og vifter: ventilasjons- eller resirkulasjonshetter med innebygd vifte, også med filter: sentrifuger: apparater for filtrering eller rensing: samt deler dertil",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 11396536,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:199",
+      "table": "08819",
+      "index": 199,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "744",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Mekanisk utstyr for håndtering av gods, samt deler dertil, i.e.n.",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 12972930,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:200",
+      "table": "08819",
+      "index": 200,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "745",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Andre ikke-elektriske maskiner, apparater og verktøy, samt deler dertil, i.e.n.",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 4197834,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:206",
+      "table": "08819",
+      "index": 206,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "752",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Automatiske databehandlingsmaskiner og enheter dertil: magnetiske eller optiske lesere, maskiner for overføring av data til databærere i kodet form samt maskiner for bearbeiding av slike data, i.e.n.",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 36915978,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:207",
+      "table": "08819",
+      "index": 207,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "759",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Deler og tilbehør (unntatt deksler, bærekasser og liknende) som utelukkende eller fortrinnsvis kan brukes til maskiner som hører under gruppene 751 og 752",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 4273571,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:211",
+      "table": "08819",
+      "index": 211,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "764",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Telekommunikasjonsutstyr, i.e.n., og deler, i.e.n., samt tilbehør for apparater og utstyr som hører under hovedgruppe 76",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 33892628,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:213",
+      "table": "08819",
+      "index": 213,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "772",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Elektriske apparater til å slutte, bryte, sikre eller forbinde elektr. Strømkretser (f.eks. Brytere, releer, sikringer etc.); elektr. Motstandere, unnt. Hetelegemer; trykte kretser; bryter- og kontrolltavler o.l., utstyrt med to eller flere app. Til å slutte, bryte, sikre eller forbinde elektr. Strømkretser (unnt. Velgere u. Undergr. 764.1)",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 16382026,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:214",
+      "table": "08819",
+      "index": 214,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "773",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Utstyr for overføring av elektrisitet, i.e.n.",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 9303087,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:218",
+      "table": "08819",
+      "index": 218,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "778",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Elektriske maskiner og apparater, i.e.n.",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 17945549,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:219",
+      "table": "08819",
+      "index": 219,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "781",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Biler og andre motorkjøretøyer hovedsakelig konstruert for transport av personer (unntatt kjøretøyer for kollektivtransport), herunder stasjonsvogner og racerbiler",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 75830080,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:220",
+      "table": "08819",
+      "index": 220,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "782",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Motorkjøretøyer for transport av gods og kjøretøyer for spesielle formål",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 20506179,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:222",
+      "table": "08819",
+      "index": 222,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "784",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Deler og tilbehør til motorkjøretøyer som hører under gruppene 722, 781, 782 og 783",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 11541510,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:223",
+      "table": "08819",
+      "index": 223,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "785",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Motorsykler (herunder mopeder) og sykler, også med motor): invalidevogner",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 4296342,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:242",
+      "table": "08819",
+      "index": 242,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "872",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Instrumenter og apparater, i.e.n., til medisinsk, kirurgisk, dental eller veterinær bruk",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 7271883,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:244",
+      "table": "08819",
+      "index": 244,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "874",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Instrumenter og apparater for måling, analyse og kontroll, i.e.n.",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 18850480,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "08819:252",
+      "table": "08819",
+      "index": 252,
+      "codes": {
+        "ImpEks": "1",
+        "SITC": "893",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ImpEks": "Import",
+        "SITC": "Varer, i.e.n., av plast",
+        "ContentsCode": "Verdi",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 13730469,
+      "status": null,
+      "relatedTaskId": "DIG-01",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Vareimport i kroner, ikke fysisk mengde, eksport, selvforsyningsgrad eller lokal leveranse. Fiskeriimport er handelskontekst, ikke norsk fangst."
+    },
+    {
+      "id": "14669:0",
+      "table": "14669",
+      "index": 0,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B1",
+        "Formaal": "0",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Lønnskostnader",
+        "Formaal": "Alle formål",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 714945,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:1",
+      "table": "14669",
+      "index": 1,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B1",
+        "Formaal": "01",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Lønnskostnader",
+        "Formaal": "Alminnelig offentlig tjenesteyting",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 51005,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:10",
+      "table": "14669",
+      "index": 10,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B1",
+        "Formaal": "02",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Lønnskostnader",
+        "Formaal": "Forsvar",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 33109,
+      "status": null,
+      "relatedTaskId": "VER-05",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:16",
+      "table": "14669",
+      "index": 16,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B1",
+        "Formaal": "03",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Lønnskostnader",
+        "Formaal": "Offentlig orden og trygghet",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 36933,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:23",
+      "table": "14669",
+      "index": 23,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B1",
+        "Formaal": "04",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Lønnskostnader",
+        "Formaal": "Næringsøkonomiske formål",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 32720,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:37",
+      "table": "14669",
+      "index": 37,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B1",
+        "Formaal": "05",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Lønnskostnader",
+        "Formaal": "Miljøvern",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 8164,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:44",
+      "table": "14669",
+      "index": 44,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B1",
+        "Formaal": "06",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Lønnskostnader",
+        "Formaal": "Bolig og nærmiljø",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 9056,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:51",
+      "table": "14669",
+      "index": 51,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B1",
+        "Formaal": "07",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Lønnskostnader",
+        "Formaal": "Helse",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 186132,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:58",
+      "table": "14669",
+      "index": 58,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B1",
+        "Formaal": "08",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Lønnskostnader",
+        "Formaal": "Fritid, kultur og religion",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 25698,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:65",
+      "table": "14669",
+      "index": 65,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B1",
+        "Formaal": "09",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Lønnskostnader",
+        "Formaal": "Utdanning",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 146601,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:74",
+      "table": "14669",
+      "index": 74,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B1",
+        "Formaal": "10",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Lønnskostnader",
+        "Formaal": "Sosial beskyttelse",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 185527,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:84",
+      "table": "14669",
+      "index": 84,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B2",
+        "Formaal": "0",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Kjøp av varer og tjenester",
+        "Formaal": "Alle formål",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 379789,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:85",
+      "table": "14669",
+      "index": 85,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B2",
+        "Formaal": "01",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Kjøp av varer og tjenester",
+        "Formaal": "Alminnelig offentlig tjenesteyting",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 43329,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:94",
+      "table": "14669",
+      "index": 94,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B2",
+        "Formaal": "02",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Kjøp av varer og tjenester",
+        "Formaal": "Forsvar",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 30212,
+      "status": null,
+      "relatedTaskId": "VER-05",
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:100",
+      "table": "14669",
+      "index": 100,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B2",
+        "Formaal": "03",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Kjøp av varer og tjenester",
+        "Formaal": "Offentlig orden og trygghet",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 15390,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:107",
+      "table": "14669",
+      "index": 107,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B2",
+        "Formaal": "04",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Kjøp av varer og tjenester",
+        "Formaal": "Næringsøkonomiske formål",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 85187,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:121",
+      "table": "14669",
+      "index": 121,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B2",
+        "Formaal": "05",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Kjøp av varer og tjenester",
+        "Formaal": "Miljøvern",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 19301,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:128",
+      "table": "14669",
+      "index": 128,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B2",
+        "Formaal": "06",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Kjøp av varer og tjenester",
+        "Formaal": "Bolig og nærmiljø",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 14067,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:135",
+      "table": "14669",
+      "index": 135,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B2",
+        "Formaal": "07",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Kjøp av varer og tjenester",
+        "Formaal": "Helse",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 79285,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:142",
+      "table": "14669",
+      "index": 142,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B2",
+        "Formaal": "08",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Kjøp av varer og tjenester",
+        "Formaal": "Fritid, kultur og religion",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 19414,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:149",
+      "table": "14669",
+      "index": 149,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B2",
+        "Formaal": "09",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Kjøp av varer og tjenester",
+        "Formaal": "Utdanning",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 39887,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    },
+    {
+      "id": "14669:158",
+      "table": "14669",
+      "index": 158,
+      "codes": {
+        "Sektor": "C_OFF",
+        "Art": "B2",
+        "Formaal": "10",
+        "ContentsCode": "Belop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Sektor": "Offentlig forvaltning",
+        "Art": "Kjøp av varer og tjenester",
+        "Formaal": "Sosial beskyttelse",
+        "ContentsCode": "Beløp",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. kr",
+        "decimals": 0
+      },
+      "value": 33718,
+      "status": null,
+      "relatedTaskId": null,
+      "scope": "national-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Offentlig forvaltning, alle sektorer, avgrenset kostnadsart og formål. Ikke bare statlige utgifter; totaler og formål overlapper. Ikke arbeidstid."
+    }
+  ],
+  "importSummary": {
+    "tables": 3,
+    "cells": 3336,
+    "numericCells": 2039,
+    "missingCells": 1297
+  },
+  "actualWorkMinutes": null,
+  "localShare": null,
+  "missingSources": [
+    "Fiskeridirektoratet fangst",
+    "Fiskeridirektoratet akvakultur",
+    "SSB 08819 eksport – ikke i avgrenset loggutvalg"
+  ]
+}
