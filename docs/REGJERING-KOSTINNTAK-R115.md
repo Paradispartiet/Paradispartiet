@@ -1,0 +1,9 @@
+# R11.5 – rapportert kostinntak, Norkost 4
+
+129 manuelt kildekontrollerte gjennomsnittsverdier (111 nærings-/inntaksreferanser fra tabell 36, 18 matvareverdier fra tabell 10). 43 måleområder, tre publiserte grupper: alle, menn og kvinner. 111 standardavvik lagres som metadata, ikke som nye referanser. Fullkorn forekommer i begge tabellene og registreres bare fra tabell 36. Kildene er lest 9. desember 2026. Tallene er avrundede, publiserte undersøkelsesestimater, ikke direkte måling av nasjonalt forbruk.
+
+- [Norkost 4, tabell 36](https://www.helsedirektoratet.no/rapporter/norkost-4/tabeller/inntak-av-energi-og-naeringsstoffer): gjennomsnitt per dag, kosttilskudd inkludert; SD er standardavvik, ikke konfidensintervall. Gruppene overlapper. Fettundergrupper, sukker, salt og natrium er ikke additive. Vitamin D er publisert med aldersavhengige fotnoter i originaltabellen; anbefalte verdier importeres ikke.
+- [Utviklingen i norsk kosthold 2026, tabell 10](https://www.helsedirektoratet.no/rapporter/utviklingen-i-norsk-kosthold-2026/norkost-4-og-kostradene): rapportert inntak per dag eller uke, kjøtt og fisk i tilberedt vekt. Fet fisk er del av fisk totalt; bearbeidet kjøtt overlapper rødt kjøtt. Ingen samlet sum.
+- [Norkost 4, sammendrag](https://www.helsedirektoratet.no/rapporter/norkost-4/sammendrag): 1964 voksne 18–80 år, 40 % deltakelse, to 24-timers kostintervjuer, datainnsamling august 2022–oktober 2023.
+
+Undersøkelsen gir et annet grunnlag enn engrosforsyningen i 2025, og gjelder ikke barn eller personer over 80. Gjennomsnitt er ikke individuelle behov eller anbefalinger. Ingen lokal allokering, omregning til nasjonale totaler, målt arbeidsinnsats eller selvforsyningsgrad. Kildeverdier beholdes separat fra matvareprofiler og fysiske varestrømmer. Registerkontroller tester format, avgrensninger og utvalgte verdier, ikke uavhengig gjentatt datainnsamling.
