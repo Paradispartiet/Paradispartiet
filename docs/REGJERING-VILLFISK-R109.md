@@ -7,3 +7,7 @@ Fangst kan omfatte omsatt forskningsfangst, skolekvoter, fritidsfiske og makroal
 ## Første katalogkontroll og korrigering
 
 [Kjøring 48283929376](https://github.com/Paradispartiet/Paradispartiet/actions/runs/48283929376) identifiserte F06002.px, fem faktiske dimensjoner og Rundvekt (tonn). Ingen total for landingsnasjon/redskap finnes i metadata. Importen er derfor eksplisitt avgrenset til 12 utvalgte artskoder (inkludert stortare som separat ikke-mat-referanse), alle oppgitte landingsnasjoner og alle redskap unntatt 90 Oppdrett. Ingen summering i denne fasen; råceller og nullstatus bevares, kun positive celler logges som referansekandidater. Dette er detaljerte fangst-/landingsreferanser, ikke total fangst per art eller komplett norsk fangst. Manglende celler tolkes ikke som null. Riktig kilde, enheter og respons må bekreftes i ny CI.
+
+## Bestått import og fangstreferanser
+
+[Kjøring 48284367601](https://github.com/Paradispartiet/Paradispartiet/actions/runs/48284367601): 24/24 tester. 9840 celler, 204 numeriske (199 positive, 5 eksplisitte nuller), 9636 manglende. Alle 199 positive råceller lagres i [fangstregisteret](REGJERING-NASJONALE-FANGSTREFERANSER-R109.json), med eksakte koder, enhet, status og rådatakontrollsum. Fullt uttrekk med nuller og manglende celler ligger i kildeartefakten. Ingen summering, ingen antatt null. Stortare holdes separat fra mat. 376 + 199 = 575 individuelle kildeverdier, pluss 22 avledede handelsmengder (597 referanser totalt). Ny CI må godkjenne registeret.

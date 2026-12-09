@@ -1,4 +1,5 @@
 import sys
+import json
 import unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -34,6 +35,25 @@ class CatchTest(unittest.TestCase):
     def test_no_aquaculture_ambiguity(self):
         self.meta["variables"][3]=v("Redskap",["51 Bunntrål"])
         with self.assertRaises(ValueError):query_catch(self.meta)
+    def test_reference_register(self):
+        r=json.loads((ROOT/"docs/REGJERING-NASJONALE-FANGSTREFERANSER-R109.json").read_text(encoding="utf-8"))
+        self.assertEqual((r["cells"],r["numericCells"],r["missingCells"]),(9840,204,9636))
+        self.assertEqual((r["positiveCells"],r["zeroCells"]),(199,5))
+        self.assertEqual(len(r["rows"]),199)
+        self.assertEqual(len({x["id"] for x in r["rows"]}),199)
+        self.assertEqual(len({x["codes"]["Art"] for x in r["rows"]}),12)
+        self.assertEqual(r["aggregation"],"none")
+        for x in r["rows"]:
+            self.assertEqual(x["codes"]["Fangstår"],"2025")
+            self.assertEqual(x["codes"]["Statistisk variabel"],"Rundvekt (tonn)")
+            self.assertEqual(x["unit"]["base"],"tonn")
+            self.assertNotEqual(x["codes"]["Redskap"],"90 Oppdrett")
+            self.assertGreater(x["value"],0)
+            self.assertIsNone(x["actualWorkMinutes"])
+            self.assertIsNone(x["localShare"])
+            self.assertIsNone(x["physicalSupply"])
+            self.assertIsNone(x["selfSufficiency"])
+
     def test_plan(self):
         p=load_plan(ROOT/"docs/REGJERING-VILLFISK-KILDEPLAN-R109.json")
         self.assertEqual(p["relatedTaskId"],"MAT-02")
