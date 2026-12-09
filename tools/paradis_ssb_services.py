@@ -79,7 +79,7 @@ def validate(dataset, query):
         raise ValueError("Non-numeric cell")
     return {"cells": cells, "numericCells": sum(v is not None for v in vals), "missingCells": cells - sum(v is not None for v in vals), "dimensions": ids}
 
-def cell_records(dataset, query):
+def cell_records(dataset, query, *, measure_dimension="ContentsCode"):
     """Keep category codes, labels, units and original missing-value status per cell."""
     validate(dataset, query)
     ids = dataset["id"]
@@ -99,10 +99,10 @@ def cell_records(dataset, query):
         return source if isinstance(source, str) else None
     for i, coordinates in enumerate(itertools.product(*orders)):
         dimensions = dict(zip(ids, coordinates))
-        measure = dimensions["ContentsCode"]
+        measure = dimensions[measure_dimension]
         yield {"index": i, "codes": dimensions,
                "labels": {code: cats[code]["label"][key] for code, key in dimensions.items()},
-               "unit": cats["ContentsCode"].get("unit", {}).get(measure),
+               "unit": cats[measure_dimension].get("unit", {}).get(measure),
                "value": at(values, i), "status": at(statuses, i)}
 
 def sha(raw):

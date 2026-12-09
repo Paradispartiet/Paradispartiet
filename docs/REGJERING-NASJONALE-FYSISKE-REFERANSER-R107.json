@@ -1,0 +1,1074 @@
+{
+  "version": 1,
+  "status": "source-cell-checked-physical-reference",
+  "region": "NO",
+  "year": "2025",
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48279575868",
+  "sourceCommit": "b74a69d5a573fa4272f879d821f2300285f5751a",
+  "artifact": {
+    "id": 16271178351,
+    "sha256": "2013d692b2c388b51ede857eca78b490bf2a0d6cbd0a37f5ff54e1a82779231c"
+  },
+  "tables": {
+    "13648": {
+      "title": "13648: Avling i jordbruket (1000 tonn) og avling per dekar (kg), etter region, vekst, statistikkvariabel og år",
+      "sha256": "9abfba439a0d7d314dc54656940e2f9186fd747e6acea446a9662507ae4ab76f",
+      "url": "https://www.ssb.no/statbank/table/13648/"
+    },
+    "07479": {
+      "title": "07479: Kornavling (1 000 tonn), etter statistikkvariabel og år",
+      "sha256": "a96620bb0f8d7b7cd51373ccf3d0029d8fd3a2e6fa47a73284bdfe24f6a2a2d1",
+      "url": "https://www.ssb.no/statbank/table/07479/"
+    },
+    "07480": {
+      "title": "07480: Kornavling per dekar (kg), etter statistikkvariabel og år",
+      "sha256": "46e743a8b117aa6b4d1e3c14b6a5ad67a13f9b4b78f06da50844d5f287c53463",
+      "url": "https://www.ssb.no/statbank/table/07480/"
+    },
+    "03551": {
+      "title": "03551: Slakt godkjende til folkemat (tonn), etter region, type godkjende slakt, statistikkvariabel og år",
+      "sha256": "072d1678941deaf0484aecf1f12db624ad6865c10b71794734feba768c20bb3a",
+      "url": "https://www.ssb.no/statbank/table/03551/"
+    },
+    "A06001": {
+      "title": "A.06.001 Totalt. Salg av oppdrettet fisk, bløtdyr, krepsdyr, pigghuder og alger (Art) (2002-2025)",
+      "sha256": "d7d72106a52cdbebbd19e06c6cef2ac68d7c0fe0df2ec38cabb3d8a11a9e53af",
+      "url": "https://statistikkbanken.fiskeridir.no/PxWeb/api/v1/no/Fiskeridirektoratet/A_Akvakultur/A_06_Salg/A06001.px"
+    }
+  },
+  "rows": [
+    {
+      "id": "07479:0",
+      "table": "07479",
+      "index": 0,
+      "codes": {
+        "ContentsCode": "Korn",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Korn i alt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 tonn",
+        "decimals": 1
+      },
+      "value": 1213.7,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling, ikke spiselig mengde. Kornarter og totaler overlapper.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07479:1",
+      "table": "07479",
+      "index": 1,
+      "codes": {
+        "ContentsCode": "Kveite",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Hvete",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 tonn",
+        "decimals": 1
+      },
+      "value": 263.1,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling, ikke spiselig mengde. Kornarter og totaler overlapper.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07479:2",
+      "table": "07479",
+      "index": 2,
+      "codes": {
+        "ContentsCode": "Bygg",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Bygg",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 tonn",
+        "decimals": 1
+      },
+      "value": 690,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling, ikke spiselig mengde. Kornarter og totaler overlapper.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07479:3",
+      "table": "07479",
+      "index": 3,
+      "codes": {
+        "ContentsCode": "Havre",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Havre",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 tonn",
+        "decimals": 1
+      },
+      "value": 243.7,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling, ikke spiselig mengde. Kornarter og totaler overlapper.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07479:4",
+      "table": "07479",
+      "index": 4,
+      "codes": {
+        "ContentsCode": "RugRugHvete",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Rug og rughvete",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 tonn",
+        "decimals": 1
+      },
+      "value": 16.9,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling, ikke spiselig mengde. Kornarter og totaler overlapper.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07480:0",
+      "table": "07480",
+      "index": 0,
+      "codes": {
+        "ContentsCode": "Hvete",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Hvete",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 0
+      },
+      "value": 436,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "yield-per-decare",
+      "boundary": "Avling per areal, ikke totalproduksjon.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07480:1",
+      "table": "07480",
+      "index": 1,
+      "codes": {
+        "ContentsCode": "Bygg",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Bygg",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 0
+      },
+      "value": 439,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "yield-per-decare",
+      "boundary": "Avling per areal, ikke totalproduksjon.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07480:2",
+      "table": "07480",
+      "index": 2,
+      "codes": {
+        "ContentsCode": "Havre",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Havre",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 0
+      },
+      "value": 404,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "yield-per-decare",
+      "boundary": "Avling per areal, ikke totalproduksjon.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07480:3",
+      "table": "07480",
+      "index": 3,
+      "codes": {
+        "ContentsCode": "RugRugHvete",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Rug og rughvete",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 0
+      },
+      "value": 472,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "yield-per-decare",
+      "boundary": "Avling per areal, ikke totalproduksjon.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "03551:0",
+      "table": "03551",
+      "index": 0,
+      "codes": {
+        "Region": "0",
+        "GodkjSlakt": "1",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "GodkjSlakt": "Hest",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null,
+      "relatedTaskId": "MAT-03",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Godkjent slaktevekt, ikke spiselig sluttprodukt eller forbruk.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "03551:1",
+      "table": "03551",
+      "index": 1,
+      "codes": {
+        "Region": "0",
+        "GodkjSlakt": "2",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "GodkjSlakt": "Storfe",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": 0
+      },
+      "value": 82802,
+      "status": null,
+      "relatedTaskId": "MAT-03",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Godkjent slaktevekt, ikke spiselig sluttprodukt eller forbruk.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "03551:2",
+      "table": "03551",
+      "index": 2,
+      "codes": {
+        "Region": "0",
+        "GodkjSlakt": "3",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "GodkjSlakt": "Sau",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": 0
+      },
+      "value": 21807,
+      "status": null,
+      "relatedTaskId": "MAT-03",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Godkjent slaktevekt, ikke spiselig sluttprodukt eller forbruk.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "03551:3",
+      "table": "03551",
+      "index": 3,
+      "codes": {
+        "Region": "0",
+        "GodkjSlakt": "5",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "GodkjSlakt": "Svin",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": 0
+      },
+      "value": 131744,
+      "status": null,
+      "relatedTaskId": "MAT-03",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Godkjent slaktevekt, ikke spiselig sluttprodukt eller forbruk.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "03551:4",
+      "table": "03551",
+      "index": 4,
+      "codes": {
+        "Region": "0",
+        "GodkjSlakt": "6",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "GodkjSlakt": "Fjørfe",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": 0
+      },
+      "value": 121373,
+      "status": null,
+      "relatedTaskId": "MAT-03",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Godkjent slaktevekt, ikke spiselig sluttprodukt eller forbruk.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "03551:5",
+      "table": "03551",
+      "index": 5,
+      "codes": {
+        "Region": "0",
+        "GodkjSlakt": "7",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "GodkjSlakt": "Anna kjøt",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": 0
+      },
+      "value": 365,
+      "status": null,
+      "relatedTaskId": "MAT-03",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Godkjent slaktevekt, ikke spiselig sluttprodukt eller forbruk.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13648:0",
+      "table": "13648",
+      "index": 0,
+      "codes": {
+        "Region": "0",
+        "VekstarDekar": "14b",
+        "ContentsCode": "Avling",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "VekstarDekar": "Eng til slått rekna som tørrstoff",
+        "ContentsCode": "Avling (1000 tonn)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 tonn",
+        "decimals": 1
+      },
+      "value": 3543.2,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling og areal er ulike størrelser; grovfôr er ikke mat til mennesker.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13648:1",
+      "table": "13648",
+      "index": 1,
+      "codes": {
+        "Region": "0",
+        "VekstarDekar": "14b",
+        "ContentsCode": "AvlingPrDekar",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "VekstarDekar": "Eng til slått rekna som tørrstoff",
+        "ContentsCode": "Avling per dekar (kg)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 0
+      },
+      "value": 765,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "yield-per-decare",
+      "boundary": "Avling og areal er ulike størrelser; grovfôr er ikke mat til mennesker.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13648:2",
+      "table": "13648",
+      "index": 2,
+      "codes": {
+        "Region": "0",
+        "VekstarDekar": "11a",
+        "ContentsCode": "Avling",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "VekstarDekar": "Grønfôr- og silovekstar",
+        "ContentsCode": "Avling (1000 tonn)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 tonn",
+        "decimals": 1
+      },
+      "value": 172.3,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling og areal er ulike størrelser; grovfôr er ikke mat til mennesker.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13648:3",
+      "table": "13648",
+      "index": 3,
+      "codes": {
+        "Region": "0",
+        "VekstarDekar": "11a",
+        "ContentsCode": "AvlingPrDekar",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "VekstarDekar": "Grønfôr- og silovekstar",
+        "ContentsCode": "Avling per dekar (kg)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 0
+      },
+      "value": 1911,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "yield-per-decare",
+      "boundary": "Avling og areal er ulike størrelser; grovfôr er ikke mat til mennesker.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13648:4",
+      "table": "13648",
+      "index": 4,
+      "codes": {
+        "Region": "0",
+        "VekstarDekar": "10",
+        "ContentsCode": "Avling",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "VekstarDekar": "Potet",
+        "ContentsCode": "Avling (1000 tonn)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 tonn",
+        "decimals": 1
+      },
+      "value": 386.5,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling og areal er ulike størrelser; grovfôr er ikke mat til mennesker.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13648:5",
+      "table": "13648",
+      "index": 5,
+      "codes": {
+        "Region": "0",
+        "VekstarDekar": "10",
+        "ContentsCode": "AvlingPrDekar",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "VekstarDekar": "Potet",
+        "ContentsCode": "Avling per dekar (kg)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 0
+      },
+      "value": 3164,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "yield-per-decare",
+      "boundary": "Avling og areal er ulike størrelser; grovfôr er ikke mat til mennesker.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:0",
+      "table": "A06001",
+      "index": 0,
+      "codes": {
+        "År": "2025",
+        "Art.": "Andre alger",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Andre alger",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 4,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:1",
+      "table": "A06001",
+      "index": 1,
+      "codes": {
+        "År": "2025",
+        "Art.": "Andre arter bløtdyr, krepsdyr og pigghuder",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Andre arter bløtdyr, krepsdyr og pigghuder",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 5,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:2",
+      "table": "A06001",
+      "index": 2,
+      "codes": {
+        "År": "2025",
+        "Art.": "Andre fiskearter",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Andre fiskearter",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 853,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:3",
+      "table": "A06001",
+      "index": 3,
+      "codes": {
+        "År": "2025",
+        "Art.": "Annen ørret",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Annen ørret",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 510,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:4",
+      "table": "A06001",
+      "index": 4,
+      "codes": {
+        "År": "2025",
+        "Art.": "Blåskjell",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Blåskjell",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 2196,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:5",
+      "table": "A06001",
+      "index": 5,
+      "codes": {
+        "År": "2025",
+        "Art.": "Butare",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Butare",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 16,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:6",
+      "table": "A06001",
+      "index": 6,
+      "codes": {
+        "År": "2025",
+        "Art.": "Kamskjell",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Kamskjell",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 24,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:7",
+      "table": "A06001",
+      "index": 7,
+      "codes": {
+        "År": "2025",
+        "Art.": "Kveite",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Kveite",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 2456,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:8",
+      "table": "A06001",
+      "index": 8,
+      "codes": {
+        "År": "2025",
+        "Art.": "Laks",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Laks",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 1754557,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:9",
+      "table": "A06001",
+      "index": 9,
+      "codes": {
+        "År": "2025",
+        "Art.": "Regnbueørret",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Regnbueørret",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 103546,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:10",
+      "table": "A06001",
+      "index": 10,
+      "codes": {
+        "År": "2025",
+        "Art.": "Røye",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Røye",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 950,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:11",
+      "table": "A06001",
+      "index": 11,
+      "codes": {
+        "År": "2025",
+        "Art.": "Sukkertare",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Sukkertare",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 107,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:12",
+      "table": "A06001",
+      "index": 12,
+      "codes": {
+        "År": "2025",
+        "Art.": "Torsk",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Torsk",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 19473,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:13",
+      "table": "A06001",
+      "index": 13,
+      "codes": {
+        "År": "2025",
+        "Art.": "Østers",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Østers",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 18,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    }
+  ],
+  "missingTables": [],
+  "actualWorkMinutes": null,
+  "localShare": null,
+  "physicalSupply": null,
+  "selfSufficiency": null,
+  "previousPartialRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48278809797",
+  "importSummary": {
+    "tables": 5,
+    "cells": 35,
+    "numericCells": 35,
+    "missingCells": 0
+  }
+}
