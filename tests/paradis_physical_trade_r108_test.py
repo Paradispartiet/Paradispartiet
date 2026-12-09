@@ -1,10 +1,11 @@
 import io
+import json
 import sys
 import unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"tools"))
-from paradis_physical_trade_r108 import parse_csv,load_plan,FIELDS
+from paradis_physical_trade_r108 import parse_csv,load_plan,FIELDS,audit_countries
 
 HEADER=";".join(FIELDS)+"\n"
 def run(*rows):
@@ -52,6 +53,25 @@ class TradeMassTest(unittest.TestCase):
         with self.assertRaises(ValueError):run("2024;1;10010001;SE;1;10;;20")
     def test_no_total_country(self):
         with self.assertRaises(ValueError):run("2025;1;10010001;00;1;10;;20")
+    def test_country_audit(self):
+        rows,_=run("2025;1;10010001;SE;1;10;;20")
+        payload=json.dumps({"codes":[{"code":"SE","name":"Sverige","level":"1","parentCode":""}]}).encode()
+        self.assertEqual(audit_countries(rows,payload)["codes"],{"SE":"Sverige"})
+        with self.assertRaises(ValueError):audit_countries([{"country":"ZZ"}],payload)
+
+    def test_derived_register(self):
+        r=json.loads((ROOT/"docs/REGJERING-NASJONALE-HANDELSMENGDER-R108.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(r["groups"]),22)
+        self.assertEqual(len({g["id"] for g in r["groups"]}),22)
+        self.assertEqual(sum(g["sourceRows"] for g in r["groups"]),2841)
+        self.assertEqual(r["countryAudit"],"pending")
+        for g in r["groups"]:
+            self.assertEqual(g["unit"],"kg")
+            self.assertIsNone(g["selfSufficiency"])
+            self.assertIsNone(g["localShare"])
+            self.assertIsNone(g["actualWorkMinutes"])
+            self.assertEqual(g["missingRows"],0)
+
     def test_plan(self):
         p=load_plan(ROOT/"docs/REGJERING-FYSISK-HANDEL-KILDEPLAN-R108.json")
         self.assertEqual(len(p["groups"]),11)

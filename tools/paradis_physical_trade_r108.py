@@ -8,11 +8,12 @@ import zipfile
 from collections import defaultdict
 from pathlib import Path
 from urllib.request import Request,urlopen
-from paradis_ssb_services import sha
+from paradis_ssb_services import sha,fetch
 
 YEAR="2025"
 FIELDS=("aargang","impeks","varenr_aar","obland","vnr_m2","m1_sum","m2_sum","v_sum")
 KG_CODES=set("1CFGKLMPSUV")
+KLASS_URL="https://data.ssb.no/api/klass/v1/classifications/100/codesAt.json?date=2025-12-31"
 MAX_ZIP=60_000_000
 MAX_CSV=200_000_000
 PREFIXES=("1001","1003","1004","0701","0302","0303","0304","0201","0202","0203","0207")
@@ -95,6 +96,20 @@ def extract(raw):
         selected,groups=parse_csv(io.StringIO(text,newline=""))
         return selected,groups,sha(data),members[0].filename
 
+def audit_countries(rows, payload):
+    data=json.loads(payload)
+    codes=data["codes"]
+    if not isinstance(codes,list) or not codes or len({c["code"] for c in codes})!=len(codes):
+        raise ValueError("Invalid KLASS codes")
+    if any(str(c.get("level"))!="1" or c.get("parentCode") not in (None,"") for c in codes):
+        raise ValueError("Unexpected KLASS hierarchy")
+    names={c["code"]:c["name"] for c in codes}
+    used=sorted({r["country"] for r in rows})
+    unknown=[c for c in used if c not in names]
+    if unknown:
+        raise ValueError("Country codes outside KLASS 100: "+str(unknown))
+    return {"classification":100,"date":"2025-12-31","codes":{c:names[c] for c in used},"count":len(used),"sha256":sha(payload)}
+
 def run(out,plan):
     out.mkdir(parents=True,exist_ok=True)
     with urlopen(Request(URL,headers={"User-Agent":"Paradispartiet-research/1.0"}),timeout=90) as response:
@@ -103,7 +118,11 @@ def run(out,plan):
         raise ValueError("Archive exceeds limit")
     (out/"source.zip").write_bytes(raw)
     rows,groups,csv_hash,member=extract(raw)
-    manifest={"version":1,"source":plan["source"],"downloadUrl":URL,"year":YEAR,"region":"NO","scope":plan["scope"],"sourceStatus":plan["sourceStatus"],"archiveSha256":sha(raw),"csvSha256":csv_hash,"csvMember":member,"selectedRows":len(rows),"groups":len(groups),"numericGroups":sum(g["value"] is not None for g in groups),"actualWorkMinutes":None,"localShare":None,"selfSufficiency":None}
+    klass=fetch(KLASS_URL)
+    (out/"klass-100.json").write_bytes(klass)
+    audit=audit_countries(rows,klass)
+    print("COUNTRY_AUDIT",json.dumps(audit,ensure_ascii=False),flush=True)
+    manifest={"countryAudit":audit,"version":1,"source":plan["source"],"downloadUrl":URL,"year":YEAR,"region":"NO","scope":plan["scope"],"sourceStatus":plan["sourceStatus"],"archiveSha256":sha(raw),"csvSha256":csv_hash,"csvMember":member,"selectedRows":len(rows),"groups":len(groups),"numericGroups":sum(g["value"] is not None for g in groups),"actualWorkMinutes":None,"localShare":None,"selfSufficiency":None}
     for name,data in (("selected-rows",rows),("group-values",groups),("manifest",manifest)):
         (out/(name+".json")).write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print("MANIFEST",json.dumps(manifest,ensure_ascii=False),flush=True)
