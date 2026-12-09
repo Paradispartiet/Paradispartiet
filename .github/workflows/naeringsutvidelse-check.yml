@@ -1,0 +1,23 @@
+name: Næringsutvidelse R12.1
+on:
+  pull_request:
+    paths:
+      - 'docs/REGJERING-NAERINGSUTVIDELSE-R121.json'
+      - 'tests/paradis_nutrition_extension_r121_test.py'
+      - '.github/workflows/naeringsutvidelse-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: naeringsreferanser-r112
+          run-id: 48320199980
+          github-token: ${{ github.token }}
+          path: baseline-r112
+      - run: python3 tests/paradis_nutrition_extension_r121_test.py
