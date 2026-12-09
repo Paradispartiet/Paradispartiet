@@ -9,7 +9,8 @@ from paradis_ssb_services import fetch,validate,cell_records,sha,MAX_CELLS
 
 ROOT="https://statistikkbanken.fiskeridir.no/PxWeb/api/v1/no/Fiskeridirektoratet/"
 YEAR="2025"
-TOTALS={"i alt","totalt","alle","alle land","alle nasjoner","alle redskap","alle redskaper","alle lengdegrupper","alle fartøygrupper","alle landingsnasjoner","totalt alle land"}
+SPECIES=["0102001 Norsk vårgytende sild","0103004 Nordsjøsild","0104001 Makrell","0105001 Kolmule","0201001 Torsk","0202001 Hyse","0203001 Sei","0301001 Blåkveite","0320068 Kveite","0501001 Snøkrabbe","0505001 Dypvannsreke","0901001 Stortare"]
+TABLE="F06002.px"
 
 def load_plan(path):
     p=json.loads(path.read_text(encoding="utf-8"))
@@ -42,7 +43,7 @@ def discover(out):
     for e in entries:
         label=str(e.get("text","")).casefold()
         key=e.get("id")
-        if e.get("type")!="t" or not isinstance(key,str) or "/" in key or not ("norske fartøy" in label and "art" in label and "2025" in label):
+        if e.get("type")!="t" or key!=TABLE or not ("norske fartøy" in label and "art" in label and "2025" in label):
             continue
         endpoint=url+quote(key,safe="")
         raw=fetch(endpoint)
@@ -66,14 +67,10 @@ def query_catch(meta):
     codes=[v["code"] for v in variables]
     if len(codes)!=len(set(codes)):
         raise ValueError("Duplicate dimensions")
-    years=[v for v in variables if v.get("time") is True or v["code"].casefold() in {"år","tid","fangstår"} or v.get("text","").casefold()=="fangstår"]
-    measures=[v for v in variables if v["code"].casefold() in {"statistikkvariabel","contentscode"}]
-    species=[v for v in variables if v["code"].casefold().strip(".") in {"art","artsgruppe","art - gruppe","art_gruppe","artgruppe"} or v.get("text","").casefold() in {"art","artsgruppe","art - gruppe"}]
-    if len(years)!=1 or len(measures)!=1 or len(species)!=1:
-        raise ValueError("Year, measure or species dimension not unique")
-    year,measure,art=years[0]["code"],measures[0]["code"],species[0]["code"]
+    if set(codes)!={"Fangstår","Landingsnasjon","Art","Redskap","Statistisk variabel"}:
+        raise ValueError("Unexpected F06002 dimensions")
+    year,measure,art="Fangstår","Statistisk variabel","Art"
     selected={}
-    landing=False
     for v in variables:
         k,vals,labels=v["code"],v["values"],v["valueTexts"]
         if not vals or len(vals)!=len(set(vals)) or len(vals)!=len(labels):
@@ -88,19 +85,17 @@ def query_catch(meta):
                 raise ValueError("Round weight measure not unique")
             selected[k]=matching
         elif k==art:
+            if not all(x in vals for x in SPECIES):
+                raise ValueError("Selected species missing")
+            selected[k]=SPECIES
+        elif k=="Landingsnasjon":
+            if "NORGE" not in vals or len(vals)<2 or any(l.strip().casefold() in {"i alt","totalt","alle land","alle nasjoner"} for l in labels):
+                raise ValueError("Unexpected landing categories")
             selected[k]=vals
-        else:
-            name=(k+" "+v.get("text","")).casefold()
-            if "landing" in name and ("nasjon" in name or "land" in name):
-                landing=True
-            elif not any(token in name for token in ("redskap","lengde","fartøygruppe")):
-                raise ValueError("Unknown dimension: "+k)
-            total=[c for c,l in zip(vals,labels) if l.strip().casefold() in TOTALS]
-            if len(total)!=1:
-                raise ValueError("Explicit total not unique: "+k)
-            selected[k]=total
-    if not landing:
-        raise ValueError("Landing-nation scope not confirmed")
+        elif k=="Redskap":
+            if "90 Oppdrett" not in vals or any(l.strip().casefold() in {"i alt","totalt","alle redskap","alle redskaper"} for l in labels):
+                raise ValueError("Unexpected gear categories")
+            selected[k]=[x for x in vals if x!="90 Oppdrett"]
     if math.prod(map(len,selected.values()))>MAX_CELLS:
         raise ValueError("Query exceeds limit")
     return {"query":[{"code":k,"selection":{"filter":"item","values":v}} for k,v in selected.items()],"response":{"format":"json-stat2"}},measure,year,art
@@ -117,12 +112,12 @@ def run(out,plan):
     rows=list(cell_records(ds,q,measure_dimension=measure))
     if any(r["value"] is not None and (r["value"]<0 or str((r.get("unit") or {}).get("base","")).casefold() not in {"tonn","tonnes"}) for r in rows):
         raise ValueError("Round weight unit or value invalid")
-    manifest={"version":1,"source":plan["source"],"table":key,"endpoint":endpoint,"title":meta["title"],"region":"NO","year":YEAR,"scope":plan["scope"],"retrievedAtUtc":datetime.now(timezone.utc).isoformat(),"metadataSha256":sha(meta_raw),"querySha256":sha(raw_query),"dataSha256":sha(raw),"measureDimension":measure,"yearDimension":year,"speciesDimension":art,**stats,"actualWorkMinutes":None,"localShare":None,"physicalSupply":None,"selfSufficiency":None}
+    manifest={"aggregation":"none","excludedGear":["90 Oppdrett"],"selectedSpecies":SPECIES,"version":1,"source":plan["source"],"table":key,"endpoint":endpoint,"title":meta["title"],"region":"NO","year":YEAR,"scope":plan["scope"],"retrievedAtUtc":datetime.now(timezone.utc).isoformat(),"metadataSha256":sha(meta_raw),"querySha256":sha(raw_query),"dataSha256":sha(raw),"measureDimension":measure,"yearDimension":year,"speciesDimension":art,**stats,"actualWorkMinutes":None,"localShare":None,"physicalSupply":None,"selfSufficiency":None}
     for name,data in (("cells",rows),("manifest",manifest)):
         (out/(name+".json")).write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print("MANIFEST",json.dumps(manifest,ensure_ascii=False),flush=True)
     for r in rows:
-        if r["value"] is not None:
+        if r["value"] is not None and r["value"]>0:
             print("CELL",key,json.dumps(r,ensure_ascii=False,separators=(",",":")),flush=True)
 
 if __name__=="__main__":
