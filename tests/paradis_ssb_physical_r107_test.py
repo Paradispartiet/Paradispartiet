@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"tools"))
 from paradis_ssb_physical_r107 import load_plan,query_physical,discover_aqua_api,AQUA_API
+from paradis_ssb_services import cell_records
 
 def var(k,vals,labels,**extra):
     return {"code":k,"values":vals,"valueTexts":labels,**extra}
@@ -32,14 +33,24 @@ class PhysicalTest(unittest.TestCase):
         with self.assertRaises(ValueError):query_physical(self.meta,"03551")
 
     def test_aqua_quantity(self):
-        self.meta["variables"][2]=var("ContentsCode",["Q","V"],["Mengde (tonn)","Verdi (1000 kr)"])
-        self.meta["variables"][-1]=var("Aar",["2025"],["2025"],time=True)
+        self.meta={"variables":[var("År",["2024","2025"],["2024","2025"]),var("Art.",["A"],["Laks"]),var("Statistikkvariabel",["Q","V"],["Solgt mengde (tonn)","Verdi (1000 kr)"])]}
         q={v["code"]:v["selection"]["values"] for v in query_physical(self.meta,"A06001")["query"]}
-        self.assertEqual(q["ContentsCode"],["Q"])
-        self.assertEqual(q["Aar"],["2025"])
+        self.assertEqual(q,{"År":["2025"],"Art.":["A"],"Statistikkvariabel":["Q"]})
 
     def test_no_aqua_value(self):
-        self.meta["variables"][2]=var("ContentsCode",["V"],["Verdi (1000 kr)"])
+        self.meta={"variables":[var("År",["2025"],["2025"]),var("Art.",["A"],["Laks"]),var("Statistikkvariabel",["V"],["Pris per tonn"])]}
+        with self.assertRaises(ValueError):query_physical(self.meta,"A06001")
+
+    def test_aqua_cell_codes(self):
+        meta={"variables":[var("År",["2025"],["2025"]),var("Art.",["A"],["Laks"]),var("Statistikkvariabel",["Q"],["Solgt mengde (tonn)"])]}
+        q=query_physical(meta,"A06001")
+        dataset={"class":"dataset","id":["År","Art.","Statistikkvariabel"],"size":[1,1,1],"value":[42],"dimension":{"År":{"category":{"index":{"2025":0},"label":{"2025":"2025"}}},"Art.":{"category":{"index":{"A":0},"label":{"A":"Laks"}}},"Statistikkvariabel":{"category":{"index":{"Q":0},"label":{"Q":"Solgt mengde (tonn)"},"unit":{"Q":{"base":"tonn"}}}}}}
+        r=list(cell_records(dataset,q,measure_dimension="Statistikkvariabel"))[0]
+        self.assertEqual(r["codes"],{"År":"2025","Art.":"A","Statistikkvariabel":"Q"})
+        self.assertEqual(r["unit"]["base"],"tonn")
+        self.assertEqual(r["value"],42)
+
+    def test_aqua_reject_ssb_schema(self):
         with self.assertRaises(ValueError):query_physical(self.meta,"A06001")
 
     def test_aqua_discovery(self):

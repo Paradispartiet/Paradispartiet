@@ -51,9 +51,12 @@ def discover_aqua_api():
 def query_physical(meta, target):
     variables=meta["variables"]
     codes=[v["code"] for v in variables]
-    if len(codes)!=len(set(codes)) or "ContentsCode" not in codes:
+    measure="Statistikkvariabel" if target=="A06001" else "ContentsCode"
+    if target=="A06001" and set(codes)!={"År","Art.","Statistikkvariabel"}:
+        raise ValueError("Unexpected aquaculture dimensions: "+", ".join(codes))
+    if len(codes)!=len(set(codes)) or measure not in codes:
         raise ValueError("Unexpected dimensions: "+", ".join(codes))
-    years=[v["code"] for v in variables if v["code"]=="Tid" or v.get("time")==True or v.get("text","").strip().casefold() in {"år","salsår","salgsår"}]
+    years=[v["code"] for v in variables if v["code"] in {"Tid","År"} or v.get("time")==True or v.get("text","").strip().casefold() in {"år","salsår","salgsår"}]
     if len(years)!=1:
         raise ValueError("Year dimension not unique")
     selected={}
@@ -70,8 +73,8 @@ def query_physical(meta, target):
             if len(matches)!=1:
                 raise ValueError("National total not unique: "+k)
             selected[k]=matches
-        elif k=="ContentsCode" and target=="A06001":
-            matches=[code for code,label in zip(vals,labels) if label.strip().casefold() in {"mengde (tonn)","kvantum (tonn)","solgt mengde (tonn)"}]
+        elif k==measure and target=="A06001":
+            matches=[code for code,label in zip(vals,labels) if "tonn" in label.casefold() and any(word in label.casefold() for word in ("mengde","kvantum")) and not any(word in label.casefold() for word in ("pris","verdi","per tonn"))]
             if len(matches)!=1:
                 raise ValueError("Aquaculture quantity not unique: "+str(labels))
             selected[k]=matches
@@ -92,6 +95,8 @@ def run(out,plan):
             raw_meta=fetch(endpoint)
             (out/(table+"-metadata.json")).write_bytes(raw_meta)
             meta=json.loads(raw_meta)
+            if table=="A06001":
+                print("AQUA_MEASURES",json.dumps([v for v in meta["variables"] if v["code"]=="Statistikkvariabel"],ensure_ascii=False),flush=True)
             query=query_physical(meta,table)
             raw_query=json.dumps(query,ensure_ascii=False,indent=2).encode("utf-8")
             (out/(table+"-query.json")).write_bytes(raw_query)
@@ -100,7 +105,7 @@ def run(out,plan):
             raw_path.write_bytes(raw_data)
             dataset=json.loads(raw_data)
             stats=validate(dataset,query)
-            rows=list(cell_records(dataset,query))
+            rows=list(cell_records(dataset,query,measure_dimension="Statistikkvariabel" if table=="A06001" else "ContentsCode"))
             if table=="A06001" and any(r["value"] is not None and str((r.get("unit") or {}).get("base","")).casefold() not in {"tonn","tonnes"} for r in rows):
                 raise ValueError("Aquaculture quantity unit not confirmed")
             raw_cells=json.dumps(rows,ensure_ascii=False,indent=2).encode("utf-8")
