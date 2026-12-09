@@ -1,0 +1,27 @@
+name: Norge – sammenlignbar forsyningshandel R10.6
+on:
+  pull_request:
+    paths:
+      - tools/paradis_ssb_trade_r106.py
+      - tests/paradis_ssb_trade_r106_test.py
+      - docs/REGJERING-FORSYNINGSHANDEL-KILDEPLAN-R106.json
+      - .github/workflows/nasjonal-forsyningshandel.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-forsyningshandel-r106'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/paradis_ssb_services_test.py
+      - run: python3 tests/paradis_ssb_trade_r106_test.py
+      - run: python3 tools/paradis_ssb_trade_r106.py --output norge-handel-r106
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: norge-handel-r106
+          path: norge-handel-r106/
+          retention-days: 30
