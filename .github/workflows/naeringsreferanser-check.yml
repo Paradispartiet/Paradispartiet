@@ -1,0 +1,26 @@
+name: Matvaretabellen – næringsreferanser R11.2
+on:
+  pull_request:
+    paths:
+      - tools/paradis_food_composition_r112.py
+      - tests/paradis_food_composition_r112_test.py
+      - docs/REGJERING-NAERINGSKILDEPLAN-R112.json
+      - .github/workflows/naeringsreferanser-check.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-naeringsregnskap-r112'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/paradis_food_composition_r112_test.py
+      - run: python3 tools/paradis_food_composition_r112.py --output naeringsreferanser-r112
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: naeringsreferanser-r112
+          path: naeringsreferanser-r112/
+          retention-days: 30
