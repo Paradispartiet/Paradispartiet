@@ -48,11 +48,12 @@
       "id": "A06001",
       "provider": "Fiskeridirektoratet",
       "url": "https://statistikkbanken.fiskeridir.no/PxWeb/pxweb/no/Fiskeridirektoratet/Fiskeridirektoratet__A_Akvakultur__A_06_Salg/A06001.px/",
-      "api": "https://statistikkbanken.fiskeridir.no/PxWeb/api/v1/no/Fiskeridirektoratet/Fiskeridirektoratet__A_Akvakultur__A_06_Salg/A06001.px",
+      "api": "https://statistikkbanken.fiskeridir.no/PxWeb/api/v1/no/Fiskeridirektoratet/",
       "title": "Salg av oppdrettet fisk, bløtdyr, krepsdyr, pigghuder og alger",
       "taskId": "MAT-02",
       "boundary": "Solgt mengde, ikke total biologisk produksjon eller norsk forbruk. Fisk i rundvekt etter sulting og bløgging; artsgrupper kan overlappe.",
-      "status": "source-identified-not-extracted"
+      "status": "source-identified-not-extracted",
+      "apiDiscovery": true
     }
   ],
   "actualWorkMinutes": null,

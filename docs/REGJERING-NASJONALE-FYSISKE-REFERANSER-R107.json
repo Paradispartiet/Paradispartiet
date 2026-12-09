@@ -1,0 +1,658 @@
+{
+  "version": 1,
+  "status": "partial-source-cell-checked-physical-reference",
+  "region": "NO",
+  "year": "2025",
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48278809797",
+  "sourceCommit": "b14aa726974f469659936e9691720b06d4f8da5a",
+  "artifact": {
+    "id": 16269678737,
+    "sha256": "6dbcf9803bb067eb8b5fbef334e53c766485e225062999b148869c9793e7d790"
+  },
+  "tables": {
+    "13648": {
+      "title": "13648: Avling i jordbruket (1000 tonn) og avling per dekar (kg), etter region, vekst, statistikkvariabel og år",
+      "sha256": "9abfba439a0d7d314dc54656940e2f9186fd747e6acea446a9662507ae4ab76f",
+      "url": "https://www.ssb.no/statbank/table/13648/"
+    },
+    "07479": {
+      "title": "07479: Kornavling (1 000 tonn), etter statistikkvariabel og år",
+      "sha256": "a96620bb0f8d7b7cd51373ccf3d0029d8fd3a2e6fa47a73284bdfe24f6a2a2d1",
+      "url": "https://www.ssb.no/statbank/table/07479/"
+    },
+    "07480": {
+      "title": "07480: Kornavling per dekar (kg), etter statistikkvariabel og år",
+      "sha256": "46e743a8b117aa6b4d1e3c14b6a5ad67a13f9b4b78f06da50844d5f287c53463",
+      "url": "https://www.ssb.no/statbank/table/07480/"
+    },
+    "03551": {
+      "title": "03551: Slakt godkjende til folkemat (tonn), etter region, type godkjende slakt, statistikkvariabel og år",
+      "sha256": "072d1678941deaf0484aecf1f12db624ad6865c10b71794734feba768c20bb3a",
+      "url": "https://www.ssb.no/statbank/table/03551/"
+    }
+  },
+  "rows": [
+    {
+      "id": "07479:0",
+      "table": "07479",
+      "index": 0,
+      "codes": {
+        "ContentsCode": "Korn",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Korn i alt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 tonn",
+        "decimals": 1
+      },
+      "value": 1213.7,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling, ikke spiselig mengde. Kornarter og totaler overlapper.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07479:1",
+      "table": "07479",
+      "index": 1,
+      "codes": {
+        "ContentsCode": "Kveite",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Hvete",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 tonn",
+        "decimals": 1
+      },
+      "value": 263.1,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling, ikke spiselig mengde. Kornarter og totaler overlapper.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07479:2",
+      "table": "07479",
+      "index": 2,
+      "codes": {
+        "ContentsCode": "Bygg",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Bygg",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 tonn",
+        "decimals": 1
+      },
+      "value": 690,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling, ikke spiselig mengde. Kornarter og totaler overlapper.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07479:3",
+      "table": "07479",
+      "index": 3,
+      "codes": {
+        "ContentsCode": "Havre",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Havre",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 tonn",
+        "decimals": 1
+      },
+      "value": 243.7,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling, ikke spiselig mengde. Kornarter og totaler overlapper.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07479:4",
+      "table": "07479",
+      "index": 4,
+      "codes": {
+        "ContentsCode": "RugRugHvete",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Rug og rughvete",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 tonn",
+        "decimals": 1
+      },
+      "value": 16.9,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling, ikke spiselig mengde. Kornarter og totaler overlapper.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07480:0",
+      "table": "07480",
+      "index": 0,
+      "codes": {
+        "ContentsCode": "Hvete",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Hvete",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 0
+      },
+      "value": 436,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "yield-per-decare",
+      "boundary": "Avling per areal, ikke totalproduksjon.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07480:1",
+      "table": "07480",
+      "index": 1,
+      "codes": {
+        "ContentsCode": "Bygg",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Bygg",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 0
+      },
+      "value": 439,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "yield-per-decare",
+      "boundary": "Avling per areal, ikke totalproduksjon.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07480:2",
+      "table": "07480",
+      "index": 2,
+      "codes": {
+        "ContentsCode": "Havre",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Havre",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 0
+      },
+      "value": 404,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "yield-per-decare",
+      "boundary": "Avling per areal, ikke totalproduksjon.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "07480:3",
+      "table": "07480",
+      "index": 3,
+      "codes": {
+        "ContentsCode": "RugRugHvete",
+        "Tid": "2025"
+      },
+      "labels": {
+        "ContentsCode": "Rug og rughvete",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 0
+      },
+      "value": 472,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "yield-per-decare",
+      "boundary": "Avling per areal, ikke totalproduksjon.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "03551:0",
+      "table": "03551",
+      "index": 0,
+      "codes": {
+        "Region": "0",
+        "GodkjSlakt": "1",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "GodkjSlakt": "Hest",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null,
+      "relatedTaskId": "MAT-03",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Godkjent slaktevekt, ikke spiselig sluttprodukt eller forbruk.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "03551:1",
+      "table": "03551",
+      "index": 1,
+      "codes": {
+        "Region": "0",
+        "GodkjSlakt": "2",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "GodkjSlakt": "Storfe",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": 0
+      },
+      "value": 82802,
+      "status": null,
+      "relatedTaskId": "MAT-03",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Godkjent slaktevekt, ikke spiselig sluttprodukt eller forbruk.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "03551:2",
+      "table": "03551",
+      "index": 2,
+      "codes": {
+        "Region": "0",
+        "GodkjSlakt": "3",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "GodkjSlakt": "Sau",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": 0
+      },
+      "value": 21807,
+      "status": null,
+      "relatedTaskId": "MAT-03",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Godkjent slaktevekt, ikke spiselig sluttprodukt eller forbruk.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "03551:3",
+      "table": "03551",
+      "index": 3,
+      "codes": {
+        "Region": "0",
+        "GodkjSlakt": "5",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "GodkjSlakt": "Svin",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": 0
+      },
+      "value": 131744,
+      "status": null,
+      "relatedTaskId": "MAT-03",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Godkjent slaktevekt, ikke spiselig sluttprodukt eller forbruk.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "03551:4",
+      "table": "03551",
+      "index": 4,
+      "codes": {
+        "Region": "0",
+        "GodkjSlakt": "6",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "GodkjSlakt": "Fjørfe",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": 0
+      },
+      "value": 121373,
+      "status": null,
+      "relatedTaskId": "MAT-03",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Godkjent slaktevekt, ikke spiselig sluttprodukt eller forbruk.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "03551:5",
+      "table": "03551",
+      "index": 5,
+      "codes": {
+        "Region": "0",
+        "GodkjSlakt": "7",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "GodkjSlakt": "Anna kjøt",
+        "ContentsCode": "Slakt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "tonn",
+        "decimals": 0
+      },
+      "value": 365,
+      "status": null,
+      "relatedTaskId": "MAT-03",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Godkjent slaktevekt, ikke spiselig sluttprodukt eller forbruk.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13648:0",
+      "table": "13648",
+      "index": 0,
+      "codes": {
+        "Region": "0",
+        "VekstarDekar": "14b",
+        "ContentsCode": "Avling",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "VekstarDekar": "Eng til slått rekna som tørrstoff",
+        "ContentsCode": "Avling (1000 tonn)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 tonn",
+        "decimals": 1
+      },
+      "value": 3543.2,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling og areal er ulike størrelser; grovfôr er ikke mat til mennesker.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13648:1",
+      "table": "13648",
+      "index": 1,
+      "codes": {
+        "Region": "0",
+        "VekstarDekar": "14b",
+        "ContentsCode": "AvlingPrDekar",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "VekstarDekar": "Eng til slått rekna som tørrstoff",
+        "ContentsCode": "Avling per dekar (kg)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 0
+      },
+      "value": 765,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "yield-per-decare",
+      "boundary": "Avling og areal er ulike størrelser; grovfôr er ikke mat til mennesker.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13648:2",
+      "table": "13648",
+      "index": 2,
+      "codes": {
+        "Region": "0",
+        "VekstarDekar": "11a",
+        "ContentsCode": "Avling",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "VekstarDekar": "Grønfôr- og silovekstar",
+        "ContentsCode": "Avling (1000 tonn)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 tonn",
+        "decimals": 1
+      },
+      "value": 172.3,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling og areal er ulike størrelser; grovfôr er ikke mat til mennesker.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13648:3",
+      "table": "13648",
+      "index": 3,
+      "codes": {
+        "Region": "0",
+        "VekstarDekar": "11a",
+        "ContentsCode": "AvlingPrDekar",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "VekstarDekar": "Grønfôr- og silovekstar",
+        "ContentsCode": "Avling per dekar (kg)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 0
+      },
+      "value": 1911,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "yield-per-decare",
+      "boundary": "Avling og areal er ulike størrelser; grovfôr er ikke mat til mennesker.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13648:4",
+      "table": "13648",
+      "index": 4,
+      "codes": {
+        "Region": "0",
+        "VekstarDekar": "10",
+        "ContentsCode": "Avling",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "VekstarDekar": "Potet",
+        "ContentsCode": "Avling (1000 tonn)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1000 tonn",
+        "decimals": 1
+      },
+      "value": 386.5,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "production-mass",
+      "boundary": "Avling og areal er ulike størrelser; grovfôr er ikke mat til mennesker.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13648:5",
+      "table": "13648",
+      "index": 5,
+      "codes": {
+        "Region": "0",
+        "VekstarDekar": "10",
+        "ContentsCode": "AvlingPrDekar",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Hele landet",
+        "VekstarDekar": "Potet",
+        "ContentsCode": "Avling per dekar (kg)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "kg",
+        "decimals": 0
+      },
+      "value": 3164,
+      "status": null,
+      "relatedTaskId": "MAT-01",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "yield-per-decare",
+      "boundary": "Avling og areal er ulike størrelser; grovfôr er ikke mat til mennesker.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    }
+  ],
+  "missingTables": [
+    "A06001"
+  ],
+  "actualWorkMinutes": null,
+  "localShare": null,
+  "physicalSupply": null,
+  "selfSufficiency": null
+}

@@ -4,12 +4,13 @@ import json
 import math
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import quote
 from paradis_ssb_services import fetch, validate, cell_records, sha, MAX_CELLS
 
 YEAR="2025"
 IDS=("07479","07480","03551","13648","A06001")
 NATIONAL={"hele landet","heile landet","norge","noreg"}
-AQUA_API="https://statistikkbanken.fiskeridir.no/PxWeb/api/v1/no/Fiskeridirektoratet/Fiskeridirektoratet__A_Akvakultur__A_06_Salg/A06001.px"
+AQUA_API="https://statistikkbanken.fiskeridir.no/PxWeb/api/v1/no/Fiskeridirektoratet/"
 
 def load_plan(path):
     p=json.loads(path.read_text(encoding="utf-8"))
@@ -24,6 +25,28 @@ def load_plan(path):
         if t["api"]!=expected:
             raise ValueError("Unexpected endpoint")
     return p
+
+def discover_aqua_api():
+    """Resolve exact table id using provider's live API catalogue, not UI folder paths."""
+    root=AQUA_API
+    def entries(url):
+        result=json.loads(fetch(url))
+        if not isinstance(result,list) or any(not isinstance(x,dict) for x in result):
+            raise ValueError("Unexpected catalogue response")
+        return result
+    def child(url, token):
+        matches=[x for x in entries(url) if x.get("type")=="l" and token in (str(x.get("id",""))+" "+str(x.get("text",""))).casefold()]
+        if len(matches)!=1:
+            raise ValueError("Catalogue folder not unique: "+token)
+        key=matches[0]["id"]
+        if not isinstance(key,str) or "/" in key or key in {".",".."}:
+            raise ValueError("Invalid catalogue folder id")
+        return url+quote(key,safe="")+"/"
+    folder=child(child(root,"akvakultur"),"salg")
+    matches=[x for x in entries(folder) if x.get("type")=="t" and str(x.get("id","")).casefold() in {"a06001","a06001.px"}]
+    if len(matches)!=1:
+        raise ValueError("A06001 not uniquely identified")
+    return folder+quote(matches[0]["id"],safe="")
 
 def query_physical(meta, target):
     variables=meta["variables"]
@@ -64,13 +87,15 @@ def run(out,plan):
     for target in plan["targets"]:
         table=target["id"]
         try:
-            raw_meta=fetch(target["api"])
+            endpoint=discover_aqua_api() if table=="A06001" else target["api"]
+            print("ENDPOINT",table,endpoint,flush=True)
+            raw_meta=fetch(endpoint)
             (out/(table+"-metadata.json")).write_bytes(raw_meta)
             meta=json.loads(raw_meta)
             query=query_physical(meta,table)
             raw_query=json.dumps(query,ensure_ascii=False,indent=2).encode("utf-8")
             (out/(table+"-query.json")).write_bytes(raw_query)
-            raw_data=fetch(target["api"],raw_query)
+            raw_data=fetch(endpoint,raw_query)
             raw_path=out/(table+"-data-unvalidated.json")
             raw_path.write_bytes(raw_data)
             dataset=json.loads(raw_data)
@@ -85,7 +110,7 @@ def run(out,plan):
                 (out/filename).write_bytes(raw)
                 artifacts[kind]={"file":filename,"sha256":sha(raw)}
             raw_path.unlink()
-            manifest["tables"].append({"table":table,"provider":target["provider"],"url":target["api"],"title":meta["title"],**stats,"artifacts":artifacts})
+            manifest["tables"].append({"table":table,"provider":target["provider"],"url":endpoint,"title":meta["title"],**stats,"artifacts":artifacts})
             print(table,stats,flush=True)
             print("TABLE",table,meta["title"],"DATA_SHA256",sha(raw_data),flush=True)
             for r in [r for r in rows if r["value"] is not None][:300]:
