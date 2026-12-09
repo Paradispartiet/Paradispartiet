@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "region": "NO",
+  "year": "2025",
+  "scope": "norwegian-vessel-wild-catch-round-mass",
+  "provider": "Fiskeridirektoratet",
+  "source": "https://www.fiskeridir.no/statistikk-tall-og-analyse/data-og-statistikk-om-yrkesfiske/fangst/om-dataene--fangst-offisiell-statistikk",
+  "catalogue": "https://statistikkbanken.fiskeridir.no/PxWeb/api/v1/no/Fiskeridirektoratet/",
+  "tableSearch": "Fangst av norske fartøy etter landingsnasjon, art og redskap",
+  "status": "source-plan-not-extracted",
+  "relatedTaskId": "MAT-02",
+  "actualWorkMinutes": null,
+  "localShare": null,
+  "physicalSupply": null,
+  "selfSufficiency": null
+}

@@ -1,0 +1,5 @@
+# R10.9 – villfiskfangst
+
+[Fiskeridirektoratets offisielle statistikk]( https://www.fiskeridir.no/statistikk-tall-og-analyse/data-og-statistikk-om-yrkesfiske/fangst/om-dataene--fangst-offisiell-statistikk ): endelige tall for 2000–2025, basert på landings- og sluttseddelregisteret og fartøyregisteret. Kildekatalogen har en tabellgruppe for norske fartøy etter landingsnasjon, art og redskap. Eksakt tabell og API-dimensjoner skal identifiseres fra metadata. Importen godtar kun én entydig tabell, eksplisitt total for landingsnasjon og eventuelle redskaps-/lengdegrupper, 2025 og rundvekt i tonn. Dersom total ikke er tilgjengelig, bevares katalog/metadata og importen avvises; ingen automatisk geografisk summering eller valg av norske landinger alene.
+
+Fangst kan omfatte omsatt forskningsfangst, skolekvoter, fritidsfiske og makroalger. Rundvekt er ikke netto produktvekt eller menneskemat. Norsk fartøy er ikke det samme som landing i Norge. Akvakultur og fangst skal ikke blandes i samme artsrad; handel krever avstemming av vektgrunnlag. Ingen nye målinger godkjent ennå. Ingen lokal allokering, arbeidstid eller selvforsyning.
