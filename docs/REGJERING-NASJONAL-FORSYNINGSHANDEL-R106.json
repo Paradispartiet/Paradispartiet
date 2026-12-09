@@ -1,0 +1,2625 @@
+{
+  "version": 1,
+  "status": "matched-trade-values-not-physical-supply",
+  "region": "NO",
+  "year": "2025",
+  "table": "08819",
+  "source": "https://www.ssb.no/statbank/table/08819/",
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48264010933",
+  "sourceCommit": "666d4f2d37e2dcbb0488897f4e0966d6412fffaf",
+  "baselineCommit": "8234d7b61b785e67c407617bd767dc8527b2e283",
+  "artifact": {
+    "id": 16263124917,
+    "sha256": "1a72d620c71dc24eac90e885f11632156add8b22348897324864e97a5c5184f3"
+  },
+  "dataSha256": "22deed49b17fd0f1232db9c37a801465b5240465bdc22fcf15326a27e40b1765",
+  "summary": {
+    "groups": 49,
+    "matchedImports": 49,
+    "newExports": 49,
+    "changedImports": 0,
+    "missing": 0
+  },
+  "groups": [
+    {
+      "code": "-",
+      "label": "Varer i alt",
+      "relatedTaskId": null,
+      "baselineId": "08819:0",
+      "importVerification": {
+        "index": 0,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "-",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Varer i alt",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 1117938305,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:-",
+        "index": 49,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "-",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Varer i alt",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 1778790739,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "034",
+      "label": "Fisk, fersk, kjølt el. fryst",
+      "relatedTaskId": "MAT-02",
+      "baselineId": "08819:10",
+      "importVerification": {
+        "index": 1,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "034",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Fisk, fersk, kjølt el. fryst",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 5654434,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:034",
+        "index": 50,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "034",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Fisk, fersk, kjølt el. fryst",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 156655132,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "035",
+      "label": "Fisk, tørket, saltet, i saltlake el. røkt",
+      "relatedTaskId": "MAT-02",
+      "baselineId": "08819:11",
+      "importVerification": {
+        "index": 2,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "035",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Fisk, tørket, saltet, i saltlake el. røkt",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 100592,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:035",
+        "index": 51,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "035",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Fisk, tørket, saltet, i saltlake el. røkt",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 11356243,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "036",
+      "label": "Krepsdyr og bløtdyr",
+      "relatedTaskId": "MAT-02",
+      "baselineId": "08819:12",
+      "importVerification": {
+        "index": 3,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "036",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Krepsdyr og bløtdyr",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 863505,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:036",
+        "index": 52,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "036",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Krepsdyr og bløtdyr",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 4249162,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "037",
+      "label": "Fisk, krepsdyr, bløtdyr og andre virvelløse sjødyr, tilberedt eller konservert, i.e.n.",
+      "relatedTaskId": "MAT-02",
+      "baselineId": "08819:13",
+      "importVerification": {
+        "index": 4,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "037",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Fisk, krepsdyr, bløtdyr og andre virvelløse sjødyr, tilberedt eller konservert, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 1480817,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:037",
+        "index": 53,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "037",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Fisk, krepsdyr, bløtdyr og andre virvelløse sjødyr, tilberedt eller konservert, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 1650216,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "041",
+      "label": "Hvete (herunder triticum spelta), umalt",
+      "relatedTaskId": null,
+      "baselineId": "08819:14",
+      "importVerification": {
+        "index": 5,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "041",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Hvete (herunder triticum spelta), umalt",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 1244434,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:041",
+        "index": 54,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "041",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Hvete (herunder triticum spelta), umalt",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 296,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "042",
+      "label": "Ris",
+      "relatedTaskId": null,
+      "baselineId": "08819:15",
+      "importVerification": {
+        "index": 6,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "042",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Ris",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 524229,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:042",
+        "index": 55,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "042",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Ris",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 9856,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "043",
+      "label": "Bygg, umalt",
+      "relatedTaskId": null,
+      "baselineId": "08819:16",
+      "importVerification": {
+        "index": 7,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "043",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Bygg, umalt",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 52539,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:043",
+        "index": 56,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "043",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Bygg, umalt",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 869,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "044",
+      "label": "Mais (unntatt sukkermais), umalt",
+      "relatedTaskId": null,
+      "baselineId": "08819:17",
+      "importVerification": {
+        "index": 8,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "044",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Mais (unntatt sukkermais), umalt",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 318924,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:044",
+        "index": 57,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "044",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Mais (unntatt sukkermais), umalt",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 407,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "045",
+      "label": "Annet korn, umalt",
+      "relatedTaskId": null,
+      "baselineId": "08819:18",
+      "importVerification": {
+        "index": 9,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "045",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Annet korn, umalt",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 142577,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:045",
+        "index": 58,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "045",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Annet korn, umalt",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 479,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "054",
+      "label": "Grønnsaker, friske, kjølte, fryste eller midlertidig konserverte (herunder tørkede belgfrukter), røtter, knoller og andre spiselige grønnsakprodukter, i.e.n., friske eller tørkede",
+      "relatedTaskId": null,
+      "baselineId": "08819:22",
+      "importVerification": {
+        "index": 10,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "054",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Grønnsaker, friske, kjølte, fryste eller midlertidig konserverte (herunder tørkede belgfrukter), røtter, knoller og andre spiselige grønnsakprodukter, i.e.n., friske eller tørkede",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 5627274,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:054",
+        "index": 59,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "054",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Grønnsaker, friske, kjølte, fryste eller midlertidig konserverte (herunder tørkede belgfrukter), røtter, knoller og andre spiselige grønnsakprodukter, i.e.n., friske eller tørkede",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 9038,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "057",
+      "label": "Frukter og nøtter, unntatt oljenøtter, friske eller tørkede",
+      "relatedTaskId": null,
+      "baselineId": "08819:24",
+      "importVerification": {
+        "index": 11,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "057",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Frukter og nøtter, unntatt oljenøtter, friske eller tørkede",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 9608603,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:057",
+        "index": 60,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "057",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Frukter og nøtter, unntatt oljenøtter, friske eller tørkede",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 48259,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "061",
+      "label": "Sukker, melasse og honning",
+      "relatedTaskId": null,
+      "baselineId": "08819:27",
+      "importVerification": {
+        "index": 12,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "061",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Sukker, melasse og honning",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 1351111,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:061",
+        "index": 61,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "061",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Sukker, melasse og honning",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 32300,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "081",
+      "label": "Dyrefor (unntatt umalt korn)",
+      "relatedTaskId": null,
+      "baselineId": "08819:34",
+      "importVerification": {
+        "index": 13,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "081",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Dyrefor (unntatt umalt korn)",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 20001385,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:081",
+        "index": 62,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "081",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Dyrefor (unntatt umalt korn)",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 6179613,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "541",
+      "label": "Medisinske og farmasøytiske produkter, unntatt medikamenter som hører under gruppe 542",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:105",
+      "importVerification": {
+        "index": 14,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "541",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Medisinske og farmasøytiske produkter, unntatt medikamenter som hører under gruppe 542",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 14039646,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:541",
+        "index": 63,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "541",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Medisinske og farmasøytiske produkter, unntatt medikamenter som hører under gruppe 542",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 7129868,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "542",
+      "label": "Legemidler, herunder veterinære legemidler",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:106",
+      "importVerification": {
+        "index": 15,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "542",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Legemidler, herunder veterinære legemidler",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 21984334,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:542",
+        "index": 64,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "542",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Legemidler, herunder veterinære legemidler",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 6386006,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "651",
+      "label": "Tekstilgarn",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:137",
+      "importVerification": {
+        "index": 16,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "651",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Tekstilgarn",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 1454026,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:651",
+        "index": 65,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "651",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Tekstilgarn",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 1356605,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "652",
+      "label": "Vevnader av bomull",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:138",
+      "importVerification": {
+        "index": 17,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "652",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Vevnader av bomull",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 81528,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:652",
+        "index": 66,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "652",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Vevnader av bomull",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 3271,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "653",
+      "label": "Vevnader av syntetiske eller kunstige tekstilfibrer",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:139",
+      "importVerification": {
+        "index": 18,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "653",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Vevnader av syntetiske eller kunstige tekstilfibrer",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 249760,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:653",
+        "index": 67,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "653",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Vevnader av syntetiske eller kunstige tekstilfibrer",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 17308,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "661",
+      "label": "Kalk, sement og bygningsmaterialer (unntatt glass og leirvarer)",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:146",
+      "importVerification": {
+        "index": 19,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "661",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Kalk, sement og bygningsmaterialer (unntatt glass og leirvarer)",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 1903212,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:661",
+        "index": 68,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "661",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Kalk, sement og bygningsmaterialer (unntatt glass og leirvarer)",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 801627,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "674",
+      "label": "Flatvalsede produkter av jern eller ulegert stål, med plettering, belegg eller overdrag",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:156",
+      "importVerification": {
+        "index": 20,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "674",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Flatvalsede produkter av jern eller ulegert stål, med plettering, belegg eller overdrag",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 1090102,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:674",
+        "index": 69,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "674",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Flatvalsede produkter av jern eller ulegert stål, med plettering, belegg eller overdrag",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 88240,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "682",
+      "label": "Kopper",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:163",
+      "importVerification": {
+        "index": 21,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "682",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Kopper",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 3327155,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:682",
+        "index": 70,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "682",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Kopper",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 2279933,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "684",
+      "label": "Aluminium",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:165",
+      "importVerification": {
+        "index": 22,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "684",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Aluminium",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 8305821,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:684",
+        "index": 71,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "684",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Aluminium",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 52922253,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "691",
+      "label": "Konstruksjoner og deler til disse av jern, stål eller aluminium",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:170",
+      "importVerification": {
+        "index": 23,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "691",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Konstruksjoner og deler til disse av jern, stål eller aluminium",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 20245819,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:691",
+        "index": 72,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "691",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Konstruksjoner og deler til disse av jern, stål eller aluminium",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 5537328,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "699",
+      "label": "Varer av uedle metaller, i.e.n.",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:177",
+      "importVerification": {
+        "index": 24,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "699",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Varer av uedle metaller, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 14996540,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:699",
+        "index": 73,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "699",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Varer av uedle metaller, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 5263063,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "713",
+      "label": "Stempeldrevne forbrenningsmotorer og deler dertil, i.e.n.",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:180",
+      "importVerification": {
+        "index": 25,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "713",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Stempeldrevne forbrenningsmotorer og deler dertil, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 3512791,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:713",
+        "index": 74,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "713",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Stempeldrevne forbrenningsmotorer og deler dertil, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 2219717,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "716",
+      "label": "Roterende elektriske maskiner og apparater og deler dertil, i.e.n.",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:182",
+      "importVerification": {
+        "index": 26,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "716",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Roterende elektriske maskiner og apparater og deler dertil, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 5280289,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:716",
+        "index": 75,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "716",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Roterende elektriske maskiner og apparater og deler dertil, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 2656070,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "721",
+      "label": "Landbruksmaskiner (unntatt traktorer) og deler dertil",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:184",
+      "importVerification": {
+        "index": 27,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "721",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Landbruksmaskiner (unntatt traktorer) og deler dertil",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 4852159,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:721",
+        "index": 76,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "721",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Landbruksmaskiner (unntatt traktorer) og deler dertil",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 1457934,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "722",
+      "label": "Traktorer (unntatt de som hører under varepostene 744.14 og 744.15)",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:185",
+      "importVerification": {
+        "index": 28,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "722",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Traktorer (unntatt de som hører under varepostene 744.14 og 744.15)",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 2455317,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:722",
+        "index": 77,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "722",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Traktorer (unntatt de som hører under varepostene 744.14 og 744.15)",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 293669,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "723",
+      "label": "Anleggsmaskiner og -utstyr samt deler dertil",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:186",
+      "importVerification": {
+        "index": 29,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "723",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Anleggsmaskiner og -utstyr samt deler dertil",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 14566632,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:723",
+        "index": 78,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "723",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Anleggsmaskiner og -utstyr samt deler dertil",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 5720933,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "728",
+      "label": "Andre maskiner og utstyr for spesielle industrier, og deler dertil, i.e.n.",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:191",
+      "importVerification": {
+        "index": 30,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "728",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Andre maskiner og utstyr for spesielle industrier, og deler dertil, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 11521713,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:728",
+        "index": 79,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "728",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Andre maskiner og utstyr for spesielle industrier, og deler dertil, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 7835069,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "741",
+      "label": "Varme- og kjøleutstyr, samt deler dertil, i.e.n.",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:196",
+      "importVerification": {
+        "index": 31,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "741",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Varme- og kjøleutstyr, samt deler dertil, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 11442562,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:741",
+        "index": 80,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "741",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Varme- og kjøleutstyr, samt deler dertil, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 2200314,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "742",
+      "label": "Pumper for væsker, også med måleutstyr: væskeelevatorer: deler til slike pumper og væskeelevatorer",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:197",
+      "importVerification": {
+        "index": 32,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "742",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Pumper for væsker, også med måleutstyr: væskeelevatorer: deler til slike pumper og væskeelevatorer",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 5362085,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:742",
+        "index": 81,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "742",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Pumper for væsker, også med måleutstyr: væskeelevatorer: deler til slike pumper og væskeelevatorer",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 10674968,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "743",
+      "label": "Pumper (unntatt pumper for væsker), luft- eller andre gasskompressorer og vifter: ventilasjons- eller resirkulasjonshetter med innebygd vifte, også med filter: sentrifuger: apparater for filtrering eller rensing: samt deler dertil",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:198",
+      "importVerification": {
+        "index": 33,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "743",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Pumper (unntatt pumper for væsker), luft- eller andre gasskompressorer og vifter: ventilasjons- eller resirkulasjonshetter med innebygd vifte, også med filter: sentrifuger: apparater for filtrering eller rensing: samt deler dertil",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 11396536,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:743",
+        "index": 82,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "743",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Pumper (unntatt pumper for væsker), luft- eller andre gasskompressorer og vifter: ventilasjons- eller resirkulasjonshetter med innebygd vifte, også med filter: sentrifuger: apparater for filtrering eller rensing: samt deler dertil",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 5160968,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "744",
+      "label": "Mekanisk utstyr for håndtering av gods, samt deler dertil, i.e.n.",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:199",
+      "importVerification": {
+        "index": 34,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "744",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Mekanisk utstyr for håndtering av gods, samt deler dertil, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 12972930,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:744",
+        "index": 83,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "744",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Mekanisk utstyr for håndtering av gods, samt deler dertil, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 3780803,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "745",
+      "label": "Andre ikke-elektriske maskiner, apparater og verktøy, samt deler dertil, i.e.n.",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:200",
+      "importVerification": {
+        "index": 35,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "745",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Andre ikke-elektriske maskiner, apparater og verktøy, samt deler dertil, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 4197834,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:745",
+        "index": 84,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "745",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Andre ikke-elektriske maskiner, apparater og verktøy, samt deler dertil, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 811871,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "752",
+      "label": "Automatiske databehandlingsmaskiner og enheter dertil: magnetiske eller optiske lesere, maskiner for overføring av data til databærere i kodet form samt maskiner for bearbeiding av slike data, i.e.n.",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:206",
+      "importVerification": {
+        "index": 36,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "752",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Automatiske databehandlingsmaskiner og enheter dertil: magnetiske eller optiske lesere, maskiner for overføring av data til databærere i kodet form samt maskiner for bearbeiding av slike data, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 36915978,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:752",
+        "index": 85,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "752",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Automatiske databehandlingsmaskiner og enheter dertil: magnetiske eller optiske lesere, maskiner for overføring av data til databærere i kodet form samt maskiner for bearbeiding av slike data, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 4139506,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "759",
+      "label": "Deler og tilbehør (unntatt deksler, bærekasser og liknende) som utelukkende eller fortrinnsvis kan brukes til maskiner som hører under gruppene 751 og 752",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:207",
+      "importVerification": {
+        "index": 37,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "759",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Deler og tilbehør (unntatt deksler, bærekasser og liknende) som utelukkende eller fortrinnsvis kan brukes til maskiner som hører under gruppene 751 og 752",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 4273571,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:759",
+        "index": 86,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "759",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Deler og tilbehør (unntatt deksler, bærekasser og liknende) som utelukkende eller fortrinnsvis kan brukes til maskiner som hører under gruppene 751 og 752",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 1571232,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "764",
+      "label": "Telekommunikasjonsutstyr, i.e.n., og deler, i.e.n., samt tilbehør for apparater og utstyr som hører under hovedgruppe 76",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:211",
+      "importVerification": {
+        "index": 38,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "764",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Telekommunikasjonsutstyr, i.e.n., og deler, i.e.n., samt tilbehør for apparater og utstyr som hører under hovedgruppe 76",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 33892628,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:764",
+        "index": 87,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "764",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Telekommunikasjonsutstyr, i.e.n., og deler, i.e.n., samt tilbehør for apparater og utstyr som hører under hovedgruppe 76",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 11782284,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "772",
+      "label": "Elektriske apparater til å slutte, bryte, sikre eller forbinde elektr. Strømkretser (f.eks. Brytere, releer, sikringer etc.); elektr. Motstandere, unnt. Hetelegemer; trykte kretser; bryter- og kontrolltavler o.l., utstyrt med to eller flere app. Til å slutte, bryte, sikre eller forbinde elektr. Strømkretser (unnt. Velgere u. Undergr. 764.1)",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:213",
+      "importVerification": {
+        "index": 39,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "772",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Elektriske apparater til å slutte, bryte, sikre eller forbinde elektr. Strømkretser (f.eks. Brytere, releer, sikringer etc.); elektr. Motstandere, unnt. Hetelegemer; trykte kretser; bryter- og kontrolltavler o.l., utstyrt med to eller flere app. Til å slutte, bryte, sikre eller forbinde elektr. Strømkretser (unnt. Velgere u. Undergr. 764.1)",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 16382026,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:772",
+        "index": 88,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "772",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Elektriske apparater til å slutte, bryte, sikre eller forbinde elektr. Strømkretser (f.eks. Brytere, releer, sikringer etc.); elektr. Motstandere, unnt. Hetelegemer; trykte kretser; bryter- og kontrolltavler o.l., utstyrt med to eller flere app. Til å slutte, bryte, sikre eller forbinde elektr. Strømkretser (unnt. Velgere u. Undergr. 764.1)",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 10550465,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "773",
+      "label": "Utstyr for overføring av elektrisitet, i.e.n.",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:214",
+      "importVerification": {
+        "index": 40,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "773",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Utstyr for overføring av elektrisitet, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 9303087,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:773",
+        "index": 89,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "773",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Utstyr for overføring av elektrisitet, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 7460827,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "778",
+      "label": "Elektriske maskiner og apparater, i.e.n.",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:218",
+      "importVerification": {
+        "index": 41,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "778",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Elektriske maskiner og apparater, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 17945549,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:778",
+        "index": 90,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "778",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Elektriske maskiner og apparater, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 7357439,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "781",
+      "label": "Biler og andre motorkjøretøyer hovedsakelig konstruert for transport av personer (unntatt kjøretøyer for kollektivtransport), herunder stasjonsvogner og racerbiler",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:219",
+      "importVerification": {
+        "index": 42,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "781",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Biler og andre motorkjøretøyer hovedsakelig konstruert for transport av personer (unntatt kjøretøyer for kollektivtransport), herunder stasjonsvogner og racerbiler",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 75830080,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:781",
+        "index": 91,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "781",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Biler og andre motorkjøretøyer hovedsakelig konstruert for transport av personer (unntatt kjøretøyer for kollektivtransport), herunder stasjonsvogner og racerbiler",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 3100964,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "782",
+      "label": "Motorkjøretøyer for transport av gods og kjøretøyer for spesielle formål",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:220",
+      "importVerification": {
+        "index": 43,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "782",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Motorkjøretøyer for transport av gods og kjøretøyer for spesielle formål",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 20506179,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:782",
+        "index": 92,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "782",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Motorkjøretøyer for transport av gods og kjøretøyer for spesielle formål",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 5104330,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "784",
+      "label": "Deler og tilbehør til motorkjøretøyer som hører under gruppene 722, 781, 782 og 783",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:222",
+      "importVerification": {
+        "index": 44,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "784",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Deler og tilbehør til motorkjøretøyer som hører under gruppene 722, 781, 782 og 783",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 11541510,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:784",
+        "index": 93,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "784",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Deler og tilbehør til motorkjøretøyer som hører under gruppene 722, 781, 782 og 783",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 5716380,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "785",
+      "label": "Motorsykler (herunder mopeder) og sykler, også med motor): invalidevogner",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:223",
+      "importVerification": {
+        "index": 45,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "785",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Motorsykler (herunder mopeder) og sykler, også med motor): invalidevogner",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 4296342,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:785",
+        "index": 94,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "785",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Motorsykler (herunder mopeder) og sykler, også med motor): invalidevogner",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 240292,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "872",
+      "label": "Instrumenter og apparater, i.e.n., til medisinsk, kirurgisk, dental eller veterinær bruk",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:242",
+      "importVerification": {
+        "index": 46,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "872",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Instrumenter og apparater, i.e.n., til medisinsk, kirurgisk, dental eller veterinær bruk",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 7271883,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:872",
+        "index": 95,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "872",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Instrumenter og apparater, i.e.n., til medisinsk, kirurgisk, dental eller veterinær bruk",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 743574,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "874",
+      "label": "Instrumenter og apparater for måling, analyse og kontroll, i.e.n.",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:244",
+      "importVerification": {
+        "index": 47,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "874",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Instrumenter og apparater for måling, analyse og kontroll, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 18850480,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:874",
+        "index": 96,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "874",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Instrumenter og apparater for måling, analyse og kontroll, i.e.n.",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 20931926,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    },
+    {
+      "code": "893",
+      "label": "Varer, i.e.n., av plast",
+      "relatedTaskId": "DIG-01",
+      "baselineId": "08819:252",
+      "importVerification": {
+        "index": 48,
+        "codes": {
+          "ImpEks": "1",
+          "SITC": "893",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Import",
+          "SITC": "Varer, i.e.n., av plast",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 13730469,
+        "status": null,
+        "baselineMatched": true
+      },
+      "exportReference": {
+        "id": "08819:export:893",
+        "index": 97,
+        "codes": {
+          "ImpEks": "2",
+          "SITC": "893",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "labels": {
+          "ImpEks": "Eksport",
+          "SITC": "Varer, i.e.n., av plast",
+          "ContentsCode": "Verdi",
+          "Tid": "2025"
+        },
+        "unit": {
+          "base": "1 000 kr",
+          "decimals": 0
+        },
+        "value": 3510780,
+        "status": null
+      },
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null
+    }
+  ],
+  "actualWorkMinutes": null,
+  "localShare": null,
+  "physicalSupply": null
+}

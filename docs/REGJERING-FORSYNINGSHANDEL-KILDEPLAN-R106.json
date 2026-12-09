@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "scope": "national-trade-value-context",
+  "region": "NO",
+  "year": "2025",
+  "table": "08819",
+  "source": "https://www.ssb.no/statbank/table/08819/",
+  "directions": [
+    "1",
+    "2"
+  ],
+  "measure": "Verdi",
+  "groups": [
+    {
+      "code": "-",
+      "label": "Varer i alt",
+      "baselineId": "08819:0",
+      "relatedTaskId": null
+    },
+    {
+      "code": "034",
+      "label": "Fisk, fersk, kjølt el. fryst",
+      "baselineId": "08819:10",
+      "relatedTaskId": "MAT-02"
+    },
+    {
+      "code": "035",
+      "label": "Fisk, tørket, saltet, i saltlake el. røkt",
+      "baselineId": "08819:11",
+      "relatedTaskId": "MAT-02"
+    },
+    {
+      "code": "036",
+      "label": "Krepsdyr og bløtdyr",
+      "baselineId": "08819:12",
+      "relatedTaskId": "MAT-02"
+    },
+    {
+      "code": "037",
+      "label": "Fisk, krepsdyr, bløtdyr og andre virvelløse sjødyr, tilberedt eller konservert, i.e.n.",
+      "baselineId": "08819:13",
+      "relatedTaskId": "MAT-02"
+    },
+    {
+      "code": "041",
+      "label": "Hvete (herunder triticum spelta), umalt",
+      "baselineId": "08819:14",
+      "relatedTaskId": null
+    },
+    {
+      "code": "042",
+      "label": "Ris",
+      "baselineId": "08819:15",
+      "relatedTaskId": null
+    },
+    {
+      "code": "043",
+      "label": "Bygg, umalt",
+      "baselineId": "08819:16",
+      "relatedTaskId": null
+    },
+    {
+      "code": "044",
+      "label": "Mais (unntatt sukkermais), umalt",
+      "baselineId": "08819:17",
+      "relatedTaskId": null
+    },
+    {
+      "code": "045",
+      "label": "Annet korn, umalt",
+      "baselineId": "08819:18",
+      "relatedTaskId": null
+    },
+    {
+      "code": "054",
+      "label": "Grønnsaker, friske, kjølte, fryste eller midlertidig konserverte (herunder tørkede belgfrukter), røtter, knoller og andre spiselige grønnsakprodukter, i.e.n., friske eller tørkede",
+      "baselineId": "08819:22",
+      "relatedTaskId": null
+    },
+    {
+      "code": "057",
+      "label": "Frukter og nøtter, unntatt oljenøtter, friske eller tørkede",
+      "baselineId": "08819:24",
+      "relatedTaskId": null
+    },
+    {
+      "code": "061",
+      "label": "Sukker, melasse og honning",
+      "baselineId": "08819:27",
+      "relatedTaskId": null
+    },
+    {
+      "code": "081",
+      "label": "Dyrefor (unntatt umalt korn)",
+      "baselineId": "08819:34",
+      "relatedTaskId": null
+    },
+    {
+      "code": "541",
+      "label": "Medisinske og farmasøytiske produkter, unntatt medikamenter som hører under gruppe 542",
+      "baselineId": "08819:105",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "542",
+      "label": "Legemidler, herunder veterinære legemidler",
+      "baselineId": "08819:106",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "651",
+      "label": "Tekstilgarn",
+      "baselineId": "08819:137",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "652",
+      "label": "Vevnader av bomull",
+      "baselineId": "08819:138",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "653",
+      "label": "Vevnader av syntetiske eller kunstige tekstilfibrer",
+      "baselineId": "08819:139",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "661",
+      "label": "Kalk, sement og bygningsmaterialer (unntatt glass og leirvarer)",
+      "baselineId": "08819:146",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "674",
+      "label": "Flatvalsede produkter av jern eller ulegert stål, med plettering, belegg eller overdrag",
+      "baselineId": "08819:156",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "682",
+      "label": "Kopper",
+      "baselineId": "08819:163",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "684",
+      "label": "Aluminium",
+      "baselineId": "08819:165",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "691",
+      "label": "Konstruksjoner og deler til disse av jern, stål eller aluminium",
+      "baselineId": "08819:170",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "699",
+      "label": "Varer av uedle metaller, i.e.n.",
+      "baselineId": "08819:177",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "713",
+      "label": "Stempeldrevne forbrenningsmotorer og deler dertil, i.e.n.",
+      "baselineId": "08819:180",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "716",
+      "label": "Roterende elektriske maskiner og apparater og deler dertil, i.e.n.",
+      "baselineId": "08819:182",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "721",
+      "label": "Landbruksmaskiner (unntatt traktorer) og deler dertil",
+      "baselineId": "08819:184",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "722",
+      "label": "Traktorer (unntatt de som hører under varepostene 744.14 og 744.15)",
+      "baselineId": "08819:185",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "723",
+      "label": "Anleggsmaskiner og -utstyr samt deler dertil",
+      "baselineId": "08819:186",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "728",
+      "label": "Andre maskiner og utstyr for spesielle industrier, og deler dertil, i.e.n.",
+      "baselineId": "08819:191",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "741",
+      "label": "Varme- og kjøleutstyr, samt deler dertil, i.e.n.",
+      "baselineId": "08819:196",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "742",
+      "label": "Pumper for væsker, også med måleutstyr: væskeelevatorer: deler til slike pumper og væskeelevatorer",
+      "baselineId": "08819:197",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "743",
+      "label": "Pumper (unntatt pumper for væsker), luft- eller andre gasskompressorer og vifter: ventilasjons- eller resirkulasjonshetter med innebygd vifte, også med filter: sentrifuger: apparater for filtrering eller rensing: samt deler dertil",
+      "baselineId": "08819:198",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "744",
+      "label": "Mekanisk utstyr for håndtering av gods, samt deler dertil, i.e.n.",
+      "baselineId": "08819:199",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "745",
+      "label": "Andre ikke-elektriske maskiner, apparater og verktøy, samt deler dertil, i.e.n.",
+      "baselineId": "08819:200",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "752",
+      "label": "Automatiske databehandlingsmaskiner og enheter dertil: magnetiske eller optiske lesere, maskiner for overføring av data til databærere i kodet form samt maskiner for bearbeiding av slike data, i.e.n.",
+      "baselineId": "08819:206",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "759",
+      "label": "Deler og tilbehør (unntatt deksler, bærekasser og liknende) som utelukkende eller fortrinnsvis kan brukes til maskiner som hører under gruppene 751 og 752",
+      "baselineId": "08819:207",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "764",
+      "label": "Telekommunikasjonsutstyr, i.e.n., og deler, i.e.n., samt tilbehør for apparater og utstyr som hører under hovedgruppe 76",
+      "baselineId": "08819:211",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "772",
+      "label": "Elektriske apparater til å slutte, bryte, sikre eller forbinde elektr. Strømkretser (f.eks. Brytere, releer, sikringer etc.); elektr. Motstandere, unnt. Hetelegemer; trykte kretser; bryter- og kontrolltavler o.l., utstyrt med to eller flere app. Til å slutte, bryte, sikre eller forbinde elektr. Strømkretser (unnt. Velgere u. Undergr. 764.1)",
+      "baselineId": "08819:213",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "773",
+      "label": "Utstyr for overføring av elektrisitet, i.e.n.",
+      "baselineId": "08819:214",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "778",
+      "label": "Elektriske maskiner og apparater, i.e.n.",
+      "baselineId": "08819:218",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "781",
+      "label": "Biler og andre motorkjøretøyer hovedsakelig konstruert for transport av personer (unntatt kjøretøyer for kollektivtransport), herunder stasjonsvogner og racerbiler",
+      "baselineId": "08819:219",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "782",
+      "label": "Motorkjøretøyer for transport av gods og kjøretøyer for spesielle formål",
+      "baselineId": "08819:220",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "784",
+      "label": "Deler og tilbehør til motorkjøretøyer som hører under gruppene 722, 781, 782 og 783",
+      "baselineId": "08819:222",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "785",
+      "label": "Motorsykler (herunder mopeder) og sykler, også med motor): invalidevogner",
+      "baselineId": "08819:223",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "872",
+      "label": "Instrumenter og apparater, i.e.n., til medisinsk, kirurgisk, dental eller veterinær bruk",
+      "baselineId": "08819:242",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "874",
+      "label": "Instrumenter og apparater for måling, analyse og kontroll, i.e.n.",
+      "baselineId": "08819:244",
+      "relatedTaskId": "DIG-01"
+    },
+    {
+      "code": "893",
+      "label": "Varer, i.e.n., av plast",
+      "baselineId": "08819:252",
+      "relatedTaskId": "DIG-01"
+    }
+  ],
+  "actualWorkMinutes": null,
+  "localShare": null,
+  "physicalSupply": null
+}
