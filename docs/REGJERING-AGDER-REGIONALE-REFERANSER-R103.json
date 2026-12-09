@@ -1,0 +1,941 @@
+{
+  "version": 1,
+  "status": "source-cell-checked-regional-context",
+  "region": "42",
+  "regionName": "Agder",
+  "year": "2025",
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48152562310",
+  "sourceCommit": "1c688ea1c1c120bb9037bc49d81c9eeb2f479803",
+  "artifact": {
+    "id": 16213150392,
+    "sha256": "27bc55a6785f875dc32f6f7cc6577e9afb710cb418632b841f7e7451ea45a908"
+  },
+  "tables": {
+    "11900": {
+      "title": "11900: Årsverk i videregående opplæring, etter region, statistikkvariabel og år",
+      "sha256": "fb65a831d71e2427bd8e9af28cb5d7d8f2d1c895b1a4174ddc6825adb245c07e",
+      "url": "https://www.ssb.no/statbank/table/11900/"
+    },
+    "12274": {
+      "title": "12274: Ungdom 16-18 år i videregående opplæring, etter innvandringsbakgrunn, utdanningsstatus, region, statistikkvariabel og år",
+      "sha256": "71a511d76b0d4df0a1cab7bc9d298c71e9069fee2ba45c078ee661c12af58892",
+      "url": "https://www.ssb.no/statbank/table/12274/"
+    },
+    "14824": {
+      "title": "14824: Pasienter, behandlinger og oppholdsdøgn i somatisk spesialisthelsetjeneste, etter region, kjønn, alder, aktører innen spesialisthelsetjenesten, diagnose, statistikkvariabel og år",
+      "sha256": "aa4659dbc24d9e12670771252e4f1c7afd9d8208e88c5cf2b04870e3feeda717",
+      "url": "https://www.ssb.no/statbank/table/14824/"
+    },
+    "06670": {
+      "title": "06670: Kollektivtransport med buss, etter region, statistikkvariabel og år",
+      "sha256": "0b9e3a57b47e4d203324fc8c3a86834de5df5f2fd547b3c447b2bb8c7b2df128",
+      "url": "https://www.ssb.no/statbank/table/06670/"
+    }
+  },
+  "rows": [
+    {
+      "id": "06670:0",
+      "table": "06670",
+      "index": 0,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "VognKM",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Vognkilometer (1 000 km)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 km",
+        "decimals": 0
+      },
+      "value": 22842,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "06670:1",
+      "table": "06670",
+      "index": 1,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "VognTimer",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Vogntimer (1 000 timer)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 timer",
+        "decimals": 0
+      },
+      "value": 681,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "06670:3",
+      "table": "06670",
+      "index": 3,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "SeteKM",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Setekm (1 000 km)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 km",
+        "decimals": 0
+      },
+      "value": 788389,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "06670:4",
+      "table": "06670",
+      "index": 4,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "Plasskm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Plasskm (1 000 km)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 km",
+        "decimals": 0
+      },
+      "value": 1023806,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "06670:5",
+      "table": "06670",
+      "index": 5,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "Passasjerer",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Passasjerer (1 000)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 passasjerer",
+        "decimals": 0
+      },
+      "value": 21340,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "06670:6",
+      "table": "06670",
+      "index": 6,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "PassasjerKM",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Passasjerkm (1 000 km)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 km",
+        "decimals": 0
+      },
+      "value": 190489,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "06670:7",
+      "table": "06670",
+      "index": 7,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "Billett",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Billettinntekt (1 000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 260963,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "06670:8",
+      "table": "06670",
+      "index": 8,
+      "codes": {
+        "Region": "42",
+        "ContentsCode": "OffKjop",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "ContentsCode": "Offentlige kjøp (1 000 kr)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 kr",
+        "decimals": 0
+      },
+      "value": 679559,
+      "status": null,
+      "relatedTaskId": "TRA-01",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Bussproduksjon og reiser i regional statistikk; vogntimer er ikke personelltimer."
+    },
+    {
+      "id": "14824:0",
+      "table": "14824",
+      "index": 0,
+      "codes": {
+        "Region": "42",
+        "Kjonn": "0",
+        "Alder": "999A",
+        "Aktor": "_T",
+        "Diagnose": "_T",
+        "ContentsCode": "Pasient",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "Kjonn": "Begge kjønn",
+        "Alder": "Alle aldre",
+        "Aktor": "I alt",
+        "Diagnose": "I alt",
+        "ContentsCode": "Pasienter",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 160071,
+      "status": null,
+      "relatedTaskId": "HEL-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Somatisk spesialisthelsetjeneste, alle valgte totalgrupper; pasientgrupper kan overlappe. Ingen lokal allokering."
+    },
+    {
+      "id": "14824:1",
+      "table": "14824",
+      "index": 1,
+      "codes": {
+        "Region": "42",
+        "Kjonn": "0",
+        "Alder": "999A",
+        "Aktor": "_T",
+        "Diagnose": "_T",
+        "ContentsCode": "PasientPolikl",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "Kjonn": "Begge kjønn",
+        "Alder": "Alle aldre",
+        "Aktor": "I alt",
+        "Diagnose": "I alt",
+        "ContentsCode": "Pasienter i poliklinikk",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 153243,
+      "status": null,
+      "relatedTaskId": "HEL-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Somatisk spesialisthelsetjeneste, alle valgte totalgrupper; pasientgrupper kan overlappe. Ingen lokal allokering."
+    },
+    {
+      "id": "14824:2",
+      "table": "14824",
+      "index": 2,
+      "codes": {
+        "Region": "42",
+        "Kjonn": "0",
+        "Alder": "999A",
+        "Aktor": "_T",
+        "Diagnose": "_T",
+        "ContentsCode": "PasientDognBeh",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "Kjonn": "Begge kjønn",
+        "Alder": "Alle aldre",
+        "Aktor": "I alt",
+        "Diagnose": "I alt",
+        "ContentsCode": "Pasienter i døgnbehandling",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 32655,
+      "status": null,
+      "relatedTaskId": "HEL-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Somatisk spesialisthelsetjeneste, alle valgte totalgrupper; pasientgrupper kan overlappe. Ingen lokal allokering."
+    },
+    {
+      "id": "14824:3",
+      "table": "14824",
+      "index": 3,
+      "codes": {
+        "Region": "42",
+        "Kjonn": "0",
+        "Alder": "999A",
+        "Aktor": "_T",
+        "Diagnose": "_T",
+        "ContentsCode": "KontaktPolikl",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "Kjonn": "Begge kjønn",
+        "Alder": "Alle aldre",
+        "Aktor": "I alt",
+        "Diagnose": "I alt",
+        "ContentsCode": "Kontakter i polklinikk",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 579576,
+      "status": null,
+      "relatedTaskId": "HEL-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Somatisk spesialisthelsetjeneste, alle valgte totalgrupper; pasientgrupper kan overlappe. Ingen lokal allokering."
+    },
+    {
+      "id": "14824:4",
+      "table": "14824",
+      "index": 4,
+      "codes": {
+        "Region": "42",
+        "Kjonn": "0",
+        "Alder": "999A",
+        "Aktor": "_T",
+        "Diagnose": "_T",
+        "ContentsCode": "DagBehandl",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "Kjonn": "Begge kjønn",
+        "Alder": "Alle aldre",
+        "Aktor": "I alt",
+        "Diagnose": "I alt",
+        "ContentsCode": "Dagbehandlinger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 40380,
+      "status": null,
+      "relatedTaskId": "HEL-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Somatisk spesialisthelsetjeneste, alle valgte totalgrupper; pasientgrupper kan overlappe. Ingen lokal allokering."
+    },
+    {
+      "id": "14824:5",
+      "table": "14824",
+      "index": 5,
+      "codes": {
+        "Region": "42",
+        "Kjonn": "0",
+        "Alder": "999A",
+        "Aktor": "_T",
+        "Diagnose": "_T",
+        "ContentsCode": "DognOpphold",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "Kjonn": "Begge kjønn",
+        "Alder": "Alle aldre",
+        "Aktor": "I alt",
+        "Diagnose": "I alt",
+        "ContentsCode": "Døgnopphold",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 48468,
+      "status": null,
+      "relatedTaskId": "HEL-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Somatisk spesialisthelsetjeneste, alle valgte totalgrupper; pasientgrupper kan overlappe. Ingen lokal allokering."
+    },
+    {
+      "id": "14824:6",
+      "table": "14824",
+      "index": 6,
+      "codes": {
+        "Region": "42",
+        "Kjonn": "0",
+        "Alder": "999A",
+        "Aktor": "_T",
+        "Diagnose": "_T",
+        "ContentsCode": "OppholdDogn",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Agder",
+        "Kjonn": "Begge kjønn",
+        "Alder": "Alle aldre",
+        "Aktor": "I alt",
+        "Diagnose": "I alt",
+        "ContentsCode": "Oppholdsdøgn",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 181812,
+      "status": null,
+      "relatedTaskId": "HEL-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Somatisk spesialisthelsetjeneste, alle valgte totalgrupper; pasientgrupper kan overlappe. Ingen lokal allokering."
+    },
+    {
+      "id": "12274:0",
+      "table": "12274",
+      "index": 0,
+      "codes": {
+        "KOKinnvandringka0000": "0",
+        "KOKutdstatus0000": "0",
+        "KOKfylkesregion0000": "4200",
+        "ContentsCode": "KOSant16180000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKinnvandringka0000": "Befolkning i alt",
+        "KOKutdstatus0000": "Alle",
+        "KOKfylkesregion0000": "Agder fylkeskommune",
+        "ContentsCode": "Ungdom 16-18 år (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 12969,
+      "status": null,
+      "relatedTaskId": "UTD-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Hele befolkningen 16–18 år, fordelt etter utdanningsstatus. Prosent og antall er alternative beskrivelser, ikke summerbare. Ikke alle elever eller lærlinger i fylkeskommunens skoler."
+    },
+    {
+      "id": "12274:2",
+      "table": "12274",
+      "index": 2,
+      "codes": {
+        "KOKinnvandringka0000": "0",
+        "KOKutdstatus0000": "I",
+        "KOKfylkesregion0000": "4200",
+        "ContentsCode": "KOSant16180000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKinnvandringka0000": "Befolkning i alt",
+        "KOKutdstatus0000": "I videregående opplæring",
+        "KOKfylkesregion0000": "Agder fylkeskommune",
+        "ContentsCode": "Ungdom 16-18 år (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 12059,
+      "status": null,
+      "relatedTaskId": "UTD-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Hele befolkningen 16–18 år, fordelt etter utdanningsstatus. Prosent og antall er alternative beskrivelser, ikke summerbare. Ikke alle elever eller lærlinger i fylkeskommunens skoler."
+    },
+    {
+      "id": "12274:3",
+      "table": "12274",
+      "index": 3,
+      "codes": {
+        "KOKinnvandringka0000": "0",
+        "KOKutdstatus0000": "I",
+        "KOKfylkesregion0000": "4200",
+        "ContentsCode": "KOSand16180000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKinnvandringka0000": "Befolkning i alt",
+        "KOKutdstatus0000": "I videregående opplæring",
+        "KOKfylkesregion0000": "Agder fylkeskommune",
+        "ContentsCode": "Ungdom 16-18 år (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 93,
+      "status": null,
+      "relatedTaskId": "UTD-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Hele befolkningen 16–18 år, fordelt etter utdanningsstatus. Prosent og antall er alternative beskrivelser, ikke summerbare. Ikke alle elever eller lærlinger i fylkeskommunens skoler."
+    },
+    {
+      "id": "12274:4",
+      "table": "12274",
+      "index": 4,
+      "codes": {
+        "KOKinnvandringka0000": "0",
+        "KOKutdstatus0000": "N",
+        "KOKfylkesregion0000": "4200",
+        "ContentsCode": "KOSant16180000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKinnvandringka0000": "Befolkning i alt",
+        "KOKutdstatus0000": "Ikke i utdanning",
+        "KOKfylkesregion0000": "Agder fylkeskommune",
+        "ContentsCode": "Ungdom 16-18 år (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 687,
+      "status": null,
+      "relatedTaskId": "UTD-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Hele befolkningen 16–18 år, fordelt etter utdanningsstatus. Prosent og antall er alternative beskrivelser, ikke summerbare. Ikke alle elever eller lærlinger i fylkeskommunens skoler."
+    },
+    {
+      "id": "12274:5",
+      "table": "12274",
+      "index": 5,
+      "codes": {
+        "KOKinnvandringka0000": "0",
+        "KOKutdstatus0000": "N",
+        "KOKfylkesregion0000": "4200",
+        "ContentsCode": "KOSand16180000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKinnvandringka0000": "Befolkning i alt",
+        "KOKutdstatus0000": "Ikke i utdanning",
+        "KOKfylkesregion0000": "Agder fylkeskommune",
+        "ContentsCode": "Ungdom 16-18 år (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 5.3,
+      "status": null,
+      "relatedTaskId": "UTD-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Hele befolkningen 16–18 år, fordelt etter utdanningsstatus. Prosent og antall er alternative beskrivelser, ikke summerbare. Ikke alle elever eller lærlinger i fylkeskommunens skoler."
+    },
+    {
+      "id": "12274:6",
+      "table": "12274",
+      "index": 6,
+      "codes": {
+        "KOKinnvandringka0000": "0",
+        "KOKutdstatus0000": "U",
+        "KOKfylkesregion0000": "4200",
+        "ContentsCode": "KOSant16180000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKinnvandringka0000": "Befolkning i alt",
+        "KOKutdstatus0000": "I utdanning utenfor videregående opplæring",
+        "KOKfylkesregion0000": "Agder fylkeskommune",
+        "ContentsCode": "Ungdom 16-18 år (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 223,
+      "status": null,
+      "relatedTaskId": "UTD-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Hele befolkningen 16–18 år, fordelt etter utdanningsstatus. Prosent og antall er alternative beskrivelser, ikke summerbare. Ikke alle elever eller lærlinger i fylkeskommunens skoler."
+    },
+    {
+      "id": "12274:7",
+      "table": "12274",
+      "index": 7,
+      "codes": {
+        "KOKinnvandringka0000": "0",
+        "KOKutdstatus0000": "U",
+        "KOKfylkesregion0000": "4200",
+        "ContentsCode": "KOSand16180000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKinnvandringka0000": "Befolkning i alt",
+        "KOKutdstatus0000": "I utdanning utenfor videregående opplæring",
+        "KOKfylkesregion0000": "Agder fylkeskommune",
+        "ContentsCode": "Ungdom 16-18 år (prosent)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 1
+      },
+      "value": 1.7,
+      "status": null,
+      "relatedTaskId": "UTD-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Hele befolkningen 16–18 år, fordelt etter utdanningsstatus. Prosent og antall er alternative beskrivelser, ikke summerbare. Ikke alle elever eller lærlinger i fylkeskommunens skoler."
+    },
+    {
+      "id": "11900:0",
+      "table": "11900",
+      "index": 0,
+      "codes": {
+        "KOKfylkesregion0000": "4200",
+        "ContentsCode": "KOSsyssivgo0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKfylkesregion0000": "Agder fylkeskommune",
+        "ContentsCode": "Sysselsatte i videregående opplæring (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2756,
+      "status": null,
+      "relatedTaskId": "UTD-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Fylkeskommunal bemanningsreferanse. Personer, avtalte årsverk og årsverk eksklusive lange fravær er ulike størrelser. Leder- og lærerårsverk er delmengder. Ingen lokal allokering."
+    },
+    {
+      "id": "11900:1",
+      "table": "11900",
+      "index": 1,
+      "codes": {
+        "KOKfylkesregion0000": "4200",
+        "ContentsCode": "KOSarsvivgo0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKfylkesregion0000": "Agder fylkeskommune",
+        "ContentsCode": "Avtalte årsverk (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 2431.9,
+      "status": null,
+      "relatedTaskId": "UTD-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Fylkeskommunal bemanningsreferanse. Personer, avtalte årsverk og årsverk eksklusive lange fravær er ulike størrelser. Leder- og lærerårsverk er delmengder. Ingen lokal allokering."
+    },
+    {
+      "id": "11900:2",
+      "table": "11900",
+      "index": 2,
+      "codes": {
+        "KOKfylkesregion0000": "4200",
+        "ContentsCode": "KOSarsvivgoxlfra0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKfylkesregion0000": "Agder fylkeskommune",
+        "ContentsCode": "Avtalte årsverk, ekskludert lange fravær (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 2247.3,
+      "status": null,
+      "relatedTaskId": "UTD-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Fylkeskommunal bemanningsreferanse. Personer, avtalte årsverk og årsverk eksklusive lange fravær er ulike størrelser. Leder- og lærerårsverk er delmengder. Ingen lokal allokering."
+    },
+    {
+      "id": "11900:4",
+      "table": "11900",
+      "index": 4,
+      "codes": {
+        "KOKfylkesregion0000": "4200",
+        "ContentsCode": "KOSarsvled0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKfylkesregion0000": "Agder fylkeskommune",
+        "ContentsCode": "Avtalte årsverk ledere (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 140.3,
+      "status": null,
+      "relatedTaskId": "UTD-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Fylkeskommunal bemanningsreferanse. Personer, avtalte årsverk og årsverk eksklusive lange fravær er ulike størrelser. Leder- og lærerårsverk er delmengder. Ingen lokal allokering."
+    },
+    {
+      "id": "11900:5",
+      "table": "11900",
+      "index": 5,
+      "codes": {
+        "KOKfylkesregion0000": "4200",
+        "ContentsCode": "KOSarsvledxlfrav0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKfylkesregion0000": "Agder fylkeskommune",
+        "ContentsCode": "Avtalte årsverk ledere, ekskludert lange fravær (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 134.4,
+      "status": null,
+      "relatedTaskId": "UTD-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Fylkeskommunal bemanningsreferanse. Personer, avtalte årsverk og årsverk eksklusive lange fravær er ulike størrelser. Leder- og lærerårsverk er delmengder. Ingen lokal allokering."
+    },
+    {
+      "id": "11900:6",
+      "table": "11900",
+      "index": 6,
+      "codes": {
+        "KOKfylkesregion0000": "4200",
+        "ContentsCode": "KOSarsvlar0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKfylkesregion0000": "Agder fylkeskommune",
+        "ContentsCode": "Avtalte årsverk lærere (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 1588.9,
+      "status": null,
+      "relatedTaskId": "UTD-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Fylkeskommunal bemanningsreferanse. Personer, avtalte årsverk og årsverk eksklusive lange fravær er ulike størrelser. Leder- og lærerårsverk er delmengder. Ingen lokal allokering."
+    },
+    {
+      "id": "11900:7",
+      "table": "11900",
+      "index": 7,
+      "codes": {
+        "KOKfylkesregion0000": "4200",
+        "ContentsCode": "KOSarsvlarxlfrav0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKfylkesregion0000": "Agder fylkeskommune",
+        "ContentsCode": "Avtalte årsverk lærere, ekskludert lange fravær (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 1471.8,
+      "status": null,
+      "relatedTaskId": "UTD-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Fylkeskommunal bemanningsreferanse. Personer, avtalte årsverk og årsverk eksklusive lange fravær er ulike størrelser. Leder- og lærerårsverk er delmengder. Ingen lokal allokering."
+    },
+    {
+      "id": "11900:8",
+      "table": "11900",
+      "index": 8,
+      "codes": {
+        "KOKfylkesregion0000": "4200",
+        "ContentsCode": "KOSelevperlarsv0000",
+        "Tid": "2025"
+      },
+      "labels": {
+        "KOKfylkesregion0000": "Agder fylkeskommune",
+        "ContentsCode": "Elever per lærerårsverk (antall)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 1
+      },
+      "value": 7.8,
+      "status": null,
+      "relatedTaskId": "UTD-02",
+      "scope": "county-context-not-local-allocation",
+      "localShare": null,
+      "actualWorkMinutes": null,
+      "allocatedCostNok": null,
+      "boundary": "Fylkeskommunal bemanningsreferanse. Personer, avtalte årsverk og årsverk eksklusive lange fravær er ulike størrelser. Leder- og lærerårsverk er delmengder. Ingen lokal allokering."
+    }
+  ],
+  "missingTables": [],
+  "actualWorkMinutes": null,
+  "localShare": null,
+  "previousPartialRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48150287300",
+  "importSummary": {
+    "tables": 4,
+    "cells": 51,
+    "numericCells": 48,
+    "missingCells": 3
+  }
+}

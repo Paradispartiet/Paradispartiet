@@ -108,16 +108,16 @@ def cell_records(dataset, query):
 def sha(raw):
     return hashlib.sha256(raw).hexdigest()
 
-def run(out, tables=TABLES):
+def run(out, tables=TABLES, *, query_builder=query_for, region=REGION, year=YEAR):
     out.mkdir(parents=True, exist_ok=True)
-    manifest = {"version": 1, "source": "SSB Statistikkbanken PxWebApi v1", "region": REGION, "year": YEAR, "retrievedAtUtc": datetime.now(timezone.utc).isoformat(), "tables": [], "errors": [], "actualWorkMinutes": None}
+    manifest = {"version": 1, "source": "SSB Statistikkbanken PxWebApi v1", "region": region, "year": year, "retrievedAtUtc": datetime.now(timezone.utc).isoformat(), "tables": [], "errors": [], "actualWorkMinutes": None}
     for table in tables:
         url = BASE + table + "/"
         try:
             raw_meta = fetch(url)
             (out / (table + "-metadata.json")).write_bytes(raw_meta)
             meta = json.loads(raw_meta)
-            query = query_for(meta)
+            query = query_builder(meta)
             raw_query = json.dumps(query, ensure_ascii=False, indent=2).encode("utf-8")
             (out / (table + "-query.json")).write_bytes(raw_query)
             raw_data = fetch(url, raw_query)
