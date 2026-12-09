@@ -69,12 +69,19 @@ class PhysicalTest(unittest.TestCase):
 
     def test_physical_reference_register(self):
         r=json.loads((ROOT/"docs/REGJERING-NASJONALE-FYSISKE-REFERANSER-R107.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(r["rows"]),21)
-        self.assertEqual(len({x["id"] for x in r["rows"]}),21)
-        self.assertEqual(r["missingTables"],["A06001"])
+        self.assertEqual(len(r["rows"]),35)
+        self.assertEqual(len({x["id"] for x in r["rows"]}),35)
+        self.assertEqual(r["missingTables"],[])
+        self.assertEqual(sum(x["table"]=="A06001" for x in r["rows"]),14)
         self.assertEqual(sum(x["quantityKind"]=="yield-per-decare" for x in r["rows"]),7)
         for x in r["rows"]:
-            self.assertEqual(x["codes"]["Tid"],"2025")
+            if x["table"]=="A06001":
+                self.assertEqual(x["codes"]["År"],"2025")
+                self.assertEqual(x["codes"]["Statistikkvariabel"],"Mengde (tonn)")
+                self.assertEqual(x["unit"]["base"],"Tonn")
+                self.assertEqual(x["quantityKind"],"sold-aquaculture-mass")
+            else:
+                self.assertEqual(x["codes"]["Tid"],"2025")
             self.assertIsNone(x["physicalSupply"])
             self.assertIsNone(x["selfSufficiency"])
             self.assertIsNone(x["actualWorkMinutes"])

@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "status": "partial-source-cell-checked-physical-reference",
+  "status": "source-cell-checked-physical-reference",
   "region": "NO",
   "year": "2025",
-  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48278809797",
-  "sourceCommit": "b14aa726974f469659936e9691720b06d4f8da5a",
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48279575868",
+  "sourceCommit": "b74a69d5a573fa4272f879d821f2300285f5751a",
   "artifact": {
-    "id": 16269678737,
-    "sha256": "6dbcf9803bb067eb8b5fbef334e53c766485e225062999b148869c9793e7d790"
+    "id": 16271178351,
+    "sha256": "2013d692b2c388b51ede857eca78b490bf2a0d6cbd0a37f5ff54e1a82779231c"
   },
   "tables": {
     "13648": {
@@ -29,6 +29,11 @@
       "title": "03551: Slakt godkjende til folkemat (tonn), etter region, type godkjende slakt, statistikkvariabel og år",
       "sha256": "072d1678941deaf0484aecf1f12db624ad6865c10b71794734feba768c20bb3a",
       "url": "https://www.ssb.no/statbank/table/03551/"
+    },
+    "A06001": {
+      "title": "A.06.001 Totalt. Salg av oppdrettet fisk, bløtdyr, krepsdyr, pigghuder og alger (Art) (2002-2025)",
+      "sha256": "d7d72106a52cdbebbd19e06c6cef2ac68d7c0fe0df2ec38cabb3d8a11a9e53af",
+      "url": "https://statistikkbanken.fiskeridir.no/PxWeb/api/v1/no/Fiskeridirektoratet/A_Akvakultur/A_06_Salg/A06001.px"
     }
   },
   "rows": [
@@ -646,13 +651,424 @@
       "localShare": null,
       "physicalSupply": null,
       "selfSufficiency": null
+    },
+    {
+      "id": "A06001:0",
+      "table": "A06001",
+      "index": 0,
+      "codes": {
+        "År": "2025",
+        "Art.": "Andre alger",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Andre alger",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 4,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:1",
+      "table": "A06001",
+      "index": 1,
+      "codes": {
+        "År": "2025",
+        "Art.": "Andre arter bløtdyr, krepsdyr og pigghuder",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Andre arter bløtdyr, krepsdyr og pigghuder",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 5,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:2",
+      "table": "A06001",
+      "index": 2,
+      "codes": {
+        "År": "2025",
+        "Art.": "Andre fiskearter",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Andre fiskearter",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 853,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:3",
+      "table": "A06001",
+      "index": 3,
+      "codes": {
+        "År": "2025",
+        "Art.": "Annen ørret",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Annen ørret",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 510,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:4",
+      "table": "A06001",
+      "index": 4,
+      "codes": {
+        "År": "2025",
+        "Art.": "Blåskjell",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Blåskjell",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 2196,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:5",
+      "table": "A06001",
+      "index": 5,
+      "codes": {
+        "År": "2025",
+        "Art.": "Butare",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Butare",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 16,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:6",
+      "table": "A06001",
+      "index": 6,
+      "codes": {
+        "År": "2025",
+        "Art.": "Kamskjell",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Kamskjell",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 24,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:7",
+      "table": "A06001",
+      "index": 7,
+      "codes": {
+        "År": "2025",
+        "Art.": "Kveite",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Kveite",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 2456,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:8",
+      "table": "A06001",
+      "index": 8,
+      "codes": {
+        "År": "2025",
+        "Art.": "Laks",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Laks",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 1754557,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:9",
+      "table": "A06001",
+      "index": 9,
+      "codes": {
+        "År": "2025",
+        "Art.": "Regnbueørret",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Regnbueørret",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 103546,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:10",
+      "table": "A06001",
+      "index": 10,
+      "codes": {
+        "År": "2025",
+        "Art.": "Røye",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Røye",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 950,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:11",
+      "table": "A06001",
+      "index": 11,
+      "codes": {
+        "År": "2025",
+        "Art.": "Sukkertare",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Sukkertare",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 107,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:12",
+      "table": "A06001",
+      "index": 12,
+      "codes": {
+        "År": "2025",
+        "Art.": "Torsk",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Torsk",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 19473,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "A06001:13",
+      "table": "A06001",
+      "index": 13,
+      "codes": {
+        "År": "2025",
+        "Art.": "Østers",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "labels": {
+        "År": "2025",
+        "Art.": "Østers",
+        "Statistikkvariabel": "Mengde (tonn)"
+      },
+      "unit": {
+        "base": "Tonn",
+        "decimals": -1
+      },
+      "value": 18,
+      "status": null,
+      "relatedTaskId": "MAT-02",
+      "scope": "national-physical-production-reference",
+      "quantityKind": "sold-aquaculture-mass",
+      "boundary": "Solgt mengde per art. Ikke fangst, biologisk totalproduksjon, spiselig sluttprodukt eller norsk forbruk. Vektgrunnlag må avstemmes før sammenligning med handel.",
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
     }
   ],
-  "missingTables": [
-    "A06001"
-  ],
+  "missingTables": [],
   "actualWorkMinutes": null,
   "localShare": null,
   "physicalSupply": null,
-  "selfSufficiency": null
+  "selfSufficiency": null,
+  "previousPartialRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48278809797",
+  "importSummary": {
+    "tables": 5,
+    "cells": 35,
+    "numericCells": 35,
+    "missingCells": 0
+  }
 }

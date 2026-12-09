@@ -17,3 +17,7 @@ Fangststatistikk for norske fartøy og fysisk import/eksport etter HS-varenummer
 ## Bekreftet API-adresse og dimensjoner
 
 [Kjøring 48279137266](https://github.com/Paradispartiet/Paradispartiet/actions/runs/48279137266) bekrefter alle fire SSB-uttrekk på nytt, med identiske kontrollsummer. API-katalogen fant [A06001](https://statistikkbanken.fiskeridir.no/PxWeb/api/v1/no/Fiskeridirektoratet/A_Akvakultur/A_06_Salg/A06001.px). Metadata ble mottatt, men ble avvist fordi dimensjonene er År, Art. og Statistikkvariabel. Importen støtter nå akkurat dette skjemaet for A06001. Celleleseren bevarer originale koder og henter enhet fra riktig måledimensjon. Ingen nye akvakulturverdier godkjent før ny import.
+
+## Fullført import
+
+[Kjøring 48279575868](https://github.com/Paradispartiet/Paradispartiet/actions/runs/48279575868): 28/28 tester, 5/5 tabeller, 35 numeriske celler, ingen manglende. SSBs 21 referanser har identiske rådatakontrollsummer. 14 nye A06001-referanser fra Fiskeridirektoratet er lagret med originale år-, art- og målekoder, tonn, status og kontrollsum. Totalt 376 unike referanseverdier på tvers av pakkene. Solgt akvakulturmengde holdes adskilt fra fangst og jordbruksproduksjon. Ingen beregnet selvforsyning eller arbeidstid. Fangststatistikk gjenstår.
