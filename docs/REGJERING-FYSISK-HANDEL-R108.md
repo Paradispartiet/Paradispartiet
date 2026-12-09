@@ -19,3 +19,7 @@ Ingen selvforsyningsgrad, lokal allokering eller faktisk arbeidstid. Kildeverdie
 ## Første import
 
 [Kjøring 48279859006](https://github.com/Paradispartiet/Paradispartiet/actions/runs/48279859006): 23/23 isolerte tester, arkiv hentet, men skjema avvist. Faktisk CSV-header: AARGANG;IMPEKS;varenr_aar;OBLAND;VNR_M2;M1_SUM;M2_SUM;V_SUM. Importmotoren er korrigert til det observerte varenummerfeltet, og en regresjonstest bruker den faktiske headeren. Mengde- og landkodekontrollene beholdes. Ny kjøring må bekrefte reelle data; ingen handelsmengder registrert ennå.
+
+## Andre import – varenummerets suffiks
+
+[Kjøring 48282658866](https://github.com/Paradispartiet/Paradispartiet/actions/runs/48282658866): 24/24 isolerte tester, faktisk vare-ID `02012001_1998`. Importen støtter nå åtte sifre med valgfritt firesifret suffiks. Original ID og suffiks bevares, mens HS4-grupperingen bruker de fire første sifrene. Suffikset er ikke observasjonsåret; dette valideres fortsatt separat mot AARGANG=2025. Suffiksets nærmere statistiske betydning må kontrolleres før bruk på detaljert varenummernivå. Kollisjoner på retning, HS8 og land avvises også dersom suffiks/enhetskode avviker, inntil det er avklart at radene kan summeres. Ingen data godkjent ennå.

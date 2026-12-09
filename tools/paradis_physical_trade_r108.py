@@ -41,7 +41,15 @@ def parse_csv(stream):
     for row in reader:
         if None in row or any(v is None for v in row.values()):
             raise ValueError("Invalid CSV row")
-        code=row["varenr_aar"].strip()
+        raw_code=row["varenr_aar"].strip()
+        if raw_code[:4] not in PREFIXES:
+            continue
+        match=re.fullmatch(r"(\d{8})(?:_(\d{4}))?",raw_code)
+        if not match:
+            raise ValueError("Invalid commodity identifier: "+raw_code)
+        code,vintage=match.groups()
+        if vintage is not None and not 1988<=int(vintage)<=int(YEAR):
+            raise ValueError("Invalid commodity vintage: "+raw_code)
         if code[:4] not in PREFIXES:
             continue
         direction=row["impeks"].strip()
@@ -49,7 +57,7 @@ def parse_csv(stream):
         unit=row["vnr_m2"].strip()
         if row["aargang"].strip()!=YEAR or direction not in {"1","2"} or not re.fullmatch(r"\d{8}",code) or not re.fullmatch(r"[A-Z]{2}",country):
             raise ValueError("Invalid selected coordinates: "+str((code,direction,country)))
-        key=(direction,code,country,unit)
+        key=(direction,code,country)
         if key in seen:
             raise ValueError("Duplicate source row: "+str(key))
         seen.add(key)
@@ -66,7 +74,7 @@ def parse_csv(stream):
             sums[group]+=kg
         else:
             raise ValueError("Invalid kg value: "+val)
-        selected.append({"year":YEAR,"direction":direction,"hs8":code,"country":country,"unitCode":unit,"kg":kg,"sourceRow":reader.line_num})
+        selected.append({"year":YEAR,"direction":direction,"hs8":code,"sourceCommodityId":raw_code,"commodityVintage":vintage,"country":country,"unitCode":unit,"kg":kg,"sourceRow":reader.line_num})
     result=[]
     for prefix in PREFIXES:
         for direction in ("1","2"):

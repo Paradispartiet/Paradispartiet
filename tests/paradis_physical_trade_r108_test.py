@@ -16,6 +16,22 @@ class TradeMassTest(unittest.TestCase):
         self.assertEqual(raw[0]["hs8"],"10010001")
         self.assertEqual(groups[0]["value"],10)
 
+    def test_source_vintage(self):
+        rows,groups=run("2025;1;02012001_1998;DE;1;120;;200")
+        self.assertEqual(rows[0]["hs8"],"02012001")
+        self.assertEqual(rows[0]["sourceCommodityId"],"02012001_1998")
+        self.assertEqual(rows[0]["commodityVintage"],"1998")
+        self.assertEqual(next(g for g in groups if g["hs4"]=="0201" and g["direction"]=="1")["value"],120)
+
+    def test_vintage_not_observation_year(self):
+        with self.assertRaises(ValueError):run("1998;1;02012001_1998;DE;1;120;;200")
+
+    def test_ambiguous_same_commodity(self):
+        with self.assertRaises(ValueError):run("2025;1;02012001_1998;DE;1;120;;200","2025;1;02012001_2025;DE;1;100;;200")
+
+    def test_bad_suffix(self):
+        with self.assertRaises(ValueError):run("2025;1;02012001_abc;DE;1;120;;200")
+
     def test_aggregate(self):
         raw,groups=run("2025;1;10010001;SE;1;10;;20","2025;1;10010002;DK;K;20;19;30","2025;2;10010001;SE;1;4;;5")
         self.assertEqual(len(raw),3)
