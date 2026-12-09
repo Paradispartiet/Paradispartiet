@@ -34,6 +34,26 @@ class NationalTest(unittest.TestCase):
         plan=json.loads(path.read_text(encoding="utf-8"))
         tasks={r["id"] for r in json.loads((ROOT/"docs/REGJERING-OPPGAVEREGISTER-1000.json").read_text(encoding="utf-8"))["tasks"]}
         self.assertTrue(all(t in tasks for r in plan["targets"] for t in r["taskIds"]))
+    def test_reference_register(self):
+        reg=json.loads((ROOT/"docs/REGJERING-NASJONALE-REFERANSER-R105.json").read_text(encoding="utf-8"))
+        self.assertEqual((reg["region"],reg["year"]),("NO","2025"))
+        self.assertEqual(len(reg["rows"]),90)
+        self.assertEqual(len({r["id"] for r in reg["rows"]}),90)
+        self.assertEqual({r["table"] for r in reg["rows"]}, {"07345","08819","14669"})
+        for r in reg["rows"]:
+            self.assertEqual(r["codes"]["Tid"],"2025")
+            self.assertEqual(r["scope"],"national-context-not-local-allocation")
+            self.assertIsNone(r["localShare"])
+            self.assertIsNone(r["actualWorkMinutes"])
+            self.assertIsNone(r["allocatedCostNok"])
+            self.assertRegex(reg["tables"][r["table"]]["sha256"],r"^[a-f0-9]{64}$")
+            if r["table"]=="08819":
+                self.assertEqual(r["codes"]["ImpEks"],"1")
+            if r["table"]=="14669":
+                self.assertEqual(r["codes"]["Sektor"],"C_OFF")
+                self.assertIn(r["codes"]["Art"],("B1","B2"))
+        self.assertIn("Fiskeridirektoratet fangst",reg["missingSources"])
+
     def test_no_local_share(self):
         plan=json.loads((ROOT/"docs/REGJERING-NASJONAL-KILDEPLAN-R105.json").read_text(encoding="utf-8"))
         plan["localShare"]=0

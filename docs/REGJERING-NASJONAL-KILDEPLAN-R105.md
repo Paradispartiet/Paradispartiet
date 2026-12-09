@@ -10,3 +10,7 @@ Nasjonal kontekst, referanseår 2025. Tre SSB-tabeller og to kildeinnganger hos 
 - MAT-02: [Offisiell fangststatistikk](https://www.fiskeridir.no/statistikk-tall-og-analyse/data-og-statistikk-om-yrkesfiske/fangst).
 
 Import bevarer rådata, metadata, eksakte cellekoder, enheter, kontrollsummer og manifest. Avviser geografiske dimensjoner inntil eksplisitt avgrensning er kontrollert; ingen automatisk valg av fylke eller kommune. Fullt uttrekk i artefakt, begrenset logg. Ingen summering av alternative totaler, ingen beregnet lokal selvforsyning eller arbeidsinnsats. Oppgavene skal fortsatt skille nasjonal kapasitet, faktisk lokal leveranse og allokert arbeidstid. Ingen personopplysninger.
+
+## Importresultat
+
+[Kjøring 48166479209](https://github.com/Paradispartiet/Paradispartiet/actions/runs/48166479209): 22/22 tester, 3/3 tabeller, 3336 celler (2039 numeriske, 1297 manglende). [90 valgte kildeceller](REGJERING-NASJONALE-REFERANSER-R105.json) lagres fra verifiserte logger: 19 industri, 49 vareimport og 22 offentlig forvaltning. Offentlig forvaltning begrenses til lønnskostnader og kjøp av varer/tjenester, alle formål og hovedformål. Ikke totale offentlige utgifter. Importutvalget inkluderer ikke eksport; eksport ligger i fullt uttrekk, men må kontrolleres separat. Fiskeridirektoratet ennå ikke importert. Handel med fisk er ikke fangst eller akvakulturproduksjon. Ingen sum på tvers av ulike regnskapsgrenser. Ingen lokal allokering eller faktisk arbeidstid.
