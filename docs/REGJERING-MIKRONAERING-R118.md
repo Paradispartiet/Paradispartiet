@@ -1,0 +1,5 @@
+# R11.8 – mikronæringsstoffer og fettsyrer
+
+Utvidelse av de samme 20 matvare-ID-ene fra R11.2 med 17 næringsstoffer: vitamin D, B12, C, folat, kalsium, jern, jod, selen, sink, magnesium, kalium, natrium, fosfor, omega-3, omega-6, EPA og DHA. Maksimalt 340 nye numeriske referanser. Enheter og originale nærings-ID-er fra den vellykkede Matvaretabellen-importens metadata (48320199980). Alle mengder per 100 g spiselig mat. EPA/DHA inngår i omega-3 og kan ikke summeres med totalen. Ingen individuelle anbefalinger eller modellberegnet næringsdekning. Manglende verdier beholdes som null, ikke 0.
+
+Import krever identiske SHA256 for alle tre råfiler fra R11.2 og reproduserer de 140 tidligere feltene samt kildetekstene før nye verdier aksepteres. Ved endret API-datasett brukes originalt arkiv (artefakt 16295323718), eller egen eksplisitt ny baseline-kontroll. Ingen automatisk blanding av versjoner. 9 nye syntetiske tester klargjort; faktisk uttrekk og CI gjenstår. Ingen ny PR mens CI-køen er blokkert. Avhenger av #198.
