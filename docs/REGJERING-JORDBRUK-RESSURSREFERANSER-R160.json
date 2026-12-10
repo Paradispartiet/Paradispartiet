@@ -1,0 +1,99 @@
+{
+  "version": "R16.0",
+  "scope": "nonlocal-reference-not-local-use",
+  "rows": [
+    {
+      "id": "farm2024:06393:NO",
+      "region": "Norge",
+      "year": 2024,
+      "table": "06393",
+      "metric": "Maskininvesteringer",
+      "value": 4080600,
+      "unit": "1000 NOK",
+      "source": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/statistikk/landbruksundersokinga"
+    },
+    {
+      "id": "farm2024:06569:NO",
+      "region": "Norge",
+      "year": 2024,
+      "table": "06569",
+      "metric": "Elektrisitet ekskl. veksthus",
+      "value": 1285900,
+      "unit": "1000 kWh",
+      "source": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/statistikk/landbruksundersokinga"
+    },
+    {
+      "id": "farm2024:06566:NO",
+      "region": "Norge",
+      "year": 2024,
+      "table": "06566",
+      "metric": "Diesel ekskl. veksthus",
+      "value": 142300,
+      "unit": "1000 liter",
+      "source": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/statistikk/landbruksundersokinga"
+    },
+    {
+      "id": "farm2024:06393:Agder-Rogaland",
+      "region": "Agder og Rogaland",
+      "year": 2024,
+      "table": "06393",
+      "metric": "Maskininvesteringer",
+      "value": 488600,
+      "unit": "1000 NOK",
+      "source": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/statistikk/landbruksundersokinga"
+    },
+    {
+      "id": "farm2024:06569:Agder-Rogaland",
+      "region": "Agder og Rogaland",
+      "year": 2024,
+      "table": "06569",
+      "metric": "Elektrisitet ekskl. veksthus",
+      "value": 246800,
+      "unit": "1000 kWh",
+      "source": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/statistikk/landbruksundersokinga"
+    },
+    {
+      "id": "farm2024:06566:Agder-Rogaland",
+      "region": "Agder og Rogaland",
+      "year": 2024,
+      "table": "06566",
+      "metric": "Diesel ekskl. veksthus",
+      "value": 22100,
+      "unit": "1000 liter",
+      "source": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/statistikk/landbruksundersokinga"
+    },
+    {
+      "id": "manure2024:total-N",
+      "region": "Norge",
+      "year": 2024,
+      "metric": "Totalnitrogen i husdyrgjødsel",
+      "value": 85900,
+      "unit": "tonn",
+      "source": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/artikler/gjodsel-i-jordbruket-20251117",
+      "revision": "2025-11-24",
+      "note": "Historisk publisert estimat; tidsserien kan revideres. Kalium ikke beregnet."
+    },
+    {
+      "id": "manure2024:ammonium-N",
+      "region": "Norge",
+      "year": 2024,
+      "metric": "Ammonium-N i husdyrgjødsel (del av total N)",
+      "value": 48800,
+      "unit": "tonn",
+      "source": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/artikler/gjodsel-i-jordbruket-20251117",
+      "revision": "2025-11-24",
+      "note": "Historisk publisert estimat; tidsserien kan revideres. Kalium ikke beregnet."
+    },
+    {
+      "id": "manure2024:total-P",
+      "region": "Norge",
+      "year": 2024,
+      "metric": "Totalfosfor i husdyrgjødsel",
+      "value": 11400,
+      "unit": "tonn",
+      "source": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/artikler/gjodsel-i-jordbruket-20251117",
+      "revision": "2025-11-24",
+      "note": "Historisk publisert estimat; tidsserien kan revideres. Kalium ikke beregnet."
+    }
+  ]
+}

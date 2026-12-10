@@ -1,0 +1,11 @@
+# R13.5–R16.0 — samlet jordbruksressursregnskap
+
+Én utviklingspakke med seks avgrensede delmotorer. R13.5 sammenstiller eksterne biologiske behov og tilførselsverdier i samme arts-/fase-/modellgrunnlag, avstemt mot R13.0-dyredøgn når dette er tilkoblet. NorFor (https://www.norfor.info/the-model/the-norfor-model/) beregner dynamisk fôrverdi; dette er ikke en implementasjon av NorFor og bruttoenergi/råprotein brukes ikke som biologisk verdi. Ikke en fôringsanbefaling.
+
+R14.0 maskinregister med maskinantall, årskapasitet og operasjoner (areal, tonn eller oppdrag), maskintimer og separat persontid. Ingen maskinpriser konverteres til kapasitet; årlig avstemming beviser ikke sesongkapasitet. R14.1 diesel lager-/tilførsels-/uttaksbalanse, maskinforbruk fra operasjoner, eksplisitt brennverdi. R14.2 strømavstemming med lokal produksjon, nett, lager, tap og separate sluttformål. Ingen makseffekt utledes av årsenergi. R15.0 separat N/P/K-regnskap: lager, generering, tilførsel, tap, spredning, antatt virkningsgrad og ekstern gårdsgrense. Intern gjødsel er ikke ny import; gateoverskudd er ikke målt tap. NIBIOs gjødslingshåndbok (https://www.nibio.no/tema/jord/gjodslingshandbok) krever lokalt avlings- og jordgrunnlag; modellen anbefaler ingen gjødsling.
+
+R16.0 samler delregnskap med felles helår og grense. Strøm omregnes med 3,6 MJ/kWh, diesel med eksplisitt nedre brennverdi; fôrets kjemiske energi er ikke sluttenergibruk. Personarbeid og maskintid legges ikke sammen. Ukjent forblir null (ikke 0), delsummer og avvik beholdes, ingen målt lokal forsyning, arbeid, selvforsyning eller biologisk tilstrekkelighet utledes. Andre person- og energiinnsatser må angis separat. Importert fôr/næring og øvrige eksterne strømmer må avgrenses uttrykkelig.
+
+Kildebibliotek: SSB Landbruksundersøkinga, tabell 3–5, 2024, nasjonalt og Agder/Rogaland; historiske publiserte gjødselestimater fra artikkel 17.11.2025, endret 24.11.2025. Ni referanseposter i separat bibliotek; overlapp mot hovedregister ikke kontrollert, ikke øk samlet referanseteller. Kildene brukes kun som kontekst, aldri automatisk lokal skalering. Nasjonale gjødselestimater kan revideres.
+
+43 isolerte kontroller bestått mot samme motor før commit. Full Node, nettleser og produksjon gjenstår. Brukerflaten er første tekniske scenarioeditor, ikke ferdig forenklet produksjonsflate.

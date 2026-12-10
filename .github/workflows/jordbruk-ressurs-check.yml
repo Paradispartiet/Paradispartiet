@@ -1,0 +1,21 @@
+name: Jordbruksressursregnskap R16.0
+on:
+  pull_request:
+    paths:
+      - 'paradis-agriculture-resources*.mjs'
+      - 'tests/paradis-agriculture-resources.test.mjs'
+      - 'docs/REGJERING-JORDBRUK-RESSURSREFERANSER-R160.json'
+      - '.github/workflows/jordbruk-ressurs-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-agriculture-resources*.mjs'
+      - 'tests/paradis-agriculture-resources.test.mjs'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-agriculture-resources.test.mjs
