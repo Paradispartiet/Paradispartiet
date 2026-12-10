@@ -1,0 +1,28 @@
+name: Befolkning og matenergi R12.4
+on:
+  pull_request:
+    paths:
+      - 'paradis-population-food*.mjs'
+      - 'paradis-demography-energy.mjs'
+      - 'paradis-energy-needs.mjs'
+      - 'paradis-nutrition-scenario-ui.mjs'
+      - 'docs/REGJERING-ASERAL-BEFOLKNING-R117.json'
+      - 'docs/REGJERING-ENERGIBEHOV-R116.json'
+      - 'tests/paradis-population-food.test.mjs'
+      - '.github/workflows/befolkningsmat-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-population-food*.mjs'
+      - 'tests/paradis-population-food.test.mjs'
+      - '.github/workflows/befolkningsmat-check.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-demography-energy.test.mjs
+      - run: node tests/paradis-energy-needs.test.mjs
+      - run: node tests/paradis-population-food.test.mjs
