@@ -451,6 +451,31 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.locator('#farm-disjoint-confirm').check();
    await page.locator('#farm-scenario-calculate').click();
    assert.ok((await page.locator('[data-farm-harvest="total"]').textContent()).replace(/\s/g,'').includes('180000'));
+   await page.locator('#harvest-flow > summary').click();
+   const harvestWheat=page.locator('[data-harvest-crop="wheat"]'),harvestPotato=page.locator('[data-harvest-crop="potato"]');
+   for(const crop of [harvestWheat,harvestPotato]){
+    await crop.locator('[data-harvest-field="note"]').fill('Synthetic mass assumptions');
+    for(const key of ['seed','feed','loss','otherNonFood','closingStock','humanFood','processingOut'])await crop.locator('[data-harvest-field="'+key+'"]').fill('0');
+   }
+   await harvestWheat.locator('[data-harvest-field="humanFood"]').fill('21800');
+   await harvestPotato.locator('[data-harvest-field="feed"]').fill('158200');
+   await harvestWheat.locator('details > summary').click();
+   await harvestWheat.locator('[data-harvest-field="direct-note"]').fill('Synthetic whole wheat conversion');
+   await harvestWheat.locator('[data-harvest-field="direct-confirm"]').check();
+   await harvestWheat.locator('[data-harvest-field="direct-edible"]').fill('20000');
+   await harvestWheat.locator('[data-harvest-field="direct-byproduct"]').fill('1000');
+   await harvestWheat.locator('[data-harvest-field="direct-loss"]').fill('800');
+   await page.locator('#harvest-flow-disjoint').check();
+   await page.locator('#harvest-flow-no-added').check();
+   await page.locator('#harvest-flow-calculate').click();
+   await page.waitForFunction(()=>document.querySelectorAll('[data-harvest-nutrient]').length===35);
+   assert.ok((await page.locator('[data-harvest-output="edible"]').textContent()).replace(/\s/g,'').includes('20000'));
+   assert.ok((await page.locator('[data-harvest-nutrient="energy-kcal"]').textContent()).replace(/\s/g,'').includes('63000000'));
+   await harvestWheat.locator('[data-harvest-field="direct-loss"]').fill('801');
+   assert.equal(await page.locator('[data-harvest-output]').count(),0);
+   await page.locator('#harvest-flow-calculate').click();
+   assert.equal(await page.locator('[data-harvest-output]').count(),0);
+   await page.locator('#harvest-flow > summary').click();
    await page.fill('#farm-convertible','99');
    await page.locator('#farm-scenario-calculate').click();
    assert.equal(await page.locator('[data-farm-harvest]').count(),0);

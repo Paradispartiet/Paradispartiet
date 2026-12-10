@@ -1,3 +1,7 @@
 # R12.6 – fra bruttoavling til matvarestrøm
 
 Avhengig av R12.5. Bruker den eksisterende R11.4-varebalansen for hver av fire mulige vekster. Kun positive, hypotetiske bruttoavlinger i hele kg. Årets avling fordeles eksplisitt på såvare, fôr, tap, annet ikke-mat, sluttlager, matråvare og foredling. Ingen import, inngående lager eller eksport i dette avgrensede scenarioet. Ingen restmengde regnes automatisk som mat. Andre trinn balanserer matråvare/foredlingsråvare til spiselig produkt, biprodukt og tap uten tilført masse. Tillater helkorn hvete og rå lagringspotet som direkte vareformer, byggryn og havregryn bare via foredlingsstrøm. Ingen dokumentert konverteringsfaktor antas; alle mengder er eksplisitte scenarioforutsetninger. Spiselig produkt sendes videre som allerede spiselig vekt, slik at spiselig andel ikke trekkes to ganger. Null, manglende eller uavstemt grunnlag sperrer relevant beregning. Ingen faktisk arbeidsinnsats, fysisk forsyning eller selvforsyning beregnes. 30 integrerte Node-kontroller skrevet; CI gjenstår.
+
+## Brukerflate
+
+Avlingsfordeling vises under jordbruksregnskapet når et gyldig bruttoavlingsscenario er beregnet. Alle aktive vekster får sju eksplisitte strømmer, separat omregningsavstemming og vareformsbekreftelse. 35 næringsmål beregnes via eksisterende matvarebibliotek. Endringer fjerner resultatet og ugyldiggjør pågående beregning. Nettlesertest dekker gyldig 20 000 kg hvete, 63 mill. kcal, avvik på ett kg, og nullstilling. Ingen ny PR før foregående jordbrukspakke er godkjent.
