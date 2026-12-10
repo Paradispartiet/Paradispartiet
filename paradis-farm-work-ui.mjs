@@ -29,7 +29,7 @@ export function mountFarmWork(){
   const crop=make('select'),method=make('select'),passes=input(),kg=input(),note=input('text'),matches=input('checkbox'),opCalc=make('button','Beregn operasjonsreferanse'),opResult=make('p');
   opCalc.type='button';passes.value='1';opResult.setAttribute('role','status');opResult.dataset.operationResult='true';
   for(const h of active)crop.append(option(h.id,h.label));
-  function methods(){method.replaceChildren(option('','Velg metode'));const group=crop.value==='potato'?'potato':'grain';for(const r of data.operations.filter(r=>r.crop==='all'||r.crop===group))method.append(option(r.id,labels[r.stage]||r.stage+' · '+r.method+' · '+fmt(r.rate)+' '+r.unit+' ('+r.country+')'));opResult.textContent='';}
+  function methods(){method.replaceChildren(option('','Velg metode'));const group=crop.value==='potato'?'potato':'grain';for(const r of data.operations.filter(r=>r.crop==='all'||r.crop===group))method.append(option(r.id,(labels[r.stage]||r.stage)+' · '+r.method+' · '+fmt(r.rate)+' '+r.unit+' ('+r.country+', foreløpig kolonne)'));opResult.textContent='';}
   crop.addEventListener('change',methods);methods();
   for(const n of [method,passes,kg,note,matches]){n.addEventListener('input',()=>{opResult.textContent='';});n.addEventListener('change',()=>{opResult.textContent='';});}
   opCalc.addEventListener('click',()=>{
@@ -53,9 +53,9 @@ export function mountFarmWork(){
  const read=async n=>{const r=await fetch('docs/'+n);if(!r.ok)throw Error(n);return r.json();};
  Promise.all(['REGJERING-JORDBRUK-ARBEIDSREFERANSER-R128.json','REGJERING-ASERAL-ARBEIDSFORDELING-R127.json','REGJERING-ASERAL-JORDBRUK-R125.json'].map(read)).then(regs=>{
   data=readFarmWorkReference(...regs);
-  const link=make('a',data.source.title+' · s. 166–169');link.href=data.source.url;
-  refs.append(link,make('p','Historisk 2020: '+fmt(data.historicalTotal)+' timer, delposter '+fmt(data.historicalComponents)+' timer. Avrundingsforskjellen beholdes.'),make('p','20 referansebruk, 26 operasjoner. Teksttabeller kontrollert; visuell PDF-etterkontroll gjenstår.'));
-  for(const [title,rows] of [['Referansebruk',data.referenceFarms],['Operasjoner',data.operations]]){const d=make('details');d.append(make('summary',title+' · '+rows.length));for(const r of rows)d.append(make('p',(r.description||r.method)+' · '+fmt(r.rate)+' '+r.unit+' · '+(r.totalHours?fmt(r.totalHours)+' timer på bruket':r.country)+' · s. '+r.page));refs.append(d);}
+  const link=make('a',data.source.title+' · trykte s. 165–168');link.href=data.source.url;
+  refs.append(link,make('p','Historisk 2020: '+fmt(data.historicalTotal)+' timer, delposter '+fmt(data.historicalComponents)+' timer. Avrundingsforskjellen beholdes.'),make('p','30 referansebruk, 26 operasjoner. Teksttabeller kontrollert; visuell PDF-etterkontroll gjenstår.'));
+  for(const [title,rows] of [['Referansebruk',data.referenceFarms],['Operasjoner',data.operations]]){const d=make('details');d.append(make('summary',title+' · '+rows.length));for(const r of rows)d.append(make('p',(r.description||r.method)+' · '+fmt(r.rate)+' '+r.unit+' · '+(r.totalHours?fmt(r.totalHours)+' timer på bruket':r.country+' (foreløpig kolonne)')+' · s. '+r.page));refs.append(d);}
   render();
  }).catch(()=>{refs.textContent='Arbeidsreferansene kunne ikke lastes.';});
  reset();return {show,reset};

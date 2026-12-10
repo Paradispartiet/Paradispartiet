@@ -7,13 +7,21 @@
     "url": "https://nibio.brage.unit.no/nibio-xmlui/bitstream/handle/11250/3175075/NIBIO_BOK_2025_11_2.pdf?isAllowed=y&sequence=2",
     "publicationYear": 2025,
     "pages": [
+      165,
       166,
       167,
-      168,
-      169
+      168
     ],
-    "visualReview": "unavailable: PDF page images failed",
-    "operationBoundary": "Operation time requirements from Danish/Swedish handbooks reproduced by NIBIO; not verified local person-hours. Equipment and conditions must match."
+    "visualReview": "unavailable: both public PDF hosts and web page-image attempts failed; country columns for operations provisional",
+    "operationBoundary": "Operation time requirements from Danish/Swedish handbooks reproduced by NIBIO; not verified local person-hours. Equipment and conditions must match.",
+    "pdfPages": [
+      167,
+      168,
+      169,
+      170
+    ],
+    "referenceYear": 2024,
+    "referenceTableReview": "All 30 rows compared to indexed text table; printed page 165. Stable IDs retained from initial version."
   },
   "referenceFarms": [
     {
@@ -24,12 +32,14 @@
       "rate": 119,
       "unit": "h/annual-cow",
       "description": "32 årskyr, landet",
-      "boundary": "Korn og sau trukket fra ved beregning av enhetsrate.",
-      "page": 166,
+      "boundary": "Kornarbeid og sauearbeid trukket fra i enhetsraten.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": 1
     },
     {
       "id": "NIBIO166:2",
@@ -39,12 +49,14 @@
       "rate": 1.7,
       "unit": "h/daa",
       "description": "521 daa korn, landet",
-      "boundary": "Hele kornbruket, avrundet enhetsrate.",
-      "page": 166,
+      "boundary": "Alternativt referansebruk; ikke additivt.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": null
     },
     {
       "id": "NIBIO166:3",
@@ -54,12 +66,14 @@
       "rate": 14,
       "unit": "h/winterfed-sheep",
       "description": "166 vinterfôra sauer, landet",
-      "boundary": "Ikke samme populasjon som sauer over ett år.",
-      "page": 166,
+      "boundary": "Alternativt referansebruk; ikke additivt.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": null
     },
     {
       "id": "NIBIO166:4",
@@ -69,12 +83,14 @@
       "rate": 21,
       "unit": "h/annual-goat",
       "description": "155 årsgeiter, landet",
-      "boundary": "Årsgeit, ikke punktbestand.",
-      "page": 166,
+      "boundary": "Alternativt referansebruk; ikke additivt.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": null
     },
     {
       "id": "NIBIO166:5",
@@ -84,12 +100,14 @@
       "rate": 47,
       "unit": "h/breeding-pig",
       "description": "50 avlssvin og 379 daa korn",
-      "boundary": "Kornarbeid beregnet separat.",
-      "page": 166,
+      "boundary": "Kornarbeid trukket fra i enhetsraten.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": 2
     },
     {
       "id": "NIBIO166:6",
@@ -99,12 +117,14 @@
       "rate": 0.3,
       "unit": "h/hen",
       "description": "6295 høner og 298 daa korn",
-      "boundary": "Korn, potet og sau beregnet separat.",
-      "page": 166,
+      "boundary": "Korn-, potet- og sauearbeid trukket fra i enhetsraten.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": 3
     },
     {
       "id": "NIBIO166:7",
@@ -114,12 +134,14 @@
       "rate": 17,
       "unit": "h/daa",
       "description": "129 daa potet og 254 daa korn",
-      "boundary": "Kornarbeid beregnet separat.",
-      "page": 166,
+      "boundary": "Kornarbeid trukket fra i enhetsraten.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": 2
     },
     {
       "id": "NIBIO166:8",
@@ -129,12 +151,14 @@
       "rate": 74,
       "unit": "h/suckler-cow",
       "description": "30 ammekyr, landet",
-      "boundary": "Korn og sau beregnet separat.",
-      "page": 166,
+      "boundary": "Kornarbeid og sauearbeid trukket fra i enhetsraten.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": 1
     },
     {
       "id": "NIBIO166:9",
@@ -144,12 +168,14 @@
       "rate": 67,
       "unit": "h/daa",
       "description": "47 daa frukt og bær",
-      "boundary": "Sauearbeid trukket fra.",
-      "page": 166,
+      "boundary": "Sauearbeid trukket fra i enhetsraten.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": 4
     },
     {
       "id": "NIBIO166:10",
@@ -159,12 +185,14 @@
       "rate": 24,
       "unit": "h/daa",
       "description": "150 daa grønnsaker og 268 daa korn",
-      "boundary": "Andre planteproduksjoner beregnet separat.",
-      "page": 166,
+      "boundary": "Andre produksjoner håndteres separat; se originalens fotnote 5.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": 5
     },
     {
       "id": "NIBIO166:11",
@@ -174,12 +202,14 @@
       "rate": 0.01,
       "unit": "h/slaughtered-bird",
       "description": "130100 fjørfeslakt",
-      "boundary": "Kornarbeid beregnet separat.",
-      "page": 166,
+      "boundary": "Kornarbeid trukket fra i enhetsraten.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": 2
     },
     {
       "id": "NIBIO166:12",
@@ -189,8 +219,163 @@
       "rate": 121,
       "unit": "h/annual-cow",
       "description": "29 årskyr, økologisk",
-      "boundary": "Sauearbeid trukket fra.",
-      "page": 166,
+      "boundary": "Sauearbeid trukket fra i enhetsraten.",
+      "page": 165,
+      "actualWorkMinutes": null,
+      "physicalSupply": null,
+      "selfSufficiency": null,
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": 4
+    },
+    {
+      "id": "NIBIO166:13",
+      "number": 13,
+      "production": "milk",
+      "totalHours": 3221,
+      "rate": 197,
+      "unit": "h/annual-cow",
+      "description": "16 årskyr, landet",
+      "boundary": "Kornarbeid og sauearbeid trukket fra i enhetsraten.",
+      "footnote": 1,
+      "page": 165,
+      "pdfPage": 167,
+      "actualWorkMinutes": null,
+      "physicalSupply": null,
+      "selfSufficiency": null,
+      "localShare": null
+    },
+    {
+      "id": "NIBIO166:14",
+      "number": 14,
+      "production": "milk",
+      "totalHours": 4711,
+      "rate": 87,
+      "unit": "h/annual-cow",
+      "description": "53 årskyr, landet",
+      "boundary": "Kornarbeid og sauearbeid trukket fra i enhetsraten.",
+      "footnote": 1,
+      "page": 165,
+      "pdfPage": 167,
+      "actualWorkMinutes": null,
+      "physicalSupply": null,
+      "selfSufficiency": null,
+      "localShare": null
+    },
+    {
+      "id": "NIBIO166:15",
+      "number": 15,
+      "production": "milk",
+      "totalHours": 5414,
+      "rate": 75,
+      "unit": "h/annual-cow",
+      "description": "70 årskyr, landet",
+      "boundary": "Kornarbeid og sauearbeid trukket fra i enhetsraten.",
+      "footnote": 1,
+      "page": 165,
+      "pdfPage": 167,
+      "actualWorkMinutes": null,
+      "physicalSupply": null,
+      "selfSufficiency": null,
+      "localShare": null
+    },
+    {
+      "id": "NIBIO166:16",
+      "number": 16,
+      "production": "milk",
+      "totalHours": 3755,
+      "rate": 85,
+      "unit": "h/annual-cow",
+      "description": "42 årskyr, arealsone 1 og 3",
+      "boundary": "Kornarbeid trukket fra i enhetsraten.",
+      "footnote": 2,
+      "page": 165,
+      "pdfPage": 167,
+      "actualWorkMinutes": null,
+      "physicalSupply": null,
+      "selfSufficiency": null,
+      "localShare": null
+    },
+    {
+      "id": "NIBIO166:17",
+      "number": 17,
+      "production": "milk",
+      "totalHours": 3754,
+      "rate": 124,
+      "unit": "h/annual-cow",
+      "description": "30 årskyr, arealsone 5A",
+      "boundary": "Kornarbeid trukket fra i enhetsraten.",
+      "footnote": 2,
+      "page": 165,
+      "pdfPage": 167,
+      "actualWorkMinutes": null,
+      "physicalSupply": null,
+      "selfSufficiency": null,
+      "localShare": null
+    },
+    {
+      "id": "NIBIO166:18",
+      "number": 18,
+      "production": "milk",
+      "totalHours": 3411,
+      "rate": 98,
+      "unit": "h/annual-cow",
+      "description": "34 årskyr, arealsone 2",
+      "boundary": "Sauearbeid trukket fra i enhetsraten.",
+      "footnote": 4,
+      "page": 165,
+      "pdfPage": 167,
+      "actualWorkMinutes": null,
+      "physicalSupply": null,
+      "selfSufficiency": null,
+      "localShare": null
+    },
+    {
+      "id": "NIBIO166:19",
+      "number": 19,
+      "production": "milk",
+      "totalHours": 3880,
+      "rate": 126,
+      "unit": "h/annual-cow",
+      "description": "30 årskyr, arealsone 5B",
+      "boundary": "Sauearbeid trukket fra i enhetsraten.",
+      "footnote": 4,
+      "page": 165,
+      "pdfPage": 167,
+      "actualWorkMinutes": null,
+      "physicalSupply": null,
+      "selfSufficiency": null,
+      "localShare": null
+    },
+    {
+      "id": "NIBIO166:20",
+      "number": 20,
+      "production": "milk",
+      "totalHours": 4380,
+      "rate": 97,
+      "unit": "h/annual-cow",
+      "description": "44 årskyr, arealsone 4",
+      "boundary": "Kornarbeid trukket fra i enhetsraten.",
+      "footnote": 2,
+      "page": 165,
+      "pdfPage": 167,
+      "actualWorkMinutes": null,
+      "physicalSupply": null,
+      "selfSufficiency": null,
+      "localShare": null
+    },
+    {
+      "id": "NIBIO166:21",
+      "number": 21,
+      "production": "milk",
+      "totalHours": 4207,
+      "rate": 139,
+      "unit": "h/annual-cow",
+      "description": "30 årskyr, arealsone 6 og 7",
+      "boundary": "Kornarbeid og sauearbeid trukket fra i enhetsraten.",
+      "footnote": 1,
+      "page": 165,
+      "pdfPage": 167,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
@@ -204,12 +389,14 @@
       "rate": 1.8,
       "unit": "h/daa",
       "description": "329 daa korn, Østlandet",
-      "boundary": "Alternativt referansebruk, ikke additivt.",
-      "page": 166,
+      "boundary": "Alternativt referansebruk; ikke additivt.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": null
     },
     {
       "id": "NIBIO166:23",
@@ -219,12 +406,14 @@
       "rate": 1.6,
       "unit": "h/daa",
       "description": "825 daa korn, Østlandet",
-      "boundary": "Alternativt referansebruk, ikke additivt.",
-      "page": 166,
+      "boundary": "Alternativt referansebruk; ikke additivt.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": null
     },
     {
       "id": "NIBIO166:24",
@@ -234,8 +423,27 @@
       "rate": 15,
       "unit": "h/winterfed-sheep",
       "description": "158 vinterfôra sauer, sone 5A/5B",
-      "boundary": "Alternativt referansebruk.",
-      "page": 166,
+      "boundary": "Alternativt referansebruk; ikke additivt.",
+      "page": 165,
+      "actualWorkMinutes": null,
+      "physicalSupply": null,
+      "selfSufficiency": null,
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": null
+    },
+    {
+      "id": "NIBIO166:25",
+      "number": 25,
+      "production": "sheep",
+      "totalHours": 2583,
+      "rate": 15,
+      "unit": "h/winterfed-sheep",
+      "description": "171 vinterfôra sauer, arealsone 6 og 7",
+      "boundary": "Alternativt referansebruk; ikke additivt.",
+      "footnote": null,
+      "page": 165,
+      "pdfPage": 167,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
@@ -249,12 +457,14 @@
       "rate": 23,
       "unit": "h/winterfed-sheep",
       "description": "86 vinterfôra sauer, landet",
-      "boundary": "Alternativt referansebruk.",
-      "page": 166,
+      "boundary": "Alternativt referansebruk; ikke additivt.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": null
     },
     {
       "id": "NIBIO166:27",
@@ -264,12 +474,14 @@
       "rate": 11,
       "unit": "h/winterfed-sheep",
       "description": "288 vinterfôra sauer, landet",
-      "boundary": "Kornarbeid beregnet separat.",
-      "page": 166,
+      "boundary": "Kornarbeid trukket fra i enhetsraten.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": 2
     },
     {
       "id": "NIBIO166:28",
@@ -279,12 +491,14 @@
       "rate": 85,
       "unit": "h/suckler-cow",
       "description": "28 ammekyr, grasområder",
-      "boundary": "Sauearbeid trukket fra.",
-      "page": 166,
+      "boundary": "Sauearbeid trukket fra i enhetsraten.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": 4
     },
     {
       "id": "NIBIO166:29",
@@ -294,12 +508,14 @@
       "rate": 59,
       "unit": "h/suckler-cow",
       "description": "33 ammekyr, kornområder",
-      "boundary": "Kornarbeid beregnet separat.",
-      "page": 166,
+      "boundary": "Kornarbeid trukket fra i enhetsraten.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": 2
     },
     {
       "id": "NIBIO166:30",
@@ -309,12 +525,14 @@
       "rate": 59,
       "unit": "h/suckler-cow",
       "description": "44 ammekyr, landet",
-      "boundary": "Korn og sau beregnet separat.",
-      "page": 166,
+      "boundary": "Kornarbeid og sauearbeid trukket fra i enhetsraten.",
+      "page": 165,
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 167,
+      "footnote": 1
     }
   ],
   "operations": [
@@ -322,7 +540,7 @@
       "id": "NIBIO:plough3-dk",
       "stage": "soil",
       "crop": "all",
-      "page": 167,
+      "page": 166,
       "rate": 0.18,
       "unit": "h/daa",
       "country": "DK",
@@ -330,13 +548,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 168,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:plough3-se",
       "stage": "soil",
       "crop": "all",
-      "page": 167,
+      "page": 166,
       "rate": 0.25,
       "unit": "h/daa",
       "country": "SE",
@@ -344,13 +564,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 168,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:plough4-dk",
       "stage": "soil",
       "crop": "all",
-      "page": 167,
+      "page": 166,
       "rate": 0.14,
       "unit": "h/daa",
       "country": "DK",
@@ -358,13 +580,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 168,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:plough4-se",
       "stage": "soil",
       "crop": "all",
-      "page": 167,
+      "page": 166,
       "rate": 0.2,
       "unit": "h/daa",
       "country": "SE",
@@ -372,13 +596,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 168,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:harrow6-dk",
       "stage": "soil",
       "crop": "all",
-      "page": 167,
+      "page": 166,
       "rate": 0.03,
       "unit": "h/daa",
       "country": "DK",
@@ -386,13 +612,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 168,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:harrow6-se",
       "stage": "soil",
       "crop": "all",
-      "page": 167,
+      "page": 166,
       "rate": 0.04,
       "unit": "h/daa",
       "country": "SE",
@@ -400,13 +628,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 168,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:harrow9-se",
       "stage": "soil",
       "crop": "all",
-      "page": 167,
+      "page": 166,
       "rate": 0.023,
       "unit": "h/daa",
       "country": "SE",
@@ -414,13 +644,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 168,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:fertilizer-dk",
       "stage": "fertilizer",
       "crop": "all",
-      "page": 167,
+      "page": 166,
       "rate": 0.033,
       "unit": "h/daa",
       "country": "DK",
@@ -428,13 +660,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 168,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:fertilizer-se",
       "stage": "fertilizer",
       "crop": "all",
-      "page": 167,
+      "page": 166,
       "rate": 0.03,
       "unit": "h/daa",
       "country": "SE",
@@ -442,13 +676,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 168,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:seed-dk",
       "stage": "planting",
       "crop": "grain",
-      "page": 168,
+      "page": 167,
       "rate": 0.06,
       "unit": "h/daa",
       "country": "DK",
@@ -456,13 +692,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 169,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:seed-se",
       "stage": "planting",
       "crop": "grain",
-      "page": 168,
+      "page": 167,
       "rate": 0.064,
       "unit": "h/daa",
       "country": "SE",
@@ -470,13 +708,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 169,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:combined-dk",
       "stage": "planting-fertilizer",
       "crop": "grain",
-      "page": 168,
+      "page": 167,
       "rate": 0.1,
       "unit": "h/daa",
       "country": "DK",
@@ -484,13 +724,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 169,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:combined-se",
       "stage": "planting-fertilizer",
       "crop": "grain",
-      "page": 168,
+      "page": 167,
       "rate": 0.12,
       "unit": "h/daa",
       "country": "SE",
@@ -498,13 +740,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 169,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:potato4-se",
       "stage": "planting",
       "crop": "potato",
-      "page": 168,
+      "page": 167,
       "rate": 0.14,
       "unit": "h/daa",
       "country": "SE",
@@ -512,13 +756,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 169,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:potato2-se",
       "stage": "planting",
       "crop": "potato",
-      "page": 168,
+      "page": 167,
       "rate": 0.24,
       "unit": "h/daa",
       "country": "SE",
@@ -526,13 +772,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 169,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:ridge-dk",
       "stage": "growing",
       "crop": "potato",
-      "page": 168,
+      "page": 167,
       "rate": 0.065,
       "unit": "h/daa",
       "country": "DK",
@@ -540,13 +788,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 169,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:spray-dk",
       "stage": "growing",
       "crop": "all",
-      "page": 168,
+      "page": 167,
       "rate": 0.032,
       "unit": "h/daa",
       "country": "DK",
@@ -554,13 +804,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 169,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:thresh9-se",
       "stage": "harvest",
       "crop": "grain",
-      "page": 169,
+      "page": 168,
       "rate": 0.22,
       "unit": "h/daa",
       "country": "SE",
@@ -568,13 +820,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 170,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:thresh36-dk",
       "stage": "harvest",
       "crop": "grain",
-      "page": 169,
+      "page": 168,
       "rate": 0.11,
       "unit": "h/daa",
       "country": "DK",
@@ -582,13 +836,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 170,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:thresh54-dk",
       "stage": "harvest",
       "crop": "grain",
-      "page": 169,
+      "page": 168,
       "rate": 0.07,
       "unit": "h/daa",
       "country": "DK",
@@ -596,13 +852,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 170,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:potato-harvest1",
       "stage": "harvest",
       "crop": "potato",
-      "page": 169,
+      "page": 168,
       "rate": 1.79,
       "unit": "h/daa",
       "country": "SE",
@@ -610,13 +868,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 170,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:potato-harvest2",
       "stage": "harvest",
       "crop": "potato",
-      "page": 169,
+      "page": 168,
       "rate": 1.19,
       "unit": "h/daa",
       "country": "SE",
@@ -624,13 +884,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 170,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:potato-transport",
       "stage": "transport",
       "crop": "potato",
-      "page": 169,
+      "page": 168,
       "rate": 0.32,
       "unit": "h/daa",
       "country": "SE",
@@ -638,13 +900,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 170,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:grain-dry-cold",
       "stage": "storage",
       "crop": "grain",
-      "page": 169,
+      "page": 168,
       "rate": 0.1,
       "unit": "h/daa",
       "country": "SE",
@@ -652,13 +916,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 170,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:grain-dry-warm",
       "stage": "storage",
       "crop": "grain",
-      "page": 169,
+      "page": 168,
       "rate": 0.08,
       "unit": "h/daa",
       "country": "SE",
@@ -666,13 +932,15 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 170,
+      "countryAssignmentStatus": "pending-visual-review"
     },
     {
       "id": "NIBIO:potato-sort",
       "stage": "processing",
       "crop": "potato",
-      "page": 169,
+      "page": 168,
       "rate": 0.9,
       "unit": "h/tonne",
       "country": "SE",
@@ -680,7 +948,9 @@
       "actualWorkMinutes": null,
       "physicalSupply": null,
       "selfSufficiency": null,
-      "localShare": null
+      "localShare": null,
+      "pdfPage": 170,
+      "countryAssignmentStatus": "pending-visual-review"
     }
   ],
   "actualWorkMinutes": null,

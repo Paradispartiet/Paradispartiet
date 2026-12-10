@@ -5,3 +5,7 @@ NIBIO Handbok for driftsplanlegging 2024/2025, bok 11(2), 2025, trykte sider 166
 ## Brukerflate
 
 Arbeidsreferanser vises sammen med omleggingsscenarioet. Hver aktiv vekst får egen referansebrukvelger og ti sammenleggbare arbeidsledd, med ukjent / antatt persontid / begrunnet ikke relevant. Enkeltoperasjoner har separat kalkulator og blir ikke automatisk lagt til persontid. Endringer i areal nullstiller arbeidsregnskapet. Nettlesertest klargjort for 50 daa hvete og 50 daa potet, 935 referansetimer, 20 ukjente ledd og etterfølgende 25 antatte persontimer. Full CI og visuell kildeetterkontroll gjenstår.
+
+## Komplett referansebrukstabell og kildepresisjon
+
+Alle 30 referansebruk i BFJs 2024-beregninger er nå registrert (60 verdier: total arbeidstid og enhetsrate), sammen med de 26 foreløpige operasjonsratene. Trykt side 165 er PDF-side 167 (én-basert); operasjoner på trykte s. 166–168, PDF-s. 168–170. Eksisterende NIBIO166-ID-er beholdes av hensyn til stabilitet. Teksttabellen er kontrollert i sin helhet; visuell kontroll kunne fremdeles ikke gjennomføres. Landkolonne for hver operasjonsrate er derfor eksplisitt foreløpig. Referansebrukstall er uveide gjennomsnitt fra underliggende driftsgranskingsbruk, ikke universelle effektivitetsnormer. Operasjonsmenyen viser faktisk metode, rate og foreløpig landkolonne; tidligere operatorpresedens skjulte metode ved kjent leddnavn. 25 Node-kontroller klargjort, ny CI gjenstår.

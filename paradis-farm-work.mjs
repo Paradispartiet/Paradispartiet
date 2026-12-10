@@ -2,11 +2,12 @@ export const farmWorkStages=Object.freeze(["soil","planting","fertilizer","growi
 const stages=farmWorkStages;
 export function readFarmWorkReference(reg,history,farm){
  const check=(v,m)=>{if(!v)throw Error(m)},nullKeys=["actualWorkMinutes","physicalSupply","selfSufficiency","localShare"];
- check(reg?.version===1&&reg.scope==="farm-work-benchmark-not-local-observation"&&reg.status==="text-table-transcribed-pending-visual-review"&&nullKeys.every(k=>reg[k]===null)&&reg.referenceFarms.length===20&&reg.operations.length===26,"Ugyldig arbeidsreferanse");
+ check(reg?.version===1&&reg.scope==="farm-work-benchmark-not-local-observation"&&reg.status==="text-table-transcribed-pending-visual-review"&&nullKeys.every(k=>reg[k]===null)&&reg.referenceFarms.length===30&&reg.operations.length===26,"Ugyldig arbeidsreferanse");
  const ids=new Set();
  for(const r of [...reg.referenceFarms,...reg.operations]){check(!ids.has(r.id)&&Number.isFinite(r.rate)&&r.rate>0&&nullKeys.every(k=>r[k]===null),"Ugyldig arbeidsverdi");ids.add(r.id);}
- check(reg.referenceFarms.every(r=>r.page===166&&Number.isSafeInteger(r.totalHours)&&r.totalHours>0&&r.unit.startsWith("h/")),"Ugyldig referansebruk");
- check(reg.operations.every(r=>[167,168,169].includes(r.page)&&["DK","SE"].includes(r.country)&&["h/daa","h/tonne"].includes(r.unit)&&["all","grain","potato"].includes(r.crop)&&(stages.includes(r.stage)||r.stage==="planting-fertilizer")),"Ugyldig operasjon");
+ check(reg.referenceFarms.map(r=>r.number).sort((a,b)=>a-b).every((n,i)=>n===i+1),"Mangler referansebruk");
+ check(reg.referenceFarms.every(r=>r.page===165&&r.pdfPage===167&&Number.isSafeInteger(r.totalHours)&&r.totalHours>0&&r.unit.startsWith("h/")),"Ugyldig referansebruk");
+ check(reg.operations.every(r=>[166,167,168].includes(r.page)&&r.pdfPage===r.page+2&&r.countryAssignmentStatus==='pending-visual-review'&&["DK","SE"].includes(r.country)&&["h/daa","h/tonne"].includes(r.unit)&&["all","grain","potato"].includes(r.crop)&&(stages.includes(r.stage)||r.stage==="planting-fertilizer")),"Ugyldig operasjon");
  check(history?.year===2020&&history.region==="4224"&&history.rows.length===6&&farm?.region==="4224","Ugyldig historisk referanse");
  const histIds=new Set();
  for(const r of history.rows){check(r.table==="13199"&&r.codes.Region==="4224"&&r.codes.Tid==="2020"&&["1","2"].includes(r.codes.Kjonn)&&["Brukarar","Familie","AnnaHjelp"].includes(r.codes.ContentsCode)&&r.unit.base==="1 000 timar"&&Number.isSafeInteger(r.value)&&r.value>=0&&!histIds.has(r.codes.Kjonn+":"+r.codes.ContentsCode)&&nullKeys.every(k=>r[k]===null),"Ugyldig arbeidsfordeling");histIds.add(r.codes.Kjonn+":"+r.codes.ContentsCode);}
