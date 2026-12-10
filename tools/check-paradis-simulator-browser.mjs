@@ -436,8 +436,20 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await second.locator('[data-field="form"]').check();
    await page.locator('#nutrition-scenario-calculate').click();
    assert.ok((await page.locator('[data-scenario-metric="energy-kcal"]').textContent()).replace(/\s/g,'').includes('4500'));
+   await page.locator('#population-food > details > summary').click();
+   await page.selectOption('#population-food-pal','1.6');
+   await page.locator('#population-food-infants').check();
+   await page.locator('#population-food-adjust').check();
+   await page.locator('#population-food-calculate').click();
+   assert.ok((await page.locator('#population-food-status').textContent()).includes('908 av 915'));
+   assert.ok((await page.locator('[data-population-metric="daily-mj"]').textContent()).replace(/\s/g,'').includes('8603,7'));
+   await page.locator('#population-food-confirm').check();
+   await page.locator('#population-food-compare').click();
+   assert.equal(await page.locator('[data-population-comparison="ratio"]').count(),1);
+   await page.locator('#population-food > details > summary').click();
    await page.locator('#nutrition-scenario-disjoint').uncheck();
    assert.equal(await page.locator('#nutrition-scenario-result [data-scenario-metric]').count(),0);
+   assert.equal(await page.locator('[data-population-comparison="ratio"]').count(),0);
    await page.locator('#nutrition-scenario > details > summary').click();
    await page.waitForFunction(()=>document.querySelectorAll('#farm-reference-rows [data-farm-ref]').length===30);
    assert.ok((await page.locator('[data-farm-ref="area-total"]').textContent()).replace(/\s/g,'').includes('9749'));
@@ -459,7 +471,7 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    }
    await harvestWheat.locator('[data-harvest-field="humanFood"]').fill('21800');
    await harvestPotato.locator('[data-harvest-field="feed"]').fill('158200');
-   await harvestWheat.locator('details > summary').click();
+   await harvestWheat.locator(':scope > details > summary').click();
    await harvestWheat.locator('[data-harvest-field="direct-note"]').fill('Synthetic whole wheat conversion');
    await harvestWheat.locator('[data-harvest-field="direct-confirm"]').check();
    await harvestWheat.locator('[data-harvest-field="direct-edible"]').fill('20000');
