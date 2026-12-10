@@ -556,6 +556,16 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await resource.locator('textarea').count(),0);
    assert.equal(await resource.locator(':scope > details').count(),7);
    assert.equal(await page.locator('#society-resource-fields > details').count(),5);
+   await page.waitForFunction(()=>document.querySelectorAll('#material-reference-rows a').length===27);
+   await page.locator('#material-add').click();
+   assert.equal(await page.locator('[data-material-row]').count(),1);
+   const mat=page.locator('[data-material-row]');
+   await mat.locator('[data-material-field="label"]').fill('Syntetisk tre');
+   assert.ok((await mat.locator(':scope > summary').textContent()).includes('Syntetisk tre'));
+   await page.locator('#material-calculate').click();
+   assert.equal(await page.locator('#material-result dl').count(),0);
+   await mat.getByRole('button',{name:'Fjern materialklasse',exact:true}).click();
+   assert.equal(await page.locator('[data-material-row]').count(),0);
    await page.locator('#society-resource-calculate').click();
    assert.ok((await page.locator('#society-resource-status').textContent()).includes('Beregn jordbruksregnskap'));
    assert.equal(await page.locator('#society-resource-result dl').count(),0);
