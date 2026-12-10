@@ -6,6 +6,8 @@ on:
       - 'docs/REGJERING-ASERAL-JORDBRUK-R125.json'
       - 'docs/REGJERING-NASJONALE-FYSISKE-REFERANSER-R107.json'
       - 'tests/paradis-farm-reference.test.mjs'
+      - 'tools/paradis_ssb_farm_r125.py'
+      - 'tests/paradis_ssb_farm_r125_test.py'
       - '.github/workflows/jordbruksregnskap-check.yml'
   push:
     branches: [main]
@@ -13,6 +15,8 @@ on:
       - 'paradis-farm-reference*.mjs'
       - 'docs/REGJERING-ASERAL-JORDBRUK-R125.json'
       - 'tests/paradis-farm-reference.test.mjs'
+      - 'tools/paradis_ssb_farm_r125.py'
+      - 'tests/paradis_ssb_farm_r125_test.py'
       - '.github/workflows/jordbruksregnskap-check.yml'
 permissions:
   contents: read
@@ -22,3 +26,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: node tests/paradis-farm-reference.test.mjs
+      - run: python3 tests/paradis_ssb_farm_r125_test.py
+      - run: python3 tools/paradis_ssb_farm_r125.py --output aseral-jordbruk-r125
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aseral-jordbruk-r125
+          path: aseral-jordbruk-r125/
+          retention-days: 30
