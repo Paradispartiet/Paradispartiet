@@ -4,7 +4,8 @@ const fmt=n=>new Intl.NumberFormat('nb-NO',{maximumFractionDigits:3}).format(n);
 export function mountNutritionScenario(data,registers){
  const host=el('nutrition-scenario-lots'),out=el('nutrition-scenario-result'),status=el('nutrition-scenario-status'),confirm=el('nutrition-scenario-disjoint'),add=el('nutrition-scenario-add'),calc=el('nutrition-scenario-calculate');
  let serial=0;
- const clear=()=>{out.replaceChildren();status.textContent='Ikke beregnet. Angi matvare, mengde og vektgrunnlag.';};
+ const notify=result=>document.dispatchEvent(new CustomEvent('paradis:nutrition-scenario-change',{detail:{result}}));
+ const clear=()=>{notify(null);out.replaceChildren();status.textContent='Ikke beregnet. Angi matvare, mengde og vektgrunnlag.';};
  function addLot(){
   if(host.children.length>=20)return;
   const id='lot-'+(++serial),row=make('fieldset');row.dataset.nutritionLot=id;row.className='lab-module local-reference-card';row.append(make('legend','Matvarepost '+serial));
@@ -29,6 +30,7 @@ export function mountNutritionScenario(data,registers){
   }
   let result;try{result=calculateLibraryNutrients(...registers,plan);}catch{status.textContent='Kilderegisteret kunne ikke valideres.';return;}
   if(result.status!=='planning-scenario'){status.textContent=result.issues.join(' · ');return;}
+  notify(result);
   status.textContent='Illustrativt scenario · '+fmt(result.edibleKg)+' kg spiselig mat · 35 separate næringsmål.';
   const labels=new Map(data.profiles[0].rows.map(r=>[r.metric,r.label])),groups=[['Energi og grunninnhold',['energy-kcal','protein','fat','carbohydrate','fiber','water']],['Vitaminer',['vitamin-a','vitamin-d','vitamin-e','vitamin-b1','vitamin-b2','vitamin-b6','vitamin-b12','vitamin-c','folate','niacin-equivalent']],['Mineraler',['calcium','iron','iodine','selenium','zinc','magnesium','potassium','sodium','phosphorus','copper']],['Fettsyrer, salt og sukker',['omega-3','omega-6','epa','dha','saturated-fat','monounsaturated-fat','polyunsaturated-fat','salt','sugars']]];
   for(const [title,keys] of groups){const details=make('details');details.open=title==='Energi og grunninnhold';details.append(make('summary',title));const dl=make('dl');for(const k of keys){const r=result.totals.find(x=>x.metric===k),dt=make('dt',labels.get(k)),dd=make('dd',r.value===null?'Ukjent eller kildeavvik':fmt(r.value)+' '+r.unit);dd.dataset.scenarioMetric=k;dl.append(dt,dd);}details.append(dl);out.append(details);}
