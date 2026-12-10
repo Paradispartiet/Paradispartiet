@@ -100,6 +100,6 @@ export function reconcileAgriculture(plan,feed=null){
   const capacityExceeded=machine.balances.some(r=>r.remainingHours!==null&&r.remainingHours< -1e-7);
   const knownImbalance=differences.some(v=>v!==null&&!eq(v,0))||capacityExceeded;
   const missing=differences.some(v=>v===null)||finalEnergy.value===null||personHours.value===null||machine.balances.some(r=>r.remainingHours===null)||biology.feedLink!=='matched-animal-days'||biology.rows.some(r=>r.energyDifferenceMJ===null||r.proteinDifferenceKg===null)||fertilizer.rows.some(r=>r.fieldDifferenceKg===null||r.gateSurplusKg===null);
-  return {status:knownImbalance?'unbalanced-resource-scenario':missing?'partial-resource-scenario':'reconciled-resource-scenario',issues:[],period:plan.period,boundary:plan.boundary,sections:{biology,machine,diesel,electricity,fertilizer},finalEnergy,personHours,capacityExceeded,actualWorkMinutes:null,physicalSupply:null,selfSufficiency:null,biologicalAdequacy:null,seasonalFeasibility:null};
+  return {status:knownImbalance?'unbalanced-resource-scenario':missing?'partial-resource-scenario':'reconciled-resource-scenario',issues:[],period:plan.period,boundary:plan.boundary,days:plan.days,sections:{biology,machine,diesel,electricity,fertilizer},finalEnergy,personHours,capacityExceeded,actualWorkMinutes:null,physicalSupply:null,selfSufficiency:null,biologicalAdequacy:null,seasonalFeasibility:null};
  }catch(e){return blank(String(e.message||e));}
 }

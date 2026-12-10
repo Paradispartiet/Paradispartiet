@@ -1,0 +1,3 @@
+# R16.1 – ordinær scenarioeditor
+
+Erstatter sju JSON-felt med norske, sammenleggbare skjemaer. Dyregrupper, maskiner og operasjoner legges til og fjernes individuelt. Operasjoner velger faktisk registrert maskin; fjerning tømmer referansen. Energifelt for inaktiv energibærer er deaktivert og regnskapsmessig null. Tomme tallfelt blir null (ukjent), eksplisitt 0 beholdes. Gjødselens virkningsgrad vises i prosent og konverteres til brøk. Bevarer R16.0s motor og kildegrunnlag, uten nye numeriske kilder. Bevarer dynamisk kobling mot fôrscenario og nullstiller resultater ved endring. Syntaxkontroll bestått; nettleserkontroller lagt til, ikke kjørt før commit. Full CI og iPad-verifisering gjenstår.
