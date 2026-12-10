@@ -1,11 +1,16 @@
-import {readExtendedNutritionProfiles} from './paradis-nutrition-profiles-extended.mjs';
+import {readFoodLibrary,filterFoodLibrary} from './paradis-food-library.mjs';
+import {mountNutritionScenario} from './paradis-nutrition-scenario-ui.mjs';
 const el=id=>document.getElementById(id),make=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
 const fmt=n=>new Intl.NumberFormat('nb-NO',{maximumFractionDigits:6}).format(n);
 async function init(){
  const read=async file=>{const r=await fetch('docs/'+file);if(!r.ok)throw Error('Mangler næringsregister');return r.json();};
- const data=readExtendedNutritionProfiles(...await Promise.all([read('REGJERING-NAERINGSREFERANSER-R112.json'),read('REGJERING-MIKRONAERING-REFERANSER-R118.json'),read('REGJERING-NAERINGSUTVIDELSE-R121.json')]));
+ const registers=await Promise.all([read('REGJERING-NAERINGSREFERANSER-R112.json'),read('REGJERING-MIKRONAERING-REFERANSER-R118.json'),read('REGJERING-NAERINGSUTVIDELSE-R121.json'),read('REGJERING-MATVAREBIBLIOTEK-R123.json')]);
+ const data=readFoodLibrary(...registers);
  const select=el('nutrition-profile-select'),host=el('nutrition-profile-details');
- for(const f of data.profiles){const opt=make('option',f.groupLabel+' · '+f.name);opt.value=f.id;select.append(opt);}
+ const filter=el('nutrition-group-select'),search=el('nutrition-profile-search');
+ for(const [key,label] of new Map(data.profiles.map(f=>[f.group,f.groupLabel]))){const opt=make('option',label);opt.value=key;filter.append(opt);}
+ function refill(){const prev=select.value,items=filterFoodLibrary(data,filter.value,search.value);select.replaceChildren();for(const f of items){const opt=make('option',f.groupLabel+' · '+f.name);opt.value=f.id;select.append(opt);}if(items.some(f=>f.id===prev))select.value=prev;select.disabled=!items.length;if(items.length)render();else host.replaceChildren(make('p','Ingen matvarer samsvarer med søket.'));}
+ filter.addEventListener('change',refill);search.addEventListener('input',refill);filter.disabled=false;search.disabled=false;
  function render(){
   const f=data.profiles.find(f=>f.id===select.value);if(!f)return;
   const card=make('article');card.className='lab-module local-reference-card';card.dataset.nutritionProfile=f.id;
@@ -25,7 +30,8 @@ async function init(){
   }
   card.append(make('p','Salt og natrium overlapper. Sukkerarter inngår i karbohydrater. Fettklasser og omega-fraksjoner inngår i fettinnholdet. Ikke summer disse.'));host.replaceChildren(card);
  }
- select.addEventListener('change',render);select.disabled=false;render();
- el('nutrition-profile-status').textContent='20 matvareprofiler · 716 numeriske verdier · 4 manglende felt · 3 flaggede verdier. Kun referanser.';
+ select.addEventListener('change',render);refill();
+ mountNutritionScenario(data,registers);
+ el('nutrition-profile-status').textContent='51 matvareprofiler · 1 832 numeriske verdier · 4 manglende felt · 3 flaggede verdier. Kun referanser.';
 }
 init().catch(()=>{el('nutrition-profile-status').textContent='Næringsregistrene kunne ikke avstemmes. Ingen verdier beregnet.';});
