@@ -492,6 +492,32 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.locator('#farm-scenario-calculate').click();
    assert.equal(await page.locator('[data-farm-harvest]').count(),0);
    await page.locator('#farm-reference > details').nth(1).locator('summary').click();
+   await page.waitForFunction(()=>document.querySelectorAll('[data-livestock-delivery]').length===10);
+   assert.ok((await page.locator('[data-livestock-delivery="milk"]').textContent()).replace(/\s/g,'').includes('860496'));
+   assert.ok((await page.locator('[data-livestock-delivery="goatmilk"]').textContent()).includes('Ukjent'));
+   await page.locator('#livestock-food > details').nth(1).locator(':scope > summary').click();
+   await page.locator('#livestock-food-confirm').check();
+   await page.locator('#livestock-food-calculate').click();
+   assert.equal(await page.locator('[data-livestock-result]').count(),0);
+   for(const id of ['beef','sheep','pig','goat','poultry','horse','milk']){
+    const g=page.locator('[data-livestock-group="'+id+'"]');await g.locator(':scope > summary').click();
+    for(const [k,v] of Object.entries({selected:id==='beef'?100:0,note:'Synthetic example',byproduct:id==='beef'?25:0,loss:id==='beef'?5:0,nonFood:0}))await g.locator('[data-livestock-field="'+k+'"]').fill(String(v));
+    if(id==='beef'){
+     await g.getByRole('button',{name:'Legg til spiselig produkt'}).click();
+     const item=g.locator('[data-livestock-product]');
+     await item.locator('[data-livestock-field="foodId"]').selectOption('03.126');
+     await item.locator('[data-livestock-field="kg"]').fill('70');
+     await item.locator('[data-livestock-field="mapping"]').fill('Synthetic product form');
+     await item.locator('[data-livestock-field="sameForm"]').check();
+    }
+    await g.locator(':scope > summary').click();
+   }
+   await page.locator('#livestock-food-calculate').click();
+   assert.ok((await page.locator('[data-livestock-result="edible"]').textContent()).includes('70'));
+   assert.equal(await page.locator('[data-livestock-nutrient]').count(),35);
+   await page.locator('#livestock-food-confirm').uncheck();
+   assert.equal(await page.locator('[data-livestock-result]').count(),0);
+   await page.locator('#livestock-food > details').nth(1).locator(':scope > summary').click();
    const simplification=page.locator('#simplification-register');
    await page.waitForFunction(()=>document.querySelectorAll('#simplification-rows article').length===8);
    assert.ok((await simplification.textContent()).includes('ingen dokumenterte gevinster'));
