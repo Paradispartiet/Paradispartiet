@@ -1,0 +1,24 @@
+name: Jordbruksregnskap R12.5
+on:
+  pull_request:
+    paths:
+      - 'paradis-farm-reference*.mjs'
+      - 'docs/REGJERING-ASERAL-JORDBRUK-R125.json'
+      - 'docs/REGJERING-NASJONALE-FYSISKE-REFERANSER-R107.json'
+      - 'tests/paradis-farm-reference.test.mjs'
+      - '.github/workflows/jordbruksregnskap-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-farm-reference*.mjs'
+      - 'docs/REGJERING-ASERAL-JORDBRUK-R125.json'
+      - 'tests/paradis-farm-reference.test.mjs'
+      - '.github/workflows/jordbruksregnskap-check.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-farm-reference.test.mjs
