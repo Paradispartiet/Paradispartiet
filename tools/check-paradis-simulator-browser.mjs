@@ -488,9 +488,41 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.locator('#harvest-flow-calculate').click();
    assert.equal(await page.locator('[data-harvest-output]').count(),0);
    await page.locator('#harvest-flow > summary').click();
+   await page.locator('#feed-balance > summary').click();
+   const feedHost=page.locator('#feed-balance-fields');
+   const fillFeed=async (group,key,value)=>{await group.locator('[data-feed-field="'+key+'"]').fill(String(value));};
+   const feedPeriod=feedHost.locator('[data-feed-group="period"]'),feedArea=feedHost.locator('[data-feed-group="area"]');
+   await fillFeed(feedPeriod,'period','Synthetic annual scenario');
+   await fillFeed(feedPeriod,'boundary','Synthetic feed boundary');
+   for(const [k,v] of Object.entries({cutFull:1000,pastureFull:5000,otherFull:412,cutOther:0,pastureOther:3000,otherOther:337,convertedCut:100,convertedPasture:0,convertedOther:0,cutLossKgDM:88500,pastureIntakeKgDM:20000,pastureNote:'Synthetic pasture'}))await fillFeed(feedArea,k,v);
+   const feedAnimals=feedHost.locator('[data-feed-group="animals"]');await feedAnimals.locator(':scope > summary').click();
+   for(const id of ['dairy-cows','suckler-cows','other-cattle','sheep','other-animals']){
+    const g=feedAnimals.locator('[data-feed-group="'+id+'"]');await g.locator(':scope > summary').click();
+    for(const [k,v] of Object.entries({animalDays:id==='dairy-cows'?10000:0,note:'Synthetic',roughage:id==='dairy-cows'?10:0,concentrate:id==='dairy-cows'?5:0,other:0}))await fillFeed(g,k,v);
+    await g.locator(':scope > summary').click();
+   }
+   await feedAnimals.locator(':scope > summary').click();
+   const feedFlows=feedHost.locator('[data-feed-group="flows"]');await feedFlows.locator(':scope > summary').click();
+   for(const id of ['roughage','concentrate','other']){
+    const g=feedFlows.locator('[data-feed-group="'+id+'"]');await g.locator(':scope > summary').click();
+    for(const [k,v] of Object.entries({openingStock:0,purchased:id==='concentrate'?50000:0,otherLocal:0,closingStock:0,sold:id==='roughage'?520000:0,postSupplyLoss:0,note:'Synthetic'}))await fillFeed(g,k,v);
+    await g.locator(':scope > summary').click();
+   }
+   await feedFlows.locator(':scope > summary').click();
+   for(const k of ['disjointLand','disjointAnimalGroups','disjointFeedFlows','completeFeedBoundary','acceptNonLocalCutYield'])await feedHost.locator('[data-feed-field="'+k+'"]').check();
+   await page.locator('#feed-balance-calculate').click();
+   assert.ok((await page.locator('#feed-balance-status').textContent()).includes('Avstemt tørrstoffscenario'));
+   assert.ok((await page.locator('[data-feed-result="cut"]').textContent()).replace(/\s/g,'').includes('688500'));
+   assert.ok((await page.locator('[data-feed-result="roughage-difference"]').textContent()).startsWith('0'));
+   await fillFeed(feedArea,'convertedCut',99);
+   assert.equal(await page.locator('[data-feed-result]').count(),0);
+   await page.locator('#feed-balance-calculate').click();
+   assert.ok((await page.locator('#feed-balance-status').textContent()).includes('Omlegging samsvarer ikke'));
+   await page.locator('#feed-balance > summary').click();
    await page.fill('#farm-convertible','99');
    await page.locator('#farm-scenario-calculate').click();
    assert.equal(await page.locator('[data-farm-harvest]').count(),0);
+   assert.equal(await page.locator('[data-feed-result]').count(),0);
    await page.locator('#farm-reference > details').nth(1).locator('summary').click();
    const simplification=page.locator('#simplification-register');
    await page.waitForFunction(()=>document.querySelectorAll('#simplification-rows article').length===8);

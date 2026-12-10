@@ -28,4 +28,5 @@ assert.ok(run({flows:{...plan.flows,other:{...z(),purchased:null}}}).status==='i
 assert.ok(run({flowNotes:{}}).status==='incomplete');
 assert.ok(run({days:367}).status==='incomplete');
 assert.ok(run({animals:{...animals,sheep:{...animals.sheep,kgDMPerAnimalDay:{roughage:1,concentrate:0,other:0}}}}).status==='incomplete');
-console.log('R13.0: 23 fôr- og arealavstemmingskontroller bestått');
+assert.ok(run({days:1}).status==='incomplete');
+console.log('R13.0: 24 fôr- og arealavstemmingskontroller bestått');
