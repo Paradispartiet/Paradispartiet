@@ -1,0 +1,30 @@
+name: Matvarebibliotek R12.3
+on:
+  pull_request:
+    paths:
+      - 'paradis-food-library.mjs'
+      - 'paradis-nutrition-*.mjs'
+      - 'docs/REGJERING-MATVAREBIBLIOTEK-R123.json'
+      - 'tests/paradis-food-library.test.mjs'
+      - 'tests/paradis-library-nutrients.test.mjs'
+      - 'tests/paradis_food_library_r123_test.py'
+      - '.github/workflows/matvarebibliotek-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-food-library.test.mjs
+      - run: node tests/paradis-library-nutrients.test.mjs
+      - run: node tests/paradis-nutrition-balance.test.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          name: naeringsreferanser-r112
+          run-id: 48320199980
+          github-token: ${{ github.token }}
+          path: baseline-r112
+      - run: python3 tests/paradis_food_library_r123_test.py
