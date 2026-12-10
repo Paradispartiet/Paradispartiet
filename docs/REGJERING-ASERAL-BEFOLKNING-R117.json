@@ -1,0 +1,5217 @@
+{
+  "version": 1,
+  "status": "source-cell-checked-reconciled-population",
+  "scope": "population-age-sex-reference-not-energy-need",
+  "region": "4224",
+  "regionName": "Åseral",
+  "year": "2025",
+  "referenceDate": "2025-01-01",
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48397447378",
+  "sourceCommit": "3e29c127afd961107926edcbfb7d3579868cd269",
+  "artifact": {
+    "id": 16332349341,
+    "sha256": "1ad77ce17f205cd29abc08e7dd65d59fe1802861d70a8caa30592951bbf1733e"
+  },
+  "tables": {
+    "07459": {
+      "url": "https://www.ssb.no/statbank/table/07459/",
+      "sha256": "3423bdeab659928a0558d81cf4f065978f8b5bd844c93c1152954dcab6ad1682"
+    },
+    "06913": {
+      "url": "https://www.ssb.no/statbank/table/06913/",
+      "sha256": "0917596d221b6e5e5f76f4e0adeec43ff7fa9ab9875898afb52d48de6d39da08"
+    }
+  },
+  "rows": [
+    {
+      "table": "07459",
+      "index": 0,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "000",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "0 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 1,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "001",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "1 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 2,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "002",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "2 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 3,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "003",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "3 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 4,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "004",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "4 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 5,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "005",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "5 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 10,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 6,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "006",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "6 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 7,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "007",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "7 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 8,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "008",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "8 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 9,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "009",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "9 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 10,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "010",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "10 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 12,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 11,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "011",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "11 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 12,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "012",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "12 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 13,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "013",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "13 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 9,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 14,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "014",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "14 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 15,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "015",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "15 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 16,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "016",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "16 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 17,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "017",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "17 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 18,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "018",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "18 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 8,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 19,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "019",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "19 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 20,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "020",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "20 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 8,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 21,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "021",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "21 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 8,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 22,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "022",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "22 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 23,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "023",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "23 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 24,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "024",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "24 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 25,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "025",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "25 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 26,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "026",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "26 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 27,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "027",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "27 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 28,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "028",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "28 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 29,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "029",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "29 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 30,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "030",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "30 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 31,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "031",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "31 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 32,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "032",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "32 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 33,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "033",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "33 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 34,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "034",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "34 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 35,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "035",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "35 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 36,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "036",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "36 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 9,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 37,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "037",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "37 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 38,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "038",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "38 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 39,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "039",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "39 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 40,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "040",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "40 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 41,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "041",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "41 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 42,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "042",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "42 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 43,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "043",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "43 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 9,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 44,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "044",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "44 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 45,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "045",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "45 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 46,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "046",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "46 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 47,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "047",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "47 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 48,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "048",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "48 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 49,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "049",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "49 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 50,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "050",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "50 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 51,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "051",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "51 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 52,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "052",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "52 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 53,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "053",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "53 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 54,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "054",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "54 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 8,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 55,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "055",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "55 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 56,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "056",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "56 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 9,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 57,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "057",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "57 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 11,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 58,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "058",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "58 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 59,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "059",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "59 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 8,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 60,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "060",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "60 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 61,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "061",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "61 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 62,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "062",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "62 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 63,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "063",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "63 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 9,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 64,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "064",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "64 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 65,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "065",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "65 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 66,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "066",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "66 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 67,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "067",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "67 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 68,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "068",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "68 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 69,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "069",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "69 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 70,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "070",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "70 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 8,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 71,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "071",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "71 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 72,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "072",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "72 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 73,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "073",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "73 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 74,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "074",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "74 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 75,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "075",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "75 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 76,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "076",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "76 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 77,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "077",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "77 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 78,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "078",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "78 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 79,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "079",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "79 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 80,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "080",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "80 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 81,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "081",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "81 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 82,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "082",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "82 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 83,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "083",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "83 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 84,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "084",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "84 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 85,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "085",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "85 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 86,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "086",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "86 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 87,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "087",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "87 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 88,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "088",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "88 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 89,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "089",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "89 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 90,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "090",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "90 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 91,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "091",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "91 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 92,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "092",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "92 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 93,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "093",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "93 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 94,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "094",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "94 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 95,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "095",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "95 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 96,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "096",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "96 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 97,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "097",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "97 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 98,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "098",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "98 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 99,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "099",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "99 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 100,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "100",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "100 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 101,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "101",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "101 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 102,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "102",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "102 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 103,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "103",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "103 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 104,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "104",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "104 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 105,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "Alder": "105+",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "Alder": "105 år eller eldre",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 106,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "000",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "0 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 107,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "001",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "1 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 108,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "002",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "2 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 109,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "003",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "3 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 110,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "004",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "4 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 111,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "005",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "5 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 112,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "006",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "6 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 113,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "007",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "7 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 114,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "008",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "8 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 115,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "009",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "9 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 116,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "010",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "10 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 117,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "011",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "11 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 118,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "012",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "12 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 119,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "013",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "13 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 120,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "014",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "14 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 10,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 121,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "015",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "15 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 122,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "016",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "16 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 123,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "017",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "17 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 124,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "018",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "18 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 125,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "019",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "19 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 126,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "020",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "20 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 8,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 127,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "021",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "21 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 128,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "022",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "22 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 129,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "023",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "23 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 14,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 130,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "024",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "24 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 131,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "025",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "25 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 132,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "026",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "26 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 133,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "027",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "27 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 134,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "028",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "28 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 8,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 135,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "029",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "29 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 136,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "030",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "30 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 8,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 137,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "031",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "31 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 138,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "032",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "32 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 139,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "033",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "33 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 8,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 140,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "034",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "34 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 141,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "035",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "35 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 142,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "036",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "36 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 143,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "037",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "37 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 144,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "038",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "38 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 145,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "039",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "39 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 146,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "040",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "40 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 147,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "041",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "41 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 148,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "042",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "42 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 149,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "043",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "43 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 150,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "044",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "44 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 12,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 151,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "045",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "45 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 11,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 152,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "046",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "46 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 153,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "047",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "47 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 154,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "048",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "48 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 155,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "049",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "49 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 156,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "050",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "50 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 157,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "051",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "51 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 158,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "052",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "52 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 159,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "053",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "53 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 160,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "054",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "54 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 8,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 161,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "055",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "55 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 162,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "056",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "56 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 10,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 163,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "057",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "57 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 14,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 164,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "058",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "58 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 8,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 165,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "059",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "59 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 166,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "060",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "60 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 167,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "061",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "61 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 10,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 168,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "062",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "62 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 13,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 169,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "063",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "63 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 170,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "064",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "64 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 8,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 171,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "065",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "65 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 8,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 172,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "066",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "66 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 173,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "067",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "67 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 174,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "068",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "68 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 10,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 175,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "069",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "69 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 176,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "070",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "70 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 177,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "071",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "71 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 178,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "072",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "72 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 7,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 179,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "073",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "73 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 180,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "074",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "74 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 181,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "075",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "75 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 182,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "076",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "76 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 6,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 183,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "077",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "77 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 184,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "078",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "78 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 185,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "079",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "79 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 186,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "080",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "80 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 187,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "081",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "81 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 188,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "082",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "82 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 189,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "083",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "83 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 190,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "084",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "84 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 191,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "085",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "85 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 192,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "086",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "86 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 193,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "087",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "87 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 194,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "088",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "88 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 195,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "089",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "89 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 196,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "090",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "90 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 197,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "091",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "91 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 2,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 198,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "092",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "92 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 199,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "093",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "93 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 200,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "094",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "94 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 201,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "095",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "95 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 202,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "096",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "96 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 203,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "097",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "97 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 204,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "098",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "98 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 205,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "099",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "99 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 206,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "100",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "100 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 207,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "101",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "101 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 208,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "102",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "102 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 209,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "103",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "103 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 210,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "104",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "104 år",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "07459",
+      "index": 211,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "Alder": "105+",
+        "ContentsCode": "Personer1",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "Alder": "105 år eller eldre",
+        "ContentsCode": "Personer",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    }
+  ],
+  "totalReference": {
+    "table": "06913",
+    "index": 0,
+    "codes": {
+      "Region": "4224",
+      "ContentsCode": "Folkemengde",
+      "Tid": "2025"
+    },
+    "labels": {
+      "Region": "Åseral",
+      "ContentsCode": "Befolkning 1. januar",
+      "Tid": "2025"
+    },
+    "unit": {
+      "base": "personer",
+      "decimals": 0
+    },
+    "value": 915,
+    "status": null
+  },
+  "reconciled": {
+    "population": 915,
+    "cohorts": [
+      {
+        "id": "infants",
+        "count": 7
+      },
+      {
+        "id": "child-1-3",
+        "count": 22
+      },
+      {
+        "id": "child-4-6",
+        "count": 31
+      },
+      {
+        "id": "child-7-10",
+        "count": 47
+      },
+      {
+        "id": "girls-11-14",
+        "count": 22
+      },
+      {
+        "id": "girls-15-17",
+        "count": 16
+      },
+      {
+        "id": "women-18-24",
+        "count": 41
+      },
+      {
+        "id": "women-25-50",
+        "count": 126
+      },
+      {
+        "id": "women-51-70",
+        "count": 125
+      },
+      {
+        "id": "women-71plus",
+        "count": 65
+      },
+      {
+        "id": "boys-11-14",
+        "count": 26
+      },
+      {
+        "id": "boys-15-17",
+        "count": 13
+      },
+      {
+        "id": "men-18-24",
+        "count": 44
+      },
+      {
+        "id": "men-25-50",
+        "count": 139
+      },
+      {
+        "id": "men-51-70",
+        "count": 148
+      },
+      {
+        "id": "men-71plus",
+        "count": 43
+      }
+    ],
+    "referenceDate": "2025-01-01",
+    "infantCount": 7,
+    "activityDistribution": null,
+    "pregnancyCount": null,
+    "lactationCount": null,
+    "annualEnergyNeed": null,
+    "selfSufficiency": null,
+    "actualWorkMinutes": null,
+    "localShare": null
+  },
+  "physicalSupply": null,
+  "selfSufficiency": null,
+  "actualWorkMinutes": null,
+  "localShare": null
+}

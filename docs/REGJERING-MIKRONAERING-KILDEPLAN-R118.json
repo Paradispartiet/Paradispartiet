@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "scope": "food-composition-micronutrients-not-production",
+  "baseline": "REGJERING-NAERINGSREFERANSER-R112.json",
+  "baselineSourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48320199980",
+  "baselineArtifactId": 16295323718,
+  "profiles": 20,
+  "metrics": [
+    {
+      "metric": "vitamin-d",
+      "nutrientId": "Vit D",
+      "unit": "µg"
+    },
+    {
+      "metric": "vitamin-b12",
+      "nutrientId": "Vit B12",
+      "unit": "µg"
+    },
+    {
+      "metric": "vitamin-c",
+      "nutrientId": "Vit C",
+      "unit": "mg"
+    },
+    {
+      "metric": "folate",
+      "nutrientId": "Folat",
+      "unit": "µg"
+    },
+    {
+      "metric": "calcium",
+      "nutrientId": "Ca",
+      "unit": "mg"
+    },
+    {
+      "metric": "iron",
+      "nutrientId": "Fe",
+      "unit": "mg"
+    },
+    {
+      "metric": "iodine",
+      "nutrientId": "I",
+      "unit": "µg"
+    },
+    {
+      "metric": "selenium",
+      "nutrientId": "Se",
+      "unit": "µg"
+    },
+    {
+      "metric": "zinc",
+      "nutrientId": "Zn",
+      "unit": "mg"
+    },
+    {
+      "metric": "magnesium",
+      "nutrientId": "Mg",
+      "unit": "mg"
+    },
+    {
+      "metric": "potassium",
+      "nutrientId": "K",
+      "unit": "mg"
+    },
+    {
+      "metric": "sodium",
+      "nutrientId": "Na",
+      "unit": "mg"
+    },
+    {
+      "metric": "phosphorus",
+      "nutrientId": "P",
+      "unit": "mg"
+    },
+    {
+      "metric": "omega-3",
+      "nutrientId": "Omega-3",
+      "unit": "g"
+    },
+    {
+      "metric": "omega-6",
+      "nutrientId": "Omega-6",
+      "unit": "g"
+    },
+    {
+      "metric": "epa",
+      "nutrientId": "C20:5n-3Eikosapentaensyre",
+      "unit": "g"
+    },
+    {
+      "metric": "dha",
+      "nutrientId": "C22:6n-3Dokosaheksaensyre",
+      "unit": "g"
+    }
+  ],
+  "actualWorkMinutes": null,
+  "localShare": null,
+  "physicalSupply": null,
+  "selfSufficiency": null
+}

@@ -1,0 +1,35 @@
+name: Matvaretabellen – mikronæringsstoffer R11.8
+on:
+  pull_request:
+    paths:
+      - 'tools/paradis_food_micronutrients_r118.py'
+      - 'tests/paradis_food_micronutrients_r118_test.py'
+      - 'docs/REGJERING-MIKRONAERING-KILDEPLAN-R118.json'
+      - 'docs/REGJERING-MIKRONAERING-REFERANSER-R118.json'
+      - 'tests/paradis_saved_micronutrients_r118_test.py'
+      - '.github/workflows/mikronaering-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/paradis_food_micronutrients_r118_test.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: naeringsreferanser-r112
+          run-id: 48320199980
+          github-token: ${{ github.token }}
+          path: baseline-r112
+      - run: python3 tools/paradis_food_micronutrients_r118.py --output mikronaering-r118 --snapshot-directory baseline-r112
+      - run: python3 tests/paradis_saved_micronutrients_r118_test.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mikronaering-r118
+          path: mikronaering-r118/
+          retention-days: 30
