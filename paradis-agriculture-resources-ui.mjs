@@ -5,7 +5,7 @@ const result=document.getElementById('agriculture-resource-result');
 const make=(t,s)=>{const e=document.createElement(t);if(s!==undefined)e.textContent=s;return e;};
 const fmt=v=>v===null?'Ukjent':typeof v==='number'?v.toLocaleString('nb-NO',{maximumFractionDigits:3}):String(v);
 let feed=null,serial=0;
-function clear(){result.replaceChildren();status.textContent='Ikke beregnet.';}
+function clear(){result.replaceChildren();status.textContent='Ikke beregnet.';document.dispatchEvent(new CustomEvent('paradis-agriculture-scenario',{detail:null}));}
 const groupNames={'dairy-cows':'Melkekyr','suckler-cows':'Ammekyr','other-cattle':'Andre storfe',sheep:'Sauer','other-animals':'Andre dyr'};
 const machineNames={tractor:'Traktor',harvester:'Høstemaskin','forage-equipment':'Grovfôrutstyr',transport:'Transport',feeding:'Fôringsutstyr','manure-equipment':'Gjødselutstyr',other:'Annet'};
 function section(parent,id,title,open=false){const d=make('details');d.open=open;d.dataset.resourceSection=id;d.append(make('summary',title));parent.append(d);return d;}
@@ -97,6 +97,7 @@ document.getElementById('agriculture-resource-calculate').addEventListener('clic
  clear();const p=scenario();
  const r=reconcileAgriculture(p,feed);if(r.status==='incomplete'){status.textContent=r.issues.join(' · ');return;}
  status.textContent=({'partial-resource-scenario':'Delvis scenario – ukjente grunnlag','unbalanced-resource-scenario':'Avvik i ressursregnskap','reconciled-resource-scenario':'Avstemt scenario – ikke faktisk lokal kapasitet'})[r.status];
+ document.dispatchEvent(new CustomEvent('paradis-agriculture-scenario',{detail:r}));
  const s=r.sections;
  const dl=make('dl');
  function row(label,v,unit=''){dl.append(make('dt',label));dl.append(make('dd',fmt(v)+(v===null?'':' '+unit)));}

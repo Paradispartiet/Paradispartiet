@@ -1,0 +1,24 @@
+name: Samfunnsressurser R17.0
+on:
+  pull_request:
+    paths:
+      - 'paradis-society-resources*.mjs'
+      - 'paradis-agriculture-resources*.mjs'
+      - 'paradis-scenario.mjs'
+      - 'tests/paradis-society-resources.test.mjs'
+      - '.github/workflows/samfunn-ressurs-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-society-resources*.mjs'
+      - 'paradis-agriculture-resources*.mjs'
+      - 'paradis-scenario.mjs'
+      - 'tests/paradis-society-resources.test.mjs'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-agriculture-resources.test.mjs && node tests/paradis-society-resources.test.mjs

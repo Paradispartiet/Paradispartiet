@@ -555,6 +555,10 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    const resource=page.locator('#agriculture-resource-fields');
    assert.equal(await resource.locator('textarea').count(),0);
    assert.equal(await resource.locator(':scope > details').count(),7);
+   assert.equal(await page.locator('#society-resource-fields > details').count(),5);
+   await page.locator('#society-resource-calculate').click();
+   assert.ok((await page.locator('#society-resource-status').textContent()).includes('Beregn jordbruksregnskap'));
+   assert.equal(await page.locator('#society-resource-result dl').count(),0);
    const rb=resource.locator('[data-resource-section="basis"]');
    const rf=(p,k)=>p.locator('[data-resource-field="'+k+'"]');
    await rf(rb,'period').fill('2025');
