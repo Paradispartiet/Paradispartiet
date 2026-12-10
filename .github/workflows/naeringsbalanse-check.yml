@@ -1,0 +1,27 @@
+name: Næringsbalanse R12.0
+on:
+  pull_request:
+    paths:
+      - 'paradis-nutrition-balance.mjs'
+      - 'paradis-nutrition-profiles.mjs'
+      - 'tests/paradis-nutrition-balance.test.mjs'
+      - 'docs/REGJERING-NAERINGSREFERANSER-R112.json'
+      - 'docs/REGJERING-MIKRONAERING-REFERANSER-R118.json'
+      - '.github/workflows/naeringsbalanse-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-nutrition-balance.mjs'
+      - 'paradis-nutrition-profiles.mjs'
+      - 'tests/paradis-nutrition-balance.test.mjs'
+      - 'docs/REGJERING-NAERINGSREFERANSER-R112.json'
+      - 'docs/REGJERING-MIKRONAERING-REFERANSER-R118.json'
+      - '.github/workflows/naeringsbalanse-check.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-nutrition-balance.test.mjs
