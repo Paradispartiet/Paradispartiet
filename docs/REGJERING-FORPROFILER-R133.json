@@ -1,0 +1,301 @@
+{
+  "version": "R13.3",
+  "scope": "international-reference-not-local",
+  "retrieved": "2026-12-10",
+  "profiles": [
+    {
+      "id": "timothy-silage",
+      "label": "Timoteisurfôr",
+      "feedClass": "roughage",
+      "source": "https://www.feedipedia.org/node/16936",
+      "table": "Feed-specific nutritional table",
+      "metrics": {
+        "grossEnergyMJPerKgDM": {
+          "id": "feedipedia:16936:grossEnergyMJPerKgDM",
+          "sourceUnit": "MJ/kg DM",
+          "sourceAverage": 18.2,
+          "value": 18.2,
+          "n": 3,
+          "min": 18,
+          "max": 20.3,
+          "statistic": "table average or predicted value"
+        },
+        "crudeProteinGPerKgDM": {
+          "id": "feedipedia:16936:crudeProteinGPerKgDM",
+          "sourceUnit": "% DM",
+          "sourceAverage": 13.9,
+          "value": 139,
+          "n": 17,
+          "min": 9.4,
+          "max": 17.2,
+          "statistic": "table average or predicted value"
+        },
+        "calciumGPerKgDM": {
+          "id": "feedipedia:16936:calciumGPerKgDM",
+          "sourceUnit": "g/kg DM",
+          "sourceAverage": 3,
+          "value": 3,
+          "n": 6,
+          "min": 2.6,
+          "max": 3.4,
+          "statistic": "table average or predicted value"
+        },
+        "phosphorusGPerKgDM": {
+          "id": "feedipedia:16936:phosphorusGPerKgDM",
+          "sourceUnit": "g/kg DM",
+          "sourceAverage": 2.8,
+          "value": 2.8,
+          "n": 6,
+          "min": 2.2,
+          "max": 3.6,
+          "statistic": "table average or predicted value"
+        }
+      }
+    },
+    {
+      "id": "timothy-hay",
+      "label": "Timoteihøy",
+      "feedClass": "roughage",
+      "source": "https://www.feedipedia.org/node/16888",
+      "table": "Feed-specific nutritional table",
+      "metrics": {
+        "grossEnergyMJPerKgDM": {
+          "id": "feedipedia:16888:grossEnergyMJPerKgDM",
+          "sourceUnit": "MJ/kg DM",
+          "sourceAverage": 18.1,
+          "value": 18.1,
+          "n": 6,
+          "min": 16.9,
+          "max": 20.4,
+          "statistic": "table average or predicted value"
+        },
+        "crudeProteinGPerKgDM": {
+          "id": "feedipedia:16888:crudeProteinGPerKgDM",
+          "sourceUnit": "% DM",
+          "sourceAverage": 9.1,
+          "value": 91,
+          "n": 28,
+          "min": 5.7,
+          "max": 13.8,
+          "statistic": "table average or predicted value"
+        },
+        "calciumGPerKgDM": {
+          "id": "feedipedia:16888:calciumGPerKgDM",
+          "sourceUnit": "g/kg DM",
+          "sourceAverage": 3.3,
+          "value": 3.3,
+          "n": 7,
+          "min": 0.3,
+          "max": 5,
+          "statistic": "table average or predicted value"
+        },
+        "phosphorusGPerKgDM": {
+          "id": "feedipedia:16888:phosphorusGPerKgDM",
+          "sourceUnit": "g/kg DM",
+          "sourceAverage": 2.1,
+          "value": 2.1,
+          "n": 7,
+          "min": 0.2,
+          "max": 3,
+          "statistic": "table average or predicted value"
+        }
+      }
+    },
+    {
+      "id": "timothy-fresh",
+      "label": "Fersk timotei",
+      "feedClass": "roughage",
+      "source": "https://www.feedipedia.org/node/16887",
+      "table": "Feed-specific nutritional table",
+      "metrics": {
+        "grossEnergyMJPerKgDM": {
+          "id": "feedipedia:16887:grossEnergyMJPerKgDM",
+          "sourceUnit": "MJ/kg DM",
+          "sourceAverage": 18.2,
+          "value": 18.2,
+          "n": 3,
+          "min": 18.2,
+          "max": 18.8,
+          "statistic": "table average or predicted value"
+        },
+        "crudeProteinGPerKgDM": {
+          "id": "feedipedia:16887:crudeProteinGPerKgDM",
+          "sourceUnit": "% DM",
+          "sourceAverage": 13.8,
+          "value": 138,
+          "n": 18,
+          "min": 7.6,
+          "max": 22.3,
+          "statistic": "table average or predicted value"
+        },
+        "calciumGPerKgDM": {
+          "id": "feedipedia:16887:calciumGPerKgDM",
+          "sourceUnit": "g/kg DM",
+          "sourceAverage": 1.4,
+          "value": 1.4,
+          "n": 4,
+          "min": 1.2,
+          "max": 1.6,
+          "statistic": "table average or predicted value"
+        },
+        "phosphorusGPerKgDM": {
+          "id": "feedipedia:16887:phosphorusGPerKgDM",
+          "sourceUnit": "g/kg DM",
+          "sourceAverage": 2,
+          "value": 2,
+          "n": 4,
+          "min": 1.4,
+          "max": 2.5,
+          "statistic": "table average or predicted value"
+        }
+      }
+    },
+    {
+      "id": "barley-grain",
+      "label": "Byggkorn",
+      "feedClass": "concentrate",
+      "source": "https://www.feedipedia.org/node/227",
+      "table": "Feed-specific nutritional table",
+      "metrics": {
+        "grossEnergyMJPerKgDM": {
+          "id": "feedipedia:227:grossEnergyMJPerKgDM",
+          "sourceUnit": "MJ/kg DM",
+          "sourceAverage": 18.4,
+          "value": 18.4,
+          "n": 304,
+          "min": 18.1,
+          "max": 18.7,
+          "statistic": "table average or predicted value"
+        },
+        "crudeProteinGPerKgDM": {
+          "id": "feedipedia:227:crudeProteinGPerKgDM",
+          "sourceUnit": "% DM",
+          "sourceAverage": 11.8,
+          "value": 118,
+          "n": 15723,
+          "min": 8.5,
+          "max": 16.1,
+          "statistic": "table average or predicted value"
+        },
+        "calciumGPerKgDM": {
+          "id": "feedipedia:227:calciumGPerKgDM",
+          "sourceUnit": "g/kg DM",
+          "sourceAverage": 0.8,
+          "value": 0.8,
+          "n": 974,
+          "min": 0.1,
+          "max": 1.8,
+          "statistic": "table average or predicted value"
+        },
+        "phosphorusGPerKgDM": {
+          "id": "feedipedia:227:phosphorusGPerKgDM",
+          "sourceUnit": "g/kg DM",
+          "sourceAverage": 3.9,
+          "value": 3.9,
+          "n": 1613,
+          "min": 3,
+          "max": 4.9,
+          "statistic": "table average or predicted value"
+        }
+      }
+    },
+    {
+      "id": "oats-grain",
+      "label": "Havrekorn med skall",
+      "feedClass": "concentrate",
+      "source": "https://www.feedipedia.org/node/231",
+      "table": "Oats, regular genotypes",
+      "metrics": {
+        "grossEnergyMJPerKgDM": {
+          "id": "feedipedia:231:grossEnergyMJPerKgDM",
+          "sourceUnit": "MJ/kg DM",
+          "sourceAverage": 19.5,
+          "value": 19.5,
+          "n": 86,
+          "min": 19,
+          "max": 19.9,
+          "statistic": "table average or predicted value"
+        },
+        "crudeProteinGPerKgDM": {
+          "id": "feedipedia:231:crudeProteinGPerKgDM",
+          "sourceUnit": "% DM",
+          "sourceAverage": 11,
+          "value": 110,
+          "n": 1641,
+          "min": 8,
+          "max": 14.7,
+          "statistic": "table average or predicted value"
+        },
+        "calciumGPerKgDM": {
+          "id": "feedipedia:231:calciumGPerKgDM",
+          "sourceUnit": "g/kg DM",
+          "sourceAverage": 1.1,
+          "value": 1.1,
+          "n": 232,
+          "min": 0.7,
+          "max": 2,
+          "statistic": "table average or predicted value"
+        },
+        "phosphorusGPerKgDM": {
+          "id": "feedipedia:231:phosphorusGPerKgDM",
+          "sourceUnit": "g/kg DM",
+          "sourceAverage": 3.6,
+          "value": 3.6,
+          "n": 252,
+          "min": 3,
+          "max": 4.5,
+          "statistic": "table average or predicted value"
+        }
+      }
+    },
+    {
+      "id": "wheat-grain",
+      "label": "Hvetekorn",
+      "feedClass": "concentrate",
+      "source": "https://www.feedipedia.org/node/223",
+      "table": "Wheat grain",
+      "metrics": {
+        "grossEnergyMJPerKgDM": {
+          "id": "feedipedia:223:grossEnergyMJPerKgDM",
+          "sourceUnit": "MJ/kg DM",
+          "sourceAverage": 18.2,
+          "value": 18.2,
+          "n": 328,
+          "min": 18,
+          "max": 18.7,
+          "statistic": "table average or predicted value"
+        },
+        "crudeProteinGPerKgDM": {
+          "id": "feedipedia:223:crudeProteinGPerKgDM",
+          "sourceUnit": "% DM",
+          "sourceAverage": 12.6,
+          "value": 126,
+          "n": 34649,
+          "min": 8.9,
+          "max": 19.2,
+          "statistic": "table average or predicted value"
+        },
+        "calciumGPerKgDM": {
+          "id": "feedipedia:223:calciumGPerKgDM",
+          "sourceUnit": "g/kg DM",
+          "sourceAverage": 0.7,
+          "value": 0.7,
+          "n": 1523,
+          "min": 0.1,
+          "max": 1.8,
+          "statistic": "table average or predicted value"
+        },
+        "phosphorusGPerKgDM": {
+          "id": "feedipedia:223:phosphorusGPerKgDM",
+          "sourceUnit": "g/kg DM",
+          "sourceAverage": 3.6,
+          "value": 3.6,
+          "n": 2951,
+          "min": 1.9,
+          "max": 5.5,
+          "statistic": "table average or predicted value"
+        }
+      }
+    }
+  ]
+}
