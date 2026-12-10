@@ -1,0 +1,31 @@
+import {readFileSync} from 'node:fs';
+import {readFeedReference,reconcileFeedScenario} from '../paradis-feed-balance.mjs';
+import {reconcileFeedComposition} from '../paradis-feed-composition.mjs';
+const read=n=>JSON.parse(readFileSync(new URL('../docs/'+n,import.meta.url),'utf8'));
+const plan={"basis":"scenario","period":"Example year","boundary":"Illustrative dry matter supply and consumption","days":365,"disjointLand":true,"disjointAnimalGroups":true,"disjointFeedFlows":true,"completeFeedBoundary":true,"acceptNonLocalCutYield":true,"landConversionDaa":100,"area":{"cutFull":1000,"pastureFull":5000,"otherFull":412,"cutOther":0,"pastureOther":3000,"otherOther":337,"convertedCut":100,"convertedPasture":0,"convertedOther":0},"cutLossKgDM":88500,"pastureIntakeKgDM":20000,"pastureNote":"Illustrative intake","animals":{"dairy-cows":{"animalDays":10000,"note":"Illustration only","kgDMPerAnimalDay":{"roughage":10,"concentrate":5,"other":0}},"suckler-cows":{"animalDays":0,"note":"Synthetic zero group, not observed","kgDMPerAnimalDay":{"roughage":0,"concentrate":0,"other":0}},"other-cattle":{"animalDays":0,"note":"Synthetic zero group, not observed","kgDMPerAnimalDay":{"roughage":0,"concentrate":0,"other":0}},"sheep":{"animalDays":0,"note":"Synthetic zero group, not observed","kgDMPerAnimalDay":{"roughage":0,"concentrate":0,"other":0}},"other-animals":{"animalDays":0,"note":"Synthetic zero group, not observed","kgDMPerAnimalDay":{"roughage":0,"concentrate":0,"other":0}}},"flows":{"roughage":{"openingStock":0,"purchased":0,"otherLocal":0,"closingStock":0,"sold":520000,"postSupplyLoss":0},"concentrate":{"openingStock":0,"purchased":50000,"otherLocal":0,"closingStock":0,"sold":0,"postSupplyLoss":0},"other":{"openingStock":0,"purchased":0,"otherLocal":0,"closingStock":0,"sold":0,"postSupplyLoss":0}},"flowNotes":{"roughage":"Illustrative allocation","concentrate":"Illustrative purchase","other":"No other feed in example"}};
+const feed=reconcileFeedScenario(readFeedReference(read('REGJERING-ASERAL-JORDBRUK-R125.json'),read('REGJERING-NASJONALE-FYSISKE-REFERANSER-R107.json')),plan);
+function runIntegrationTests(feed,lib,reconcile){
+ let n=0;const ok=(v,m)=>{if(!v)throw Error(m);n++},near=(a,b)=>Math.abs(a-b)<1e-6;
+ const ids=['dairy-cows','suckler-cows','other-cattle','sheep','other-animals'];
+ const make=()=>Object.fromEntries(ids.map((id,i)=>[id,{roughage:i===0?[{profileId:'timothy-silage',kgDM:75000},{profileId:'timothy-hay',kgDM:25000}]:[],concentrate:i===0?[{profileId:'barley-grain',kgDM:50000}]:[],other:[]}]));
+ const run=s=>reconcile(feed,lib,s),a=run(make()),t=a.totals;
+ ok(feed.status==='balanced-feed-scenario','R13.0 actual engine');
+ ok(a.status==='complete-reference-composition','complete');ok(near(t.grossEnergyMJPerKgDM.value,2737500),'energy');ok(near(t.crudeProteinGPerKgDM.value,18600),'protein');ok(near(t.calciumGPerKgDM.value,347.5),'calcium');ok(near(t.phosphorusGPerKgDM.value,457.5),'phosphorus');
+ ok(t.grossEnergyMJPerKgDM.knownKgDM===150000,'coverage');ok(t.grossEnergyMJPerKgDM.totalKgDM===150000,'no double count pasture');ok(a.groups[1].totals.grossEnergyMJPerKgDM.value===0,'zero group');
+ ok(a.groups[0].rows[0].knownProfile.crudeProteinGPerKgDM.source.includes('feedipedia:16936'),'provenance');
+ ok(a.biologicalAdequacy===null&&a.actualIntake===null&&a.selfSufficiency===null,'no inference');
+ let p=make();p[ids[0]].roughage[1].profileId=null;const partial=run(p);
+ ok(partial.status==='partial-reference-composition','partial');ok(partial.totals.grossEnergyMJPerKgDM.value===null,'unknown total');ok(near(partial.totals.grossEnergyMJPerKgDM.knownSubtotal,2285000),'known subtotal');ok(partial.totals.crudeProteinGPerKgDM.knownKgDM===125000,'known mass');
+ ok(partial.groups[0].rows[0].totals.crudeProteinGPerKgDM.value===null,'partial row');
+ p=make();p[ids[0]].roughage=[{profileId:null,kgDM:100000}];ok(near(run(p).totals.grossEnergyMJPerKgDM.knownSubtotal,920000),'unknown entire stream');
+ p=make();p[ids[0]].roughage[0].kgDM=74000;ok(run(p).status==='incomplete','mass mismatch');
+ p=make();p[ids[0]].roughage[0].profileId='barley-grain';ok(run(p).status==='incomplete','wrong class');
+ p=make();delete p.sheep;ok(run(p).status==='incomplete','missing group');
+ p=make();p.sheep.other=[{profileId:null,kgDM:1}];ok(run(p).status==='incomplete','zero flow mismatch');
+ p=make();p[ids[0]].concentrate[0].kgDM=-1;ok(run(p).status==='incomplete','negative');
+ ok(reconcile({...feed,status:'unbalanced-feed-scenario'},lib,make()).status==='incomplete','unbalanced');
+ ok(reconcile(null,lib,make()).status==='incomplete','no feed');
+ ok(reconcile(feed,{scope:'local',profiles:[]},make()).status==='incomplete','bad library');
+ return n;
+}
+console.log('R13.4: '+runIntegrationTests(feed,read('REGJERING-FORPROFILER-R133.json'),reconcileFeedComposition)+' integrasjonskontroller bestått');

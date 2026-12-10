@@ -1,0 +1,5 @@
+# R13.3 – kildebelagte fôrprofiler
+
+24 numeriske tabellreferanser fra seks Feedipedia-fôrtabeller. Originale enheter, verdier, utvalgsstørrelser og min/maks er bevart som metadata. Råprotein i prosent av tørrstoff multipliseres med 10 til g/kg tørrstoff; ingen annen enhetsendring. Bruttoenergi er tabellgjennomsnitt eller beregnet verdi, ikke nødvendigvis direkte måling. Utvalgsstørrelser varierer mellom næringsstoffer og kan være små. Intervallene er observerte tabellintervaller, ikke konfidensintervaller eller lokale forventninger. Ingen verdi er målt i Åseral.
+
+Blandingsmotoren krever disjunkte komponenter i kg tørrstoff, riktig fôrklasse og eksplisitt masseavstemming. Ukjente komponenter blokkerer full profil, og ingen standardblanding velges automatisk. Vektede verdier er kompatible med R13.2-grensesnittet, men ikke integrert med simulatoren ennå. Kildefeltene inneholder stabile referanse-ID-er, originaltabell og komponentmasse. Ingen biologisk tilstrekkelighet eller lokal forsyning beregnes. Registrerte profiler inngår ikke i hovedgrenens referanseteller før egen integrasjon er godkjent.

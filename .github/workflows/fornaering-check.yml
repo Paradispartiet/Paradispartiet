@@ -1,0 +1,21 @@
+name: Fôrinnhold R13.2
+on:
+  pull_request:
+    paths:
+      - 'paradis-feed-nutrients.mjs'
+      - 'tests/paradis-feed-nutrients.test.mjs'
+      - '.github/workflows/fornaering-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-feed-nutrients.mjs'
+      - 'tests/paradis-feed-nutrients.test.mjs'
+      - '.github/workflows/fornaering-check.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-feed-nutrients.test.mjs

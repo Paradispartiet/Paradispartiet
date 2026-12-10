@@ -1,0 +1,22 @@
+name: Fôrprofiler R13.3
+on:
+  pull_request:
+    paths:
+      - 'paradis-feed-profiles.mjs'
+      - 'tests/paradis-feed-profiles.test.mjs'
+      - 'docs/REGJERING-FORPROFILER-R133.json'
+      - '.github/workflows/forprofiler-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-feed-profiles.mjs'
+      - 'tests/paradis-feed-profiles.test.mjs'
+      - 'docs/REGJERING-FORPROFILER-R133.json'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-feed-profiles.test.mjs

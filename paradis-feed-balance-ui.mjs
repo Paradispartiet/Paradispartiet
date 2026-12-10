@@ -1,3 +1,4 @@
+import {mountFeedComposition} from './paradis-feed-composition-ui.mjs';
 import {feedAnimalGroups,feedClasses,readFeedReference,reconcileFeedScenario} from './paradis-feed-balance.mjs';
 const el=id=>document.getElementById(id),make=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;},fmt=n=>new Intl.NumberFormat('nb-NO',{maximumFractionDigits:2}).format(n);
 const areas={cutFull:'Fulldyrket eng til slått',pastureFull:'Fulldyrket eng til beite',otherFull:'Annen bruk av fulldyrket eng',cutOther:'Annen eng til slått',pastureOther:'Annen eng til beite',otherOther:'Øvrig bruk av annen eng',convertedCut:'Omlegging fra slått',convertedPasture:'Omlegging fra beite',convertedOther:'Omlegging fra øvrig fulldyrket eng'};
@@ -48,6 +49,7 @@ export function mountFeedBalance(farm,national){
   for(const [key,label,value] of [['cut','Brutto slåtteavling',r.cutGrossKgDM],['displaced','Antatt tapt slåtteavling',r.displacedCutKgDM]]){const p=make('p',label+': '+fmt(value)+' kg tørrstoff');p.dataset.feedResult=key;out.append(p);}
   for(const row of r.balances){const d=group(out,row.id,feedNames[row.id],true),dl=make('dl');for(const [k,label] of Object.entries({harvested:'Høstet etter tap',pasture:'Beiteopptak',demand:'Antatt opptak',available:'Tilførsel uten beite',required:'Uttak uten beite',difference:'Avvik'})){dl.append(make('dt',label));const dd=make('dd',fmt(row[k])+' kg tørrstoff');dd.dataset.feedResult=row.id+'-'+k;dl.append(dd);}d.append(dl);}
   out.append(make('p','Massebalanse sier ikke om fôret dekker energi, protein, mineraler eller dyrevelferd. Faktisk forsyning, arbeidstid, produksjon og selvforsyning er ikke beregnet.'));
+  if(r.status==='balanced-feed-scenario')void mountFeedComposition(out,r);
  });
  reset();return {show,reset};
 }
