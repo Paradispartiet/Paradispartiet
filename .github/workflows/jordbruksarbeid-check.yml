@@ -1,0 +1,23 @@
+name: Jordbruksarbeid R12.8
+on:
+  pull_request:
+    paths:
+      - 'paradis-farm-work*.mjs'
+      - 'docs/REGJERING-JORDBRUK-ARBEIDSREFERANSER-R128.json'
+      - 'docs/REGJERING-ASERAL-ARBEIDSFORDELING-R127.json'
+      - 'tests/paradis-farm-work.test.mjs'
+      - '.github/workflows/jordbruksarbeid-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-farm-work*.mjs'
+      - 'tests/paradis-farm-work.test.mjs'
+      - '.github/workflows/jordbruksarbeid-check.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-farm-work.test.mjs
