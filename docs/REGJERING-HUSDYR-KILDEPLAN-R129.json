@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "scope": "municipal-deliveries-not-edible-supply",
+  "region": "4224",
+  "regionName": "Åseral",
+  "year": 2025,
+  "sourceRepository": "LandbruksdirektoratetGIT/opendata",
+  "sourceCommit": "7860085fdbf7ea133ea72a17c70a333577809b5a",
+  "license": "NLOD 2.0",
+  "datasets": [
+    {
+      "id": "melk",
+      "path": "datasets/leveransedata-melk/2025/dataset.csv",
+      "gitBlobSha": "6cba5d62da20322d8c22791d004280a7e920e8bb",
+      "bytes": 267693,
+      "fields": [
+        "kumelk_liter",
+        "geitemelk_liter"
+      ],
+      "unit": "liter",
+      "catalog": "https://data.norge.no/nb/datasets/ab9ed61d-0e4a-38d8-8fe1-5f47a02b9433/leveranser-til-meieri-i-landbruket-2025"
+    },
+    {
+      "id": "slakt",
+      "path": "datasets/leveransedata-slakt/2025/dataset.csv",
+      "gitBlobSha": "4c66bd0d4b6f01f6bf177ae07f9957b4648fb77f",
+      "bytes": 2241988,
+      "fields": [
+        "and_kg",
+        "geit_kg",
+        "kje_kg",
+        "gris_kg",
+        "purke_kg",
+        "raane_kg",
+        "gaas_kg",
+        "hane_kg",
+        "hest_foll_kg",
+        "hons_kg",
+        "kalkun_kg",
+        "kalv_kg",
+        "kylling_kg",
+        "lam_kg",
+        "lam_villsau_kg",
+        "sau_kg",
+        "ungsau_kg",
+        "vaer_kg",
+        "ku_kg",
+        "kvige_kg",
+        "okse_kg",
+        "ungokse_kastrat_kg",
+        "ungku_kg",
+        "ull_kg"
+      ],
+      "unit": "kg",
+      "catalog": "https://data.norge.no/nb/datasets/2c8b2cdc-1f57-3511-98c4-494c35d9b40c/leveranser-til-slakteri-i-landbruket-i-2025"
+    }
+  ],
+  "actualWorkMinutes": null,
+  "physicalSupply": null,
+  "selfSufficiency": null,
+  "localShare": null
+}

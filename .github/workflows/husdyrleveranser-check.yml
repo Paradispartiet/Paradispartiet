@@ -1,0 +1,24 @@
+name: Husdyrleveranser R12.9
+on:
+  pull_request:
+    paths:
+      - 'tools/paradis_livestock_deliveries_r129.py'
+      - 'tests/paradis_livestock_deliveries_r129_test.py'
+      - 'docs/REGJERING-HUSDYR-KILDEPLAN-R129.json'
+      - '.github/workflows/husdyrleveranser-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/paradis_livestock_deliveries_r129_test.py
+      - run: python3 tools/paradis_livestock_deliveries_r129.py --output livestock-r129
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: livestock-r129-aggregates
+          path: livestock-r129/
+          retention-days: 30
