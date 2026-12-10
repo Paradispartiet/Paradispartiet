@@ -4,6 +4,7 @@ on:
     paths:
       - 'paradis-farm-reference*.mjs'
       - 'docs/REGJERING-ASERAL-JORDBRUK-R125.json'
+      - 'docs/REGJERING-ASERAL-ARBEIDSFORDELING-R127.json'
       - 'docs/REGJERING-NASJONALE-FYSISKE-REFERANSER-R107.json'
       - 'tests/paradis-farm-reference.test.mjs'
       - 'tools/paradis_ssb_farm_r125.py'
@@ -14,6 +15,7 @@ on:
     paths:
       - 'paradis-farm-reference*.mjs'
       - 'docs/REGJERING-ASERAL-JORDBRUK-R125.json'
+      - 'docs/REGJERING-ASERAL-ARBEIDSFORDELING-R127.json'
       - 'tests/paradis-farm-reference.test.mjs'
       - 'tools/paradis_ssb_farm_r125.py'
       - 'tests/paradis_ssb_farm_r125_test.py'

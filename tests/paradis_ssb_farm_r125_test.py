@@ -13,4 +13,10 @@ class FarmImport(unittest.TestCase):
         self.assertEqual(verify_cell(e,[c])["value"],15)
         for bad in [[],[c,c],[{**c,"value":None}],[{**c,"value":16}],[{**c,"unit":{"base":"timer"}}],[{**c,"codes":{**c["codes"],"Tid":"2025"}}]]:
             with self.assertRaises(ValueError):verify_cell(e,bad)
+    def test_nynorsk_count(self):
+        e={"id":"06447:cattle","table":"06447","year":2025,"label":"Storfe i alt","sex":None,"unit":"animals","value":953}
+        c={"index":0,"codes":{"Region":"4224","Tid":"2025"},"labels":{"Husdyr":"Storfe i alt"},"unit":{"base":"antal"},"value":953,"status":None}
+        for unit in ("antal","antall"):
+            self.assertEqual(verify_cell(e,[{**c,"unit":{"base":unit}}])["value"],953)
+        with self.assertRaises(ValueError):verify_cell(e,[{**c,"unit":{"base":"dekar"}}])
 if __name__=="__main__":unittest.main()

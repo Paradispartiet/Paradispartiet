@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "scope": "historical-farm-labor-composition-not-current-task-allocation",
+  "region": "4224",
+  "year": 2020,
+  "source": {
+    "year": 2020,
+    "url": "https://www.ssb.no/statbank/table/13199",
+    "title": "Arbeidsinnsats i jord- og hagebruk, Landbruksteljing",
+    "scope": "historical-labor",
+    "updated": "2021-10-06"
+  },
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48510774693",
+  "sourceCommit": "b44a8ee86e260b01a369d9910f9b1fc058f091f3",
+  "artifact": {
+    "id": 16388781877,
+    "sha256": "22096df9290388ac1ebd8abeb317dbd53a75574feeb64179c2ba8f0a50006661"
+  },
+  "tables": {
+    "12658": "47e55140d19fedfdc7de9760ddf7b7f94dcd9a57cee00f75fa0b6597bf805014",
+    "13199": "bb224690ff6ff9eb7f7472f1f03bc3b74ba87e032d820e6889ddecfffbb8dfb8",
+    "06462": "d834503b065aed15f66c3556ae2728f5e9f5d94ef6d489741854f9b54abd7df4",
+    "06447": "ddf7668f94f081386f0e0c94589a6a966f7afb055524b8d1909a3b08105893ae"
+  },
+  "rows": [
+    {
+      "id": "13199:2:Brukarar",
+      "table": "13199",
+      "index": 1,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "ContentsCode": "Brukarar",
+        "Tid": "2020"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "ContentsCode": "Utført av brukarar og ektemakar/sambuarar",
+        "Tid": "2020"
+      },
+      "unit": {
+        "base": "1 000 timar",
+        "decimals": 0
+      },
+      "value": 11,
+      "status": null,
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13199:2:Familie",
+      "table": "13199",
+      "index": 2,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "ContentsCode": "Familie",
+        "Tid": "2020"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "ContentsCode": "Utført av familie",
+        "Tid": "2020"
+      },
+      "unit": {
+        "base": "1 000 timar",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null,
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13199:2:AnnaHjelp",
+      "table": "13199",
+      "index": 3,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "ContentsCode": "AnnaHjelp",
+        "Tid": "2020"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "ContentsCode": "Utført av anna fast og tilfeldig hjelp",
+        "Tid": "2020"
+      },
+      "unit": {
+        "base": "1 000 timar",
+        "decimals": 0
+      },
+      "value": 1,
+      "status": null,
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13199:1:Brukarar",
+      "table": "13199",
+      "index": 5,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "ContentsCode": "Brukarar",
+        "Tid": "2020"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "ContentsCode": "Utført av brukarar og ektemakar/sambuarar",
+        "Tid": "2020"
+      },
+      "unit": {
+        "base": "1 000 timar",
+        "decimals": 0
+      },
+      "value": 52,
+      "status": null,
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13199:1:Familie",
+      "table": "13199",
+      "index": 6,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "ContentsCode": "Familie",
+        "Tid": "2020"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "ContentsCode": "Utført av familie",
+        "Tid": "2020"
+      },
+      "unit": {
+        "base": "1 000 timar",
+        "decimals": 0
+      },
+      "value": 9,
+      "status": null,
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    },
+    {
+      "id": "13199:1:AnnaHjelp",
+      "table": "13199",
+      "index": 7,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "ContentsCode": "AnnaHjelp",
+        "Tid": "2020"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "ContentsCode": "Utført av anna fast og tilfeldig hjelp",
+        "Tid": "2020"
+      },
+      "unit": {
+        "base": "1 000 timar",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null,
+      "actualWorkMinutes": null,
+      "localShare": null,
+      "physicalSupply": null,
+      "selfSufficiency": null
+    }
+  ],
+  "actualWorkMinutes": null,
+  "localShare": null,
+  "physicalSupply": null,
+  "selfSufficiency": null
+}

@@ -7,3 +7,7 @@ Scenarioet tillater kun eksplisitt antatt omlegging av deler av fulldyrket eng, 
 ## API-reproduksjon
 
 Ny CI importerer alle dimensjoner for Åseral i 06462, 12658 og 06447 for 2025, samt 13199 for 2020. Eksakte kolonneetiketter, region, år, enhet og verdi må stemme med det manuelt kontrollerte registeret; avvik blokkerer CI og blir loggført. Originalmetadata, query, rådata, kontrollsummer, celler og verifikasjonsrapport beholdes i artefakt. Importen og Python-testene er forberedt, ikke kjørt ennå. Dersom publisert statistikk er revidert, skal avvik undersøkes, ikke overskrives automatisk.
+
+## Første API-kjøring
+
+48510774693 hentet 36 numeriske celler uten manglende data. 30/30 registrerte verdier avstemt direkte mot loggens originale celler etter eksakt normalisering av antal/antall; første CI hadde 20/30 fordi enhetsalias manglet. Originale koder og enheter lagret i apiCells. Seks nye historiske celler i separat R12.7-register. Ny API-reproduksjon av alle 36 kreves før merge. Ingen verdier endret. Delpostene summerer til 79 000 timer mot avrundet publisert total 78 000 timer; ingen kunstig avstemming.

@@ -547,5 +547,699 @@
   "actualWorkMinutes": null,
   "physicalSupply": null,
   "selfSufficiency": null,
-  "localShare": null
+  "localShare": null,
+  "apiProvenance": {
+    "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48510774693",
+    "sourceCommit": "b44a8ee86e260b01a369d9910f9b1fc058f091f3",
+    "artifact": {
+      "id": 16388781877,
+      "sha256": "22096df9290388ac1ebd8abeb317dbd53a75574feeb64179c2ba8f0a50006661"
+    },
+    "tables": {
+      "12658": "47e55140d19fedfdc7de9760ddf7b7f94dcd9a57cee00f75fa0b6597bf805014",
+      "13199": "bb224690ff6ff9eb7f7472f1f03bc3b74ba87e032d820e6889ddecfffbb8dfb8",
+      "06462": "d834503b065aed15f66c3556ae2728f5e9f5d94ef6d489741854f9b54abd7df4",
+      "06447": "ddf7668f94f081386f0e0c94589a6a966f7afb055524b8d1909a3b08105893ae"
+    }
+  },
+  "apiCells": [
+    {
+      "id": "06462:area-total",
+      "table": "06462",
+      "index": 0,
+      "codes": {
+        "Region": "4224",
+        "VekstarDekar": "01",
+        "ContentsCode": "JordbruksAreal",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "VekstarDekar": "Jordbruksareal i drift",
+        "ContentsCode": "Jordbruksareal",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dekar",
+        "decimals": 0
+      },
+      "value": 9749,
+      "status": null
+    },
+    {
+      "id": "06462:fully-cultivated",
+      "table": "06462",
+      "index": 1,
+      "codes": {
+        "Region": "4224",
+        "VekstarDekar": "02",
+        "ContentsCode": "JordbruksAreal",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "VekstarDekar": "Fulldyrka jord",
+        "ContentsCode": "Jordbruksareal",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dekar",
+        "decimals": 0
+      },
+      "value": 6412,
+      "status": null
+    },
+    {
+      "id": "06462:arable-garden",
+      "table": "06462",
+      "index": 2,
+      "codes": {
+        "Region": "4224",
+        "VekstarDekar": "03",
+        "ContentsCode": "JordbruksAreal",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "VekstarDekar": "Åker og hage",
+        "ContentsCode": "Jordbruksareal",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dekar",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "id": "06462:grain-oil",
+      "table": "06462",
+      "index": 3,
+      "codes": {
+        "Region": "4224",
+        "VekstarDekar": "04a",
+        "ContentsCode": "JordbruksAreal",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "VekstarDekar": "Korn og oljevekstar til mogning",
+        "ContentsCode": "Jordbruksareal",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dekar",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "id": "06462:wheat",
+      "table": "06462",
+      "index": 4,
+      "codes": {
+        "Region": "4224",
+        "VekstarDekar": "05",
+        "ContentsCode": "JordbruksAreal",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "VekstarDekar": "Kveite",
+        "ContentsCode": "Jordbruksareal",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dekar",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "id": "06462:barley",
+      "table": "06462",
+      "index": 5,
+      "codes": {
+        "Region": "4224",
+        "VekstarDekar": "07",
+        "ContentsCode": "JordbruksAreal",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "VekstarDekar": "Bygg",
+        "ContentsCode": "Jordbruksareal",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dekar",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "id": "06462:oats",
+      "table": "06462",
+      "index": 6,
+      "codes": {
+        "Region": "4224",
+        "VekstarDekar": "08",
+        "ContentsCode": "JordbruksAreal",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "VekstarDekar": "Havre",
+        "ContentsCode": "Jordbruksareal",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dekar",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "id": "06462:potato",
+      "table": "06462",
+      "index": 7,
+      "codes": {
+        "Region": "4224",
+        "VekstarDekar": "10",
+        "ContentsCode": "JordbruksAreal",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "VekstarDekar": "Potet",
+        "ContentsCode": "Jordbruksareal",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dekar",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "id": "06462:green-feed",
+      "table": "06462",
+      "index": 8,
+      "codes": {
+        "Region": "4224",
+        "VekstarDekar": "11a",
+        "ContentsCode": "JordbruksAreal",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "VekstarDekar": "Grønfôr- og silovekstar",
+        "ContentsCode": "Jordbruksareal",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dekar",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "id": "06462:vegetables",
+      "table": "06462",
+      "index": 9,
+      "codes": {
+        "Region": "4224",
+        "VekstarDekar": "12",
+        "ContentsCode": "JordbruksAreal",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "VekstarDekar": "Grønsaker på friland",
+        "ContentsCode": "Jordbruksareal",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dekar",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "id": "06462:meadow-total",
+      "table": "06462",
+      "index": 10,
+      "codes": {
+        "Region": "4224",
+        "VekstarDekar": "14",
+        "ContentsCode": "JordbruksAreal",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "VekstarDekar": "Eng til slått og beite",
+        "ContentsCode": "Jordbruksareal",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dekar",
+        "decimals": 0
+      },
+      "value": 9749,
+      "status": null
+    },
+    {
+      "id": "06462:fully-cultivated-meadow",
+      "table": "06462",
+      "index": 11,
+      "codes": {
+        "Region": "4224",
+        "VekstarDekar": "15",
+        "ContentsCode": "JordbruksAreal",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "VekstarDekar": "Fulldyrka eng",
+        "ContentsCode": "Jordbruksareal",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dekar",
+        "decimals": 0
+      },
+      "value": 6412,
+      "status": null
+    },
+    {
+      "id": "06462:other-meadow",
+      "table": "06462",
+      "index": 12,
+      "codes": {
+        "Region": "4224",
+        "VekstarDekar": "16",
+        "ContentsCode": "JordbruksAreal",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "VekstarDekar": "Anna eng og beite",
+        "ContentsCode": "Jordbruksareal",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dekar",
+        "decimals": 0
+      },
+      "value": 3337,
+      "status": null
+    },
+    {
+      "id": "12658:tenure-total",
+      "table": "12658",
+      "index": 0,
+      "codes": {
+        "Region": "4224",
+        "ContentsCode": "Jordbruksareal",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "ContentsCode": "Jordbruksareal i drift i alt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dekar",
+        "decimals": 0
+      },
+      "value": 9749,
+      "status": null
+    },
+    {
+      "id": "12658:leased-area",
+      "table": "12658",
+      "index": 1,
+      "codes": {
+        "Region": "4224",
+        "ContentsCode": "LeigdJordbrukDrift",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "ContentsCode": "Leigd jordbruksareal i drift",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "dekar",
+        "decimals": 0
+      },
+      "value": 6768,
+      "status": null
+    },
+    {
+      "id": "12658:leased-area-pct",
+      "table": "12658",
+      "index": 2,
+      "codes": {
+        "Region": "4224",
+        "ContentsCode": "LeigdJordbrukDrPros",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "ContentsCode": "Leigd jordbruksareal i drift i prosent av jordbruksareal i drift i alt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 0
+      },
+      "value": 69,
+      "status": null
+    },
+    {
+      "id": "12658:farms",
+      "table": "12658",
+      "index": 3,
+      "codes": {
+        "Region": "4224",
+        "ContentsCode": "Jordbruksbedrifter",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "ContentsCode": "Jordbruksbedrifter i alt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antal",
+        "decimals": 0
+      },
+      "value": 43,
+      "status": null
+    },
+    {
+      "id": "12658:leasing-farms",
+      "table": "12658",
+      "index": 4,
+      "codes": {
+        "Region": "4224",
+        "ContentsCode": "JordbruksbJordleige",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "ContentsCode": "Jordbruksbedrifter med jordleige",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antall",
+        "decimals": 0
+      },
+      "value": 37,
+      "status": null
+    },
+    {
+      "id": "12658:leasing-farms-pct",
+      "table": "12658",
+      "index": 5,
+      "codes": {
+        "Region": "4224",
+        "ContentsCode": "JordbruksbJordlPros",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "ContentsCode": "Jordbruksbedrifter med jordleige i prosent av jordbruksbedrifter i alt",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "prosent",
+        "decimals": 0
+      },
+      "value": 86,
+      "status": null
+    },
+    {
+      "id": "06447:cattle",
+      "table": "06447",
+      "index": 0,
+      "codes": {
+        "Region": "4224",
+        "Husdyr": "01a",
+        "ContentsCode": "Husdyr4",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Husdyr": "Storfe i alt",
+        "ContentsCode": "Husdyr",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antal",
+        "decimals": 0
+      },
+      "value": 953,
+      "status": null
+    },
+    {
+      "id": "06447:cows",
+      "table": "06447",
+      "index": 1,
+      "codes": {
+        "Region": "4224",
+        "Husdyr": "31",
+        "ContentsCode": "Husdyr4",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Husdyr": "Kyr i alt",
+        "ContentsCode": "Husdyr",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antal",
+        "decimals": 0
+      },
+      "value": 404,
+      "status": null
+    },
+    {
+      "id": "06447:dairy-cows",
+      "table": "06447",
+      "index": 2,
+      "codes": {
+        "Region": "4224",
+        "Husdyr": "02",
+        "ContentsCode": "Husdyr4",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Husdyr": "Mjølkekyr",
+        "ContentsCode": "Husdyr",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antal",
+        "decimals": 0
+      },
+      "value": 170,
+      "status": null
+    },
+    {
+      "id": "06447:suckler-cows",
+      "table": "06447",
+      "index": 3,
+      "codes": {
+        "Region": "4224",
+        "Husdyr": "03",
+        "ContentsCode": "Husdyr4",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Husdyr": "Ammekyr",
+        "ContentsCode": "Husdyr",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antal",
+        "decimals": 0
+      },
+      "value": 234,
+      "status": null
+    },
+    {
+      "id": "06447:other-cattle",
+      "table": "06447",
+      "index": 4,
+      "codes": {
+        "Region": "4224",
+        "Husdyr": "07",
+        "ContentsCode": "Husdyr4",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Husdyr": "Andre storfe",
+        "ContentsCode": "Husdyr",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antal",
+        "decimals": 0
+      },
+      "value": 549,
+      "status": null
+    },
+    {
+      "id": "06447:sheep",
+      "table": "06447",
+      "index": 5,
+      "codes": {
+        "Region": "4224",
+        "Husdyr": "04c",
+        "ContentsCode": "Husdyr4",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Husdyr": "Sauer over 1 år",
+        "ContentsCode": "Husdyr",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antal",
+        "decimals": 0
+      },
+      "value": 3057,
+      "status": null
+    },
+    {
+      "id": "06447:dairy-goats",
+      "table": "06447",
+      "index": 6,
+      "codes": {
+        "Region": "4224",
+        "Husdyr": "15",
+        "ContentsCode": "Husdyr4",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Husdyr": "Mjølkegeiter",
+        "ContentsCode": "Husdyr",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antal",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "id": "06447:breeding-pigs",
+      "table": "06447",
+      "index": 7,
+      "codes": {
+        "Region": "4224",
+        "Husdyr": "25",
+        "ContentsCode": "Husdyr4",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Husdyr": "Alssvin i alt",
+        "ContentsCode": "Husdyr",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antal",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "id": "06447:hens",
+      "table": "06447",
+      "index": 8,
+      "codes": {
+        "Region": "4224",
+        "Husdyr": "06",
+        "ContentsCode": "Husdyr4",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Husdyr": "Høner",
+        "ContentsCode": "Husdyr",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "antal",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "id": "13199:women-hours",
+      "table": "13199",
+      "index": 0,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "2",
+        "ContentsCode": "ArbInnsats",
+        "Tid": "2020"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Kvinner",
+        "ContentsCode": "Arbeidsinnsats i alt",
+        "Tid": "2020"
+      },
+      "unit": {
+        "base": "1 000 timar",
+        "decimals": 0
+      },
+      "value": 15,
+      "status": null
+    },
+    {
+      "id": "13199:men-hours",
+      "table": "13199",
+      "index": 4,
+      "codes": {
+        "Region": "4224",
+        "Kjonn": "1",
+        "ContentsCode": "ArbInnsats",
+        "Tid": "2020"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Kjonn": "Menn",
+        "ContentsCode": "Arbeidsinnsats i alt",
+        "Tid": "2020"
+      },
+      "unit": {
+        "base": "1 000 timar",
+        "decimals": 0
+      },
+      "value": 63,
+      "status": null
+    }
+  ]
 }

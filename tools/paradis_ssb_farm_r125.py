@@ -27,7 +27,7 @@ def query_for_year(meta,year):
             raise ValueError("Missing region or year "+k)
         selected[k]=choices
     return {"query":[{"code":k,"selection":{"filter":"item","values":v}} for k,v in selected.items()],"response":{"format":"json-stat2"}}
-UNITS={"daa":{"dekar","daa"},"%":{"prosent","%"},"count":{"antall","tal","bedrifter","jordbruksbedrifter"},"animals":{"antall","tal","dyr","stykk","stk."},"1000 h":{"1000timar","1000timer","1000time","1000hours"}}
+UNITS={"daa":{"dekar","daa"},"%":{"prosent","%"},"count":{"antal","antall","tal","bedrifter","jordbruksbedrifter"},"animals":{"antal","antall","tal","dyr","stykk","stk."},"1000 h":{"1000timar","1000timer","1000time","1000hours"}}
 def verify_cell(expected,cells):
     def matches(c):
         if c["codes"].get("Region")!=REGION or c["codes"].get("Tid")!=str(expected["year"]):
@@ -59,9 +59,19 @@ def main(out):
             verified.append(verify_cell(row,json.loads(path.read_text(encoding="utf-8"))))
         except (OSError,ValueError,KeyError,TypeError) as exc:
             errors.append({"id":row["id"],"error":str(exc)})
+    historic=json.loads((ROOT/"docs/REGJERING-ASERAL-ARBEIDSFORDELING-R127.json").read_text(encoding="utf-8"))
+    for cell in historic["rows"]:
+        try:
+            rows=json.loads((out/"2020"/"13199-cells.json").read_text(encoding="utf-8"))
+            expected={"id":cell["id"],"table":"13199","year":2020,"label":cell["labels"]["ContentsCode"],"sex":cell["labels"]["Kjonn"],"unit":"1000 h","value":cell["value"]}
+            result=verify_cell(expected,rows)
+            if result["codes"]!=cell["codes"]:raise ValueError("Historical code mismatch")
+            verified.append(result)
+        except (OSError,ValueError,KeyError,TypeError) as exc:
+            errors.append({"id":cell["id"],"error":str(exc)})
     (out/"verified-cells.json").write_text(json.dumps({"verified":verified,"errors":errors},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print("FARM_REPRODUCTION",len(verified),"/",len(reg["rows"]),json.dumps(errors,ensure_ascii=False),flush=True)
-    if failed or errors or len(verified)!=30:
+    print("FARM_REPRODUCTION",len(verified),"/",len(reg["rows"])+len(historic["rows"]),json.dumps(errors,ensure_ascii=False),flush=True)
+    if failed or errors or len(verified)!=36:
         raise SystemExit("Farm reference reproduction incomplete")
 if __name__=="__main__":
     p=argparse.ArgumentParser()
