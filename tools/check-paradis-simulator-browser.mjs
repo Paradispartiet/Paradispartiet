@@ -396,11 +396,13 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await page.locator('#food-context-rows [data-food-context-ref]').count(),34);
    await page.locator('#food-context > details > summary').click();
    await page.waitForFunction(()=>document.querySelectorAll('#nutrition-profile-select option').length===20);
-   assert.ok((await page.locator('#nutrition-profile-status').textContent()).includes('476 numeriske verdier'));
+   assert.ok((await page.locator('#nutrition-profile-status').textContent()).includes('716 numeriske verdier'));
    await page.locator('#nutrition-profiles > details > summary').click();
    await page.selectOption('#nutrition-profile-select','04.220');
-   assert.equal(await page.locator('#nutrition-profile-details [data-nutrition-metric]').count(),24);
+   assert.equal(await page.locator('#nutrition-profile-details [data-nutrition-metric]').count(),36);
    assert.ok((await page.locator('[data-nutrition-metric="edible-part"]').textContent()).includes('Ukjent'));
+   assert.ok((await page.locator('[data-nutrition-metric="vitamin-a"]').textContent()).includes('RAE'));
+   assert.ok((await page.locator('[data-nutrition-metric="salt"]').textContent()).includes('g'));
    await page.selectOption('#nutrition-profile-select','04.114');
    assert.ok((await page.locator('#nutrition-profile-details').textContent()).includes('Kildeavvik'));
    assert.ok((await page.locator('[data-nutrition-metric="epa"]').textContent()).includes('Kildeavvik'));

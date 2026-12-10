@@ -1,0 +1,3 @@
+# R12.2 – komplett næringsprofilvisning
+
+20 profiler, 36 felt per profil, 720 felt totalt, 716 numeriske kildeverdier, fire manglende spiselige andeler og tre flaggede verdier fra kamskjell. Fire sammenleggbare grupper, kun grunninnhold åpent ved valg. Originalenheter RAE og mg-ATE beholdes. De 240 tilleggsfeltene kontrolleres mot identisk kildeversjon, originale matvare-ID-er og enheter. Beregningsmotoren i R12.0 er uendret og beregner fortsatt 23 næringsmål; tilleggsfeltene er kun referanser. 12 isolerte kontroller av tilleggsvalideringen med faktiske registerdata bestått. Integrert Node-test og nettlesertest gjenstår. Avhenger av #204. Ingen nye kildeverdier.
