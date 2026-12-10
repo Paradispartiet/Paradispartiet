@@ -10,7 +10,7 @@ export function mountFeedBalance(farm,national){
  const intro=el('feed-balance-context');
  intro.textContent='Kildegrunnlag: '+fmt(data.fullDaa)+' daa fulldyrket eng, '+fmt(data.otherDaa)+' daa annen eng/beite. Nasjonal slåtteavlingsreferanse: '+fmt(data.cutYieldKgDMPerDaa)+' kg tørrstoff/daa (2025, R10.7). Ikke lokal avling.';
  let land=null,fields={};
- const clear=()=>{out.replaceChildren();status.textContent=land?'Ikke beregnet – alle mengder må angis.':'Beregn et gyldig omleggingsscenario først.';};
+ const clear=()=>{out.replaceChildren();document.dispatchEvent(new CustomEvent('paradis-feed-scenario',{detail:null}));status.textContent=land?'Ikke beregnet – alle mengder må angis.':'Beregn et gyldig omleggingsscenario først.';};
  const field=(container,key,label,type='number')=>{const l=make('label',label+' '),n=make('input');n.type=type;n.dataset.feedField=key;if(type==='number'){n.min='0';n.step='any';n.placeholder='Angi, også 0';}l.append(n);container.append(l);return n;};
  const checkbox=(container,key,label)=>{const l=make('label'),n=make('input');n.type='checkbox';n.dataset.feedField=key;l.append(n,document.createTextNode(' '+label));container.append(l);return n;};
  const group=(container,key,title,open=false)=>{const d=make('details');d.dataset.feedGroup=key;d.open=open;d.append(make('summary',title));container.append(d);return d;};
@@ -50,6 +50,7 @@ export function mountFeedBalance(farm,national){
   for(const row of r.balances){const d=group(out,row.id,feedNames[row.id],true),dl=make('dl');for(const [k,label] of Object.entries({harvested:'Høstet etter tap',pasture:'Beiteopptak',demand:'Antatt opptak',available:'Tilførsel uten beite',required:'Uttak uten beite',difference:'Avvik'})){dl.append(make('dt',label));const dd=make('dd',fmt(row[k])+' kg tørrstoff');dd.dataset.feedResult=row.id+'-'+k;dl.append(dd);}d.append(dl);}
   out.append(make('p','Massebalanse sier ikke om fôret dekker energi, protein, mineraler eller dyrevelferd. Faktisk forsyning, arbeidstid, produksjon og selvforsyning er ikke beregnet.'));
   if(r.status==='balanced-feed-scenario')void mountFeedComposition(out,r);
+  if(r.status==='balanced-feed-scenario')document.dispatchEvent(new CustomEvent('paradis-feed-scenario',{detail:r}));
  });
  reset();return {show,reset};
 }
