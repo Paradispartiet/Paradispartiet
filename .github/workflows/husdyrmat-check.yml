@@ -1,0 +1,23 @@
+name: Husdyrmat R13.1
+on:
+  pull_request:
+    paths:
+      - 'paradis-livestock-food*.mjs'
+      - 'docs/REGJERING-ASERAL-HUSDYRLEVERANSER-R129.json'
+      - 'docs/REGJERING-HUSDYR-KILDEPLAN-R129.json'
+      - 'tests/paradis-livestock-food.test.mjs'
+      - '.github/workflows/husdyrmat-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-livestock-food*.mjs'
+      - 'tests/paradis-livestock-food.test.mjs'
+      - '.github/workflows/husdyrmat-check.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-livestock-food.test.mjs

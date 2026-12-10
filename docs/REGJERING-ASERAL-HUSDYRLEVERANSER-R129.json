@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "status": "source-aggregate-checked",
+  "scope": "municipal-deliveries-not-edible-supply",
+  "region": "4224",
+  "year": 2025,
+  "sourceCommit": "7860085fdbf7ea133ea72a17c70a333577809b5a",
+  "importCommit": "b540c0d350805f30013798c0e622df23103c01d9",
+  "sourceRun": "https://github.com/Paradispartiet/Paradispartiet/actions/runs/48546093750",
+  "artifact": {
+    "id": 16408415985,
+    "sha256": "28c0f5356520fff6272d54db65816ebca53ad251c539c49e2fadc2a43f3616f2"
+  },
+  "datasets": [
+    {
+      "id": "melk",
+      "url": "https://raw.githubusercontent.com/LandbruksdirektoratetGIT/opendata/7860085fdbf7ea133ea72a17c70a333577809b5a/datasets/leveransedata-melk/2025/dataset.csv",
+      "gitBlobSha": "6cba5d62da20322d8c22791d004280a7e920e8bb",
+      "sha256": "3c22e6be37f9291006e75a30a5fda88601df420b77de1bb2c77d1186800f4f88",
+      "bytes": 267693,
+      "unit": "liter",
+      "encoding": "cp1252",
+      "delimiter": ";",
+      "allRows": 6478,
+      "localRows": 9,
+      "unassignedRegionRows": 0,
+      "fields": [
+        {
+          "field": "kumelk_liter",
+          "reportedSum": "860496",
+          "numeric": 9,
+          "blank": 0,
+          "zero": 0,
+          "completeReportedSum": "860496"
+        },
+        {
+          "field": "geitemelk_liter",
+          "reportedSum": null,
+          "numeric": 0,
+          "blank": 9,
+          "zero": 0,
+          "completeReportedSum": null
+        }
+      ]
+    },
+    {
+      "id": "slakt",
+      "url": "https://raw.githubusercontent.com/LandbruksdirektoratetGIT/opendata/7860085fdbf7ea133ea72a17c70a333577809b5a/datasets/leveransedata-slakt/2025/dataset.csv",
+      "gitBlobSha": "4c66bd0d4b6f01f6bf177ae07f9957b4648fb77f",
+      "sha256": "ddaed9a8fca9dc3dffa1730318c9321146702790ef87cdaf5e91b84552b34ea6",
+      "bytes": 2241988,
+      "unit": "kg",
+      "encoding": "utf-8-sig",
+      "delimiter": ";",
+      "allRows": 23029,
+      "localRows": 42,
+      "unassignedRegionRows": 0,
+      "fields": [
+        {
+          "field": "and_kg",
+          "reportedSum": "0",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 42,
+          "completeReportedSum": "0"
+        },
+        {
+          "field": "geit_kg",
+          "reportedSum": "26.9",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 41,
+          "completeReportedSum": "26.9"
+        },
+        {
+          "field": "kje_kg",
+          "reportedSum": "88.7",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 41,
+          "completeReportedSum": "88.7"
+        },
+        {
+          "field": "gris_kg",
+          "reportedSum": "14561.1",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 38,
+          "completeReportedSum": "14561.1"
+        },
+        {
+          "field": "purke_kg",
+          "reportedSum": "68.9",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 41,
+          "completeReportedSum": "68.9"
+        },
+        {
+          "field": "raane_kg",
+          "reportedSum": "0",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 42,
+          "completeReportedSum": "0"
+        },
+        {
+          "field": "gaas_kg",
+          "reportedSum": "0",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 42,
+          "completeReportedSum": "0"
+        },
+        {
+          "field": "hane_kg",
+          "reportedSum": "0",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 42,
+          "completeReportedSum": "0"
+        },
+        {
+          "field": "hest_foll_kg",
+          "reportedSum": "0",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 42,
+          "completeReportedSum": "0"
+        },
+        {
+          "field": "hons_kg",
+          "reportedSum": "0",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 42,
+          "completeReportedSum": "0"
+        },
+        {
+          "field": "kalkun_kg",
+          "reportedSum": "0",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 42,
+          "completeReportedSum": "0"
+        },
+        {
+          "field": "kalv_kg",
+          "reportedSum": "4872.8",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 39,
+          "completeReportedSum": "4872.8"
+        },
+        {
+          "field": "kylling_kg",
+          "reportedSum": "0",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 42,
+          "completeReportedSum": "0"
+        },
+        {
+          "field": "lam_kg",
+          "reportedSum": "65550.5",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 17,
+          "completeReportedSum": "65550.5"
+        },
+        {
+          "field": "lam_villsau_kg",
+          "reportedSum": "0",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 42,
+          "completeReportedSum": "0"
+        },
+        {
+          "field": "sau_kg",
+          "reportedSum": "10216.9",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 18,
+          "completeReportedSum": "10216.9"
+        },
+        {
+          "field": "ungsau_kg",
+          "reportedSum": "2959.0",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 21,
+          "completeReportedSum": "2959.0"
+        },
+        {
+          "field": "vaer_kg",
+          "reportedSum": "642.9",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 32,
+          "completeReportedSum": "642.9"
+        },
+        {
+          "field": "ku_kg",
+          "reportedSum": "15868.6",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 28,
+          "completeReportedSum": "15868.6"
+        },
+        {
+          "field": "kvige_kg",
+          "reportedSum": "10983.0",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 37,
+          "completeReportedSum": "10983.0"
+        },
+        {
+          "field": "okse_kg",
+          "reportedSum": "4554.8",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 36,
+          "completeReportedSum": "4554.8"
+        },
+        {
+          "field": "ungokse_kastrat_kg",
+          "reportedSum": "25365.1",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 35,
+          "completeReportedSum": "25365.1"
+        },
+        {
+          "field": "ungku_kg",
+          "reportedSum": "5352.5",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 31,
+          "completeReportedSum": "5352.5"
+        },
+        {
+          "field": "ull_kg",
+          "reportedSum": "12050.7",
+          "numeric": 42,
+          "blank": 0,
+          "zero": 16,
+          "completeReportedSum": "12050.7"
+        }
+      ]
+    }
+  ],
+  "actualWorkMinutes": null,
+  "physicalSupply": null,
+  "selfSufficiency": null,
+  "localShare": null
+}
