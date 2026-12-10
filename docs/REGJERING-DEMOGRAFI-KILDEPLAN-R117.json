@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "scope": "population-age-sex-reference-not-energy-need",
+  "region": "4224",
+  "regionName": "Åseral",
+  "year": "2025",
+  "referenceDate": "2025-01-01",
+  "table": "07459",
+  "url": "https://www.ssb.no/statbank/table/07459/",
+  "api": "https://data.ssb.no/api/v0/no/table/07459/",
+  "actualWorkMinutes": null,
+  "localShare": null,
+  "physicalSupply": null,
+  "selfSufficiency": null,
+  "population": null,
+  "totalTable": "06913",
+  "totalUrl": "https://www.ssb.no/statbank/table/06913/",
+  "totalMeasure": "Befolkning 1. januar"
+}

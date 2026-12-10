@@ -1,0 +1,21 @@
+name: Rapportert kostinntak R11.5
+on:
+  pull_request:
+    paths:
+      - 'docs/REGJERING-KOSTINNTAK-R115.json'
+      - 'tests/paradis-dietary-intake-r115.test.mjs'
+      - '.github/workflows/kostinntak-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'docs/REGJERING-KOSTINNTAK-R115.json'
+      - 'tests/paradis-dietary-intake-r115.test.mjs'
+      - '.github/workflows/kostinntak-check.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-dietary-intake-r115.test.mjs

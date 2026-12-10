@@ -1,0 +1,3 @@
+# R12.1 – utvidet næringsgrunnlag
+
+240 numeriske kildeverdier fra samme originalarkiv som R11.2/R11.8, 20 matvare-ID-er × 12 nye næringsmål. Originale kilde-ID-er (28), enheter, tre råfilkontrollsummer og uttrekkskontrollsum 6d5c29ec bevart. Python-uttrekket er kjørt direkte på arkivet 16295323718 med validering av kilde-ID og enhet. Ingen overlappende felt-ID-er med tidligere registre. RAE og mg-ATE er beholdt i kildens originalenhet. Salt og natrium er ikke additive, sukker er del av karbohydrat, fettklasser og omega-fraksjoner overlapper. Verdiene er kildeestimater, ikke nødvendigvis direkte målinger. Ingen automatisk næringsberegning. Ny arkivreproduksjon i CI er klargjort, ikke kjørt. Avhenger av #203; ingen ny PR mens køen er blokkert.

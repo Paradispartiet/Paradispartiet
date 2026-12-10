@@ -12,7 +12,7 @@ class MicroTest(unittest.TestCase):
         self.nutrients=[{"nutrientId":nid,"unit":u} for nid,u in list(BASE_METRICS.values())+list(METRICS.values())]
         self.foods=[{"foodId":str(i),"foodName":"Test "+str(i),"calories":{"quantity":123,"unit":"kcal","sourceId":"s"},"ediblePart":{"percent":95,"sourceId":"s"},"constituents":[{"nutrientId":nid,"quantity":1,"unit":u,"sourceId":"s"} for nid,u in list(BASE_METRICS.values())+list(METRICS.values())]} for i in range(20)]
         old=extract({"foods":[{"name":f["foodName"],"group":"grain"} for f in self.foods]},self.foods,self.nutrients,self.sources)
-        self.baseline={"status":"source-cell-checked-food-composition",**old}
+        self.baseline=copy.deepcopy({"status":"source-cell-checked-food-composition",**old})
     def run_extension(self):
         return extend(self.baseline,self.foods,self.nutrients,self.sources)
     def rec(self,nid):
@@ -36,6 +36,7 @@ class MicroTest(unittest.TestCase):
         with self.assertRaises(ValueError):self.run_extension()
     def test_source_change(self):
         self.sources[0]["description"]="Other source"
+        self.assertEqual(self.baseline["sourceRecords"]["s"]["description"],"Synthetic fixture only")
         with self.assertRaises(ValueError):self.run_extension()
     def test_wrong_unit(self):
         self.rec("I")["unit"]="mg"
