@@ -1,0 +1,27 @@
+name: Avling til mat R12.6
+on:
+  pull_request:
+    paths:
+      - 'paradis-harvest-flow*.mjs'
+      - 'paradis-farm-reference*.mjs'
+      - 'paradis-food-stream.mjs'
+      - 'paradis-nutrition-balance.mjs'
+      - 'tests/paradis-harvest-flow.test.mjs'
+      - '.github/workflows/avling-matstrom-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-harvest-flow*.mjs'
+      - 'tests/paradis-harvest-flow.test.mjs'
+      - '.github/workflows/avling-matstrom-check.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-food-stream.test.mjs
+      - run: node tests/paradis-farm-reference.test.mjs
+      - run: node tests/paradis-library-nutrients.test.mjs
+      - run: node tests/paradis-harvest-flow.test.mjs
