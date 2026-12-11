@@ -3,7 +3,7 @@ import {shared} from './paradis-shared-browser.mjs';
 const el=id=>document.getElementById(id),make=(t,s)=>{const e=document.createElement(t);if(s!==undefined)e.textContent=s;return e;};
 const host=el('society-resource-fields'),status=el('society-resource-status'),result=el('society-resource-result');
 let agriculture=null,linkedPopulation=null;
-function clear(){result.replaceChildren();status.textContent='Ikke beregnet.';}
+function clear(){result.replaceChildren();status.textContent='Ikke beregnet.';document.dispatchEvent(new CustomEvent('paradis-society-scenario',{detail:null}));}
 const field=(p,k,label,kind='number')=>{const l=make('label',label+' '),i=make('input');i.type=kind;i.dataset.societyField=k;if(kind==='number'){i.min='0';i.step='any';i.placeholder='Ukjent';i.inputMode='decimal';}i.style.maxWidth='100%';l.append(i);p.append(l);return i;};
 const read=i=>i.type==='checkbox'?i.checked:i.type==='number'?(i.validity.badInput?NaN:i.value.trim()===''?null:Number(i.value)):i.value.trim();
 const readAll=o=>Object.fromEntries(Object.entries(o).map(([k,i])=>[k,read(i)]));
@@ -33,6 +33,7 @@ el('society-resource-calculate').addEventListener('click',()=>{
  const r=reconcileSocietyResources(shared.input,agriculture,p);
  if(r.status==='incomplete'){status.textContent=r.issues.join(' · ');return;}
  status.textContent=({'resource-gap-scenario':'Beregnet avvik i scenario','partial-society-scenario':'Delvis avstemt scenario','annual-society-scenario':'Årsregnskap uten påvist underskudd i de angitte strømmer'})[r.status];
+ document.dispatchEvent(new CustomEvent('paradis-society-scenario',{detail:r}));
  const dl=make('dl');const row=(k,label,v,u)=>{dl.append(make('dt',label));const d=make('dd',fmt(v)+(v===null?'':' '+u));d.dataset.societyResult=k;dl.append(d);};
  row('labor','Teoretisk og annen tilgjengelig arbeidstid',r.labor.available.value,'timer');row('labor-required','Samlet arbeidsbehov',r.labor.required.value,'timer');row('labor-known','Kjent delsum arbeidsbehov',r.labor.required.knownSubtotal,'timer');row('labor-margin','Arbeidsmargin',r.labor.marginHours,'timer');
  row('power-required','Samlet strømbehov',r.electricity.required.value,'kWh');row('power-known','Kjent delsum strømbehov',r.electricity.required.knownSubtotal,'kWh');row('power-margin','Strømmargin',r.electricity.marginKWh,'kWh');row('food-required','Matbehov',r.food.requiredKcal,'kcal');row('food-margin','Matmargin',r.food.marginKcal,'kcal');
