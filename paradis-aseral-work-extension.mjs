@@ -1,0 +1,30 @@
+import {buildAseralWorkTrial,trialRegisters} from './paradis-aseral-work-trial.mjs';
+import {calculateRangeWork} from './paradis-work-range.mjs';
+export const extendedRegisters=Object.freeze({...trialRegisters,buildings:'REGJERING-ASERAL-EMPIRISKE-REFERANSER-R102.json',opening:'REGJERING-ASERAL-DRIFTSREFERANSER-R560.json'});
+const req=(v,m)=>{if(!v)throw Error(m)};
+const fixed=x=>[x,x,x],sum=a=>a.reduce((s,x)=>s+x,0);
+const num=x=>typeof x==='number'&&Number.isFinite(x)&&x>=0;
+const cell=(reg,id,unit)=>{req(reg.region==='4224'&&reg.year==='2025','Feil kildegrense');const a=reg.rows.filter(x=>x.id===id);req(a.length===1&&a[0].unit.base===unit&&num(a[0].value)&&a[0].codes.Tid==='2025'&&(a[0].codes.Region??a[0].codes.KOKkommuneregion0000)==='4224','Mangler '+id);return a[0].value;};
+export function extendAseralTrial(d){
+ const previous=buildAseralWorkTrial(d),o=d.opening;
+ req(o.status==='published-service-schedules-not-actual-hours'&&o.actualWorkMinutes===null&&o.kindergarten.daysPerWeek===5&&o.kindergarten.hoursPerDay===9.75&&o.kindergarten.closedSummerWeeks===2&&o.kindergarten.planningDays===5&&JSON.stringify(o.library.days)===JSON.stringify([5,7,7,5]),'Kontroller endret åpningstid');
+ const practical=sum(['11643:1','11643:2','11643:3'].map(id=>cell(d.care,id,'timer')));
+ const kindergarten=cell(d.school,'kindergarten.basicStaff','årsverk'),schoolArea=cell(d.buildings,'11906:3','m2');
+ const meal=d.imported.rows.filter(x=>x.table==='11644'&&x.codes.Alder==='Ialt'&&x.codes.TenesteType==='05');
+ req(meal.length===1&&meal[0].codes.Tid==='2025'&&meal[0].codes.Region==='4224'&&num(meal[0].value),'Matombringing');
+ const mealDays=meal[0].value,libraryWeekly=sum(o.library.days),kindergartenWeekly=o.kindergarten.daysPerWeek*o.kindergarten.hoursPerDay;
+ const fire=[12,13,15].map(i=>cell(d.gp,'12058:'+i,'årsverk'));req(Math.abs(fire[0]-fire[1]-fire[2])<1e-6,'Brannårsverk');
+ const common={extra:fixed(0),location:'local',purpose:'base',factor:null};
+ const additions=[
+ {...common,id:'practical-assistance',overlap:'practical-assistance',taskId:'HEL-06',label:'Praktisk bistand, opplæring og BPA',method:'share',unit:'tildelte brukertimer',quantity:fixed(practical),factor:[60,80,100],source:'SSB 11643:1–3; '+o.careSource,scope:'Separate tjenestekategorier, ikke helsepleie. Anta én ansatt per bruker, full utførelse og direkte andel 100/80/60 %. Ikke empiriske andeler. Restarbeid ukjent.'},
+ {...common,id:'kindergarten-basic',overlap:'kindergarten-basic',taskId:'UTD-03',label:'Rapporterte grunnbemanningsårsverk',method:'direct',unit:'illustrative persontimer',quantity:[1500,1700,1900].map(x=>kindergarten*x),source:'SSB/GSI R092 kindergarten.basicStaff; '+o.kindergarten.source,scope:'10 årsverk × antatt 1500/1700/1900 timer, ikke utført tid. Grunnbemanning alene, ikke SFO, renhold eller samlet barnehagearbeid.'},
+ {...common,id:'school-cleaning',overlap:'school-cleaning',taskId:'BOL-03',label:'Renhold av skolelokaler',method:'direct',unit:'illustrative persontimer',quantity:[schoolArea*.6*180/300,schoolArea*.75*190/270,schoolArea*.9*200/240],source:'SSB 11906:3; '+d.milk.cleaning.source,scope:'3610 m² brutto, hypotetisk nettoandel 60/75/90 %, helareal-ekvivalenter 180/190/200 og 300/270/240 m²/t. 270 interpolert. Ikke lokal renholdsplan. Skill fra lærerarbeid og barnehage.'},
+ {...common,id:'library-open',overlap:'library-open',taskId:'UTD-05',label:'Bemannet bibliotekåpning',method:'coverage',unit:'funksjonstimer',quantity:[46,48,50].map(w=>w*libraryWeekly),factor:fixed(1),source:o.library.source,scope:'2026 normaluke som 2025-proxy, 46/48/50 uker og én ansatt antatt. Ikke faktisk eller tilstrekkelig bemanning.'},
+ {...common,id:'meal-preparation',overlap:'meal-preparation',taskId:'MAT-03',label:'Kjøkkenarbeid for matombringing',method:'volume',unit:'tjenestedøgn',quantity:fixed(mealDays),factor:[10,20,30],source:'SSB 11644, TenesteType 05; hypotetiske minutter per tjenestedøgn',scope:'Ikke måltider. Antatt 10/20/30 persontidsminutter per tjenestedøgn, ikke kildebelagt tidsfaktor. Transport utelatt; ingen dobbeltføring med hjemmetjenesten forutsettes.'}
+ ];
+ const components=[...previous.trial.details,...additions];
+ const p={basis:'scenario',period:'2025',region:'4224',population:915,participantsPct:62,hoursPerWeek:12.5,weeks:52,boundary:previous.trial.trials[0].boundary,serviceSpec:'Åtte avgrensede komponenter; betinget lokal utførelse, sammenlignbart skoleår og eksplisitte nye antakelser.',disjointTime:true,sameService:true,completeBoundary:true,tasks:d.master.tasks.map(t=>{const c=components.filter(x=>x.taskId===t.id);return {taskId:t.id,mode:c.length?'partial':'unknown',components:c};})};
+ const trial=calculateRangeWork(d.master,p);req(trial.status==='partial-range-scenario'&&trial.completeTasks===0&&trial.total.every(v=>v===null),'Utvidet delprøve');
+ const taskRows=previous.taskRows.map(t=>{const c=trial.details.filter(x=>x.taskId===t.id);return {...t,componentHours:c.length?c[0].hours:null,status:c.length?'partial-calculated-component':'unresolved'};});
+ return {status:'extended-partial-work-trial',previousKnown:previous.knownLocalScenarioHours,known:trial.known,trial,additions:trial.details.filter(x=>additions.some(a=>a.id===x.id)),taskRows,calculatedTasks:taskRows.filter(x=>x.componentHours!==null).length,completeTasks:0,measuredTasks:0,opening:{kindergartenWeekly,libraryWeekly,kindergartenIllustrativeOpenHours:kindergartenWeekly*50-o.kindergarten.planningDays*o.kindergarten.hoursPerDay,kindergartenActualOpenHours:null},fire:{ftePer1000:fire[0],prevention:fire[1],readiness:fire[2],referenceFteUsing915:fire[0]*.915,illustrativeHours:[1500,1700,1900].map(h=>h*fire[0]*.915),includedInLocalTotal:false,actualLocalHours:null,note:'Befolkningsskalering av dekningsgrad; interkommunalt samarbeid og faktisk arbeidssted ikke avstemt. 915 er illustrativ referanse, ikke nødvendigvis SSBs nevner.'},actualWorkMinutes:null,fullRequiredHours:null,overallFeasibility:null};
+}

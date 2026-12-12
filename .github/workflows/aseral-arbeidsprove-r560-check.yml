@@ -1,0 +1,22 @@
+name: Åseral arbeidsprøve R56
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-work-extension*.mjs'
+      - 'paradis-aseral-work-trial.mjs'
+      - 'tests/paradis-aseral-work-extension.test.mjs'
+      - 'docs/REGJERING-ASERAL-DRIFTSREFERANSER-R560.json'
+      - '.github/workflows/aseral-arbeidsprove-r560-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-aseral-work-extension*.mjs'
+      - 'tests/paradis-aseral-work-extension.test.mjs'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-work-trial.test.mjs && node tests/paradis-aseral-work-extension.test.mjs
