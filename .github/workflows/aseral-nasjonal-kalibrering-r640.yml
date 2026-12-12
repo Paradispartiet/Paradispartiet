@@ -1,0 +1,22 @@
+name: Åseral nasjonal kalibrering R64
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-national-calibration*.mjs'
+      - 'tests/paradis-aseral-national-calibration.test.mjs'
+      - 'docs/REGJERING-NASJONALE-TIMEVERK-R640.json'
+      - '.github/workflows/aseral-nasjonal-kalibrering-r640.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-aseral-national-calibration*.mjs'
+      - 'tests/paradis-aseral-national-calibration.test.mjs'
+      - 'docs/REGJERING-NASJONALE-TIMEVERK-R640.json'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-calibration.test.mjs && node tests/paradis-aseral-national-calibration.test.mjs

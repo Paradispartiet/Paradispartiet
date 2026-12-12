@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "status": "manually-transcribed-published-table-not-api-validated",
+  "year": 2025,
+  "region": "NO",
+  "updated": "2026-11-26",
+  "checked": "2026-12-12",
+  "source": "https://www.ssb.no/statbank/table/09174?trk=public_post_comment-text",
+  "table": "09174",
+  "fteMeasure": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+  "hoursMeasure": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+  "rows": [
+    {
+      "id": "all",
+      "label": "Totalt for næringer",
+      "fteThousands": 2632.5,
+      "hoursMillions": 4176,
+      "kind": "aggregate"
+    },
+    {
+      "id": "farm",
+      "label": "Jordbruk og skogbruk",
+      "fteThousands": 40.1,
+      "hoursMillions": 80.1,
+      "kind": "industry"
+    },
+    {
+      "id": "fish",
+      "label": "Fiske, fangst og akvakultur",
+      "fteThousands": 21.1,
+      "hoursMillions": 38.8,
+      "kind": "industry"
+    },
+    {
+      "id": "industry",
+      "label": "Industri",
+      "fteThousands": 220.2,
+      "hoursMillions": 360.9,
+      "kind": "industry"
+    },
+    {
+      "id": "food",
+      "label": "Nærings-, drikkevare- og tobakksindustri",
+      "fteThousands": 49,
+      "hoursMillions": 80.5,
+      "kind": "subindustry"
+    },
+    {
+      "id": "repair",
+      "label": "Reparasjon og installasjon av maskiner og utstyr",
+      "fteThousands": 21.8,
+      "hoursMillions": 36.5,
+      "kind": "subindustry"
+    },
+    {
+      "id": "power",
+      "label": "Elektrisitets-, gass- og varmtvannsforsyning",
+      "fteThousands": 18.8,
+      "hoursMillions": 30.7,
+      "kind": "industry"
+    },
+    {
+      "id": "water",
+      "label": "Vannforsyning, avløp og renovasjon",
+      "fteThousands": 19.6,
+      "hoursMillions": 32.3,
+      "kind": "industry"
+    },
+    {
+      "id": "construction",
+      "label": "Bygge- og anleggsvirksomhet",
+      "fteThousands": 236.1,
+      "hoursMillions": 380.7,
+      "kind": "industry"
+    },
+    {
+      "id": "retail",
+      "label": "Varehandel og reparasjon av motorvogner",
+      "fteThousands": 278.5,
+      "hoursMillions": 446.8,
+      "kind": "industry"
+    },
+    {
+      "id": "transport",
+      "label": "Transport utenom utenriks sjøfart",
+      "fteThousands": 115.3,
+      "hoursMillions": 185.4,
+      "kind": "industry"
+    },
+    {
+      "id": "post",
+      "label": "Post og distribusjonsvirksomhet",
+      "fteThousands": 13.1,
+      "hoursMillions": 20.9,
+      "kind": "industry"
+    },
+    {
+      "id": "hospitality",
+      "label": "Overnattings- og serveringsvirksomhet",
+      "fteThousands": 83.1,
+      "hoursMillions": 132,
+      "kind": "industry"
+    },
+    {
+      "id": "ict",
+      "label": "Informasjon og kommunikasjon",
+      "fteThousands": 111.9,
+      "hoursMillions": 186.1,
+      "kind": "industry"
+    },
+    {
+      "id": "administration",
+      "label": "Offentlig administrasjon og forsvar",
+      "fteThousands": 210.1,
+      "hoursMillions": 330,
+      "kind": "industry"
+    },
+    {
+      "id": "education",
+      "label": "Undervisning",
+      "fteThousands": 214.8,
+      "hoursMillions": 319.6,
+      "kind": "industry"
+    },
+    {
+      "id": "health",
+      "label": "Helse- og omsorgstjenester",
+      "fteThousands": 540.2,
+      "hoursMillions": 803.5,
+      "kind": "industry"
+    },
+    {
+      "id": "culture",
+      "label": "Kultur, underholdning og annen tjenesteyting",
+      "fteThousands": 96.2,
+      "hoursMillions": 156.2,
+      "kind": "industry"
+    },
+    {
+      "id": "government",
+      "label": "Offentlig forvaltning",
+      "fteThousands": 820.4,
+      "hoursMillions": 1228.2,
+      "kind": "institutional"
+    },
+    {
+      "id": "municipal",
+      "label": "Kommuneforvaltning",
+      "fteThousands": 500.2,
+      "hoursMillions": 728.1,
+      "kind": "institutional"
+    },
+    {
+      "id": "defence",
+      "label": "Forsvar",
+      "fteThousands": 34.3,
+      "hoursMillions": 55.7,
+      "kind": "institutional"
+    }
+  ],
+  "actualLocalWorkMinutes": null
+}
