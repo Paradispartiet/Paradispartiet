@@ -1,0 +1,7 @@
+# R20–R21 – industri, vann og avløp
+
+R20: maskinpark og årskapasitet, produksjonsserier, materialinnsats/produktmasse/avfall/tap per serie, godkjente og kasserte enheter, ferdigvarelager og leveransebehov. Kasserte enheter har ikke automatisk masse: før materialene i avfall eller tap. Enhetstall på tvers av produkter er administrative summer, ikke likeverdig funksjon. R18 sammenlignes på eksakt ID og spesifikasjon; R17s industrisektor sammenlignes på arbeid og strøm. Ikke bokfør ressursene på nytt. Eksisterende 19 nasjonale I01–I19 referanser i REGJERING-INDUSTRI-MATERIALREGNSKAP.md beholdes; ingen nye kildetall eller lokal skalering.
+
+R21: sju volumkontroller fra råvann via behandling, lager, nett, sluttbruk, retur, avløpsnett og rensing. Uttak, import, tap, eksport, infiltrasjon og overløp skilles. Nominell døgnkapasitet ganger driftsdager er bare en årsgrense. R20 vannbehov sammenlignes som delmengde av industriens vannbruk. R17 teknisk drift sammenlignes som delmengde av øvrige tjenester. Ingen vannkvalitet, tillatelsesvurdering, utslippsmengde av forurensning, faktisk kapasitet eller sesongdekning beregnes. Overløp vises selv ved avstemt volumbalanse. Vannvolum er ikke tørrstoffmasse. Annen teknisk infrastruktur (vei, nett, tele, reservekapasitet) krever egne delmotorer.
+
+42 isolerte motorregresjoner kjørt før commit. Norske skjemaer, dynamiske rader og tilkobling til R17/R18/R20. Nettleserkontroller lagt til, full CI og produksjon gjenstår.

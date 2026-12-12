@@ -4,7 +4,7 @@ const el=id=>document.getElementById(id),make=(t,s)=>{const e=document.createEle
 const host=el('material-fields'),status=el('material-status'),result=el('material-result');
 let society=null,serial=0;
 const entries=[];
-const clear=()=>{result.replaceChildren();status.textContent='Ikke beregnet.';};
+const clear=()=>{result.replaceChildren();status.textContent='Ikke beregnet.';document.dispatchEvent(new CustomEvent('paradis-material-scenario',{detail:null}));};
 const section=(p,title,open=false)=>{const d=make('details');d.open=open;d.append(make('summary',title));p.append(d);return d;};
 function field(p,k,label,kind='number'){const l=make('label',label+' '),i=make('input');i.type=kind;i.dataset.materialField=k;if(kind==='number'){i.min='0';i.step='any';i.placeholder='Ukjent';i.inputMode='decimal';}i.style.maxWidth='100%';i.style.boxSizing='border-box';l.append(i);p.append(l);return i;}
 const read=i=>i.type==='checkbox'?i.checked:i.type==='number'?(i.validity.badInput?NaN:i.value.trim()===''?null:Number(i.value)):i.value.trim();
@@ -34,6 +34,7 @@ el('material-calculate').addEventListener('click',()=>{
  const r=reconcileMaterials(p,society);
  if(r.status==='incomplete'){status.textContent=r.issues.join(' · ');return;}
  status.textContent=({'material-gap-scenario':'Masseavvik eller udekket materialbehov','partial-material-scenario':'Delvis materialscenario – ukjente strømmer','reconciled-material-scenario':'Avstemt materialscenario – ikke målt kapasitet'})[r.status];
+ document.dispatchEvent(new CustomEvent('paradis-material-scenario',{detail:r}));
  const dl=make('dl');function row(p,k,label,v,unit='kg'){p.append(make('dt',label));const d=make('dd',fmt(v)+(v===null?'':' '+unit));d.dataset.materialResult=k;p.append(d);}
  const names={installed:'Installert materialmasse',recovered:'Gjenvunnet brukbar råvare',directReuse:'Direkte ombruk',repair:'Installert ved reparasjon',manufacturingInput:'Råvare til produksjon',netStockAddition:'Netto endring i materiallager i bruk'};
  for(const [k,t] of Object.entries(r.totals)){row(dl,k,names[k],t.value);if(t.value===null)row(dl,k+'-known','Kjent delsum',t.knownSubtotal);}
