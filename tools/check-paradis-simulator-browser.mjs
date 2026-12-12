@@ -642,6 +642,11 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.waitForFunction(()=>document.querySelector('#time-benchmark-status').textContent.startsWith('449 numeriske')||document.querySelector('#time-benchmark-status').textContent.startsWith('Kildekontroll feilet'));
    assert.ok((await page.locator('#time-benchmark-status').textContent()).startsWith('449 numeriske'));
    assert.equal(await page.locator('#time-benchmark-result > details').count(),5);
+   await page.waitForFunction(()=>document.querySelector('#work-benchmark-status').textContent.startsWith('Fire eksterne')||document.querySelector('#work-benchmark-status').textContent.startsWith('Kildekontroll feilet'));
+   assert.ok((await page.locator('#work-benchmark-status').textContent()).startsWith('Fire eksterne'));
+   await page.locator('#work-benchmark-calculate').click();
+   assert.ok((await page.locator('#work-benchmark-result').textContent()).includes('Bekreft'));
+   assert.equal(await page.locator('#work-benchmark-fields > details').count(),6);
    await page.locator('#candidate-compare').click();
    assert.ok((await page.locator('#candidate-result').textContent()).includes('2–50'));
    await page.locator('#society-resource-calculate').click();

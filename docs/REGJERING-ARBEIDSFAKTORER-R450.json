@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "status": "external-benchmarks-not-local-observations",
+  "milk": {
+    "year": 2024,
+    "region": "Agder Rogaland Andre",
+    "sample": 25,
+    "annualHours": 3789,
+    "annualCows": 31.8,
+    "soldLitres": 222963,
+    "source": "https://driftsgranskingane.nibio.no/drgr/hovudtabellar/?aar=2024&lang=BM&tabell_id=30&vis=htab",
+    "locator": "17a del 3, siste kolonne",
+    "scope": "Hele foretaket med melk og melk/storfeslakt, ikke isolert melking."
+  },
+  "sheep": {
+    "year": 2024,
+    "region": "Norge",
+    "sample": 126,
+    "annualHours": 2285,
+    "winterFedSheep": 149,
+    "source": "https://driftsgranskingane.nibio.no/drgr/hovudtabellar/?aar=2024&lang=BM&tabell_id=52&vis=htab",
+    "locator": "17f del 3, Alle",
+    "scope": "Hele saueforetaket, ikke isolert dyrestell."
+  },
+  "cleaning": {
+    "low": 240,
+    "high": 300,
+    "source": "https://hjelpesenter.laft.io/no_NO/kalkulasjon/kalkulasjon",
+    "locator": "Ytelse",
+    "scope": "Leverandørens kalkulasjonsreferanse for skoler/barnehager, ikke uavhengig studie eller norm."
+  },
+  "bus": {
+    "year": 2025,
+    "kmPerVehicleHour": 28,
+    "source": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kollektivtransport",
+    "locator": "Nøkkeltall, fylkeskommunale bussruter",
+    "scope": "Nasjonalt gjennomsnitt inkl. posisjons- og tomkjøring, ikke hele sjåførarbeidet."
+  },
+  "actualWorkMinutes": null
+}
