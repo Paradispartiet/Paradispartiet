@@ -639,6 +639,9 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await page.locator('#demand-fields').getAttribute('data-ready'),'true');
    await page.waitForFunction(()=>document.querySelector('#task-evidence-status').textContent.startsWith('38 referanser'));
    assert.equal(await page.locator('#task-evidence-fields > details').count(),6);
+   await page.waitForFunction(()=>document.querySelector('#time-benchmark-status').textContent.startsWith('449 numeriske')||document.querySelector('#time-benchmark-status').textContent.startsWith('Kildekontroll feilet'));
+   assert.ok((await page.locator('#time-benchmark-status').textContent()).startsWith('449 numeriske'));
+   assert.equal(await page.locator('#time-benchmark-result > details').count(),5);
    await page.locator('#candidate-compare').click();
    assert.ok((await page.locator('#candidate-result').textContent()).includes('2–50'));
    await page.locator('#society-resource-calculate').click();

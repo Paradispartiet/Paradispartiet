@@ -1,0 +1,22 @@
+name: Tidsfaktorer R41
+on:
+  pull_request:
+    paths:
+      - 'paradis-time-benchmarks*.mjs'
+      - 'tests/paradis-time-benchmarks.test.mjs'
+      - 'docs/REGJERING-ASERAL-TJENESTEUTTREKK-R410.json'
+      - 'docs/REGJERING-TIDSFAKTORER-R410.json'
+      - '.github/workflows/tidsfaktorer-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-time-benchmarks*.mjs'
+      - 'tests/paradis-time-benchmarks.test.mjs'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-time-benchmarks.test.mjs

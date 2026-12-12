@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "status": "external-reference-not-local-measurement",
+  "references": [
+    {
+      "id": "gp-qualicopc",
+      "taskId": "HEL-01",
+      "basis": "self-reported-study",
+      "period": "2011–2013",
+      "publicationYear": 2017,
+      "geography": "Norway",
+      "sampleGPs": 198,
+      "minutes": 18.6,
+      "reportedMin": 10,
+      "reportedMax": 30,
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5499315/",
+      "locator": "Table 1, Norway column",
+      "limitation": "Selvrapportert vanlig konsultasjonslengde, ikke målt lokal tid; representerer ikke alle konsultasjonstyper eller administrasjon."
+    },
+    {
+      "id": "teacher-sfs",
+      "taskId": "UTD-01",
+      "basis": "collective-agreement",
+      "period": "2024–2025",
+      "annualHours": 1687.5,
+      "seniorAnnualHours": 1650,
+      "teachingHours": [
+        741,
+        606,
+        635,
+        664,
+        711
+      ],
+      "source": "https://www.ks.no/contentassets/f6c01b78fc3f49f18e27c775cb10e44b/SFS-2213-1-1-2024-31-12-2025-protokoll-avtaletekst-og-vedlegg-1.pdf",
+      "locator": "Punkt 4, vedlegg 1",
+      "limitation": "Avtalte årsrammer for ulike fag; ikke faktisk arbeid eller komplett bemanning. Lokale reduksjoner og blandede fag kan gi andre resultater."
+    },
+    {
+      "id": "kindergarten-udir",
+      "taskId": "UTD-03",
+      "basis": "staffing-norm-calculation",
+      "period": "Basil 15.12.2025",
+      "hours": [
+        21,
+        37,
+        45
+      ],
+      "fullTimeHours": 45,
+      "smallRatio": 3,
+      "largeRatio": 6,
+      "source": "https://www.udir.no/tall-og-forskning/statistikk/statistikk-barnehage/bemanningskalkulator-barnehage/",
+      "locator": "Formel for utregning av heltidsplasser",
+      "limitation": "Normberegning på vektede heltidsplasser, ikke timeplan, faktisk arbeidstid eller garanti for tilstrekkelig bemanning."
+    }
+  ],
+  "actualWorkMinutes": null
+}
