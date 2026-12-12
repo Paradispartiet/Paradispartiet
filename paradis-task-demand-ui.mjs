@@ -6,7 +6,7 @@ const fmt=v=>v===null?'Ukjent':v.toLocaleString('nb-NO',{maximumFractionDigits:2
  const load=async p=>{const r=await fetch('docs/'+p);if(!r.ok)throw Error(p);return r.json();};
  const [master,work]=await Promise.all(['REGJERING-OPPGAVEREGISTER-1000.json','REGJERING-ASERAL-OPPGAVEREGNSKAP-R051.json'].map(load));
  const host=el('demand-fields'),result=el('demand-result'),status=el('demand-status');let serial=0;
- const clear=()=>{result.replaceChildren();status.textContent='Ikke beregnet.';};
+ const clear=()=>{result.replaceChildren();status.textContent='Ikke beregnet.';document.dispatchEvent(new CustomEvent('paradis-task-demand',{detail:null}));};
  function section(p,t){const d=make('details');d.append(make('summary',t));p.append(d);return d;}
  function field(p,k,t,kind='number',options={}){const l=make('label',t+' '),i=make(kind==='select'?'select':'input');i.dataset.demandField=k;if(kind==='select'){for(const [v,n] of Object.entries(options)){const o=make('option',n);o.value=v;i.append(o);}}else{i.type=kind;if(kind==='number'){i.min='0';i.step='any';i.placeholder='Ukjent';i.inputMode='decimal';}}i.style.maxWidth='100%';i.style.boxSizing='border-box';l.append(i);p.append(l);return i;}
  const read=i=>i.type==='checkbox'?i.checked:i.type==='number'?(i.validity.badInput?NaN:i.value.trim()===''?null:Number(i.value)):i.value.trim();
@@ -36,6 +36,7 @@ const fmt=v=>v===null?'Ukjent':v.toLocaleString('nb-NO',{maximumFractionDigits:2
  el('demand-calculate').addEventListener('click',()=>{
   clear();const p={basis:'scenario',population:shared.input.population,...readAll(basis),rows:tasks.map(t=>({taskId:t.taskId,mode:read(t.mode),zeroReason:read(t.zeroReason),components:read(t.mode)==='components'?t.components.map(c=>({...readAll(c.f),volumeUnit:c.volumeUnit})):[]}))};
   const r=calculateTaskDemand(master,p);if(r.status==='incomplete'){status.textContent=r.issues.join(' · ');return;}
+  document.dispatchEvent(new CustomEvent('paradis-task-demand',{detail:r}));
   status.textContent=r.status==='task-budget-gap-scenario'?'Arbeidsrammen er overskredet i scenariet':r.status==='partial-task-demand-scenario'?'Delvis scenario – manglende grunnlag':'Fullstendig regnet scenario – ikke dokumentert gjennomførbarhet';
   const dl=make('dl');function row(label,v,unit='timer'){dl.append(make('dt',label),make('dd',fmt(v)+(v===null?'':' '+unit)));}
   for(const [k,label] of [['serviceDelivery','Leveransearbeid'],['careSeparateAssessment','Separat omsorg'],['creditedLearning','Godskrevet læring']]){const x=r.byType[k];row(label+' – lokalt',x.local.value);row(label+' – utenfor lokal ramme',x.external.value);}

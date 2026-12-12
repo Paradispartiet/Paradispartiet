@@ -47,6 +47,6 @@ export function calculateTaskDemand(master,plan){
   const margin=diff(theoreticalHours,commitments.local.value),requiredWeekly=commitments.local.value===null||contributors===0?null:commitments.local.value/(contributors*plan.weeks);
   const incomplete=commitments.local.value===null||commitments.external.value===null||commitments.attributed.value===null;
   const status=margin!==null&&margin<0?'task-budget-gap-scenario':incomplete?'partial-task-demand-scenario':'complete-task-demand-scenario';
-  return {status,issues:[],rows,groups,byType,service,commitments,reserveLocalHours:reserve,contributors,theoreticalHours,marginHours:margin,requiredWeeklyHours:requiredWeekly,period:plan.period,boundary:plan.boundary,population:plan.population,serviceSpec:plan.serviceSpec,actualWorkMinutes:null,verifiedMinimumHours:null,actualAvailableHours:null,skillCoverage:null,seasonalFeasibility:null,overallFeasibility:null};
+  return {status,issues:[],rows,groups,byType,service,commitments,reserveLocalHours:reserve,contributors,weeks:plan.weeks,hoursPerWeek:plan.hoursPerWeek,theoreticalHours,marginHours:margin,requiredWeeklyHours:requiredWeekly,period:plan.period,boundary:plan.boundary,population:plan.population,serviceSpec:plan.serviceSpec,actualWorkMinutes:null,verifiedMinimumHours:null,actualAvailableHours:null,skillCoverage:null,seasonalFeasibility:null,overallFeasibility:null};
  }catch(e){return {status:'incomplete',issues:[e.message||String(e)],actualWorkMinutes:null,verifiedMinimumHours:null,overallFeasibility:null}}
 }

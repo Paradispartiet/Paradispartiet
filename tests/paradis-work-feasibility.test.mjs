@@ -1,0 +1,36 @@
+import {readFileSync} from 'node:fs';
+import * as a from '../paradis-work-feasibility.mjs';
+import {calculateTaskDemand as calc} from '../paradis-task-demand.mjs';
+const read=p=>JSON.parse(readFileSync(new URL('../docs/'+p,import.meta.url),'utf8'));
+function regression(a,calc,m,h){
+ let n=0;const ok=(v,s)=>{if(!v)throw Error(s);n++};
+ const p={basis:'scenario',population:100,period:'2025',boundary:'Test',serviceSpec:'Test',disjointTime:true,completeBoundary:true,sameService:true,participantsPct:100,hoursPerWeek:12.5,weeks:52,rows:m.tasks.map(t=>({taskId:t.id,mode:'zero',zeroReason:'Synthetic only',components:[]}))};
+ const component=(id,extra={})=>({id,label:'Test',source:'Synthetic',scopeNote:'Separate',method:'direct',purpose:'base',workLocation:'local',volume:null,volumeUnit:'',minutesPerUnit:null,coverageHours:null,simultaneousStaff:null,directHours:100,attributionPct:100,...extra});
+ const t=p.rows.find(t=>t.taskId==='HEL-04');t.mode='components';t.components=[component('care',{method:'coverage',coverageHours:105,simultaneousStaff:2,directHours:null})];
+ const u=p.rows.find(t=>t.taskId==='BOL-01');u.mode='components';u.components=[component('housing')];
+ const d=calc(m,p),pool={id:'pool',label:'Test',source:'Synthetic',people:20,weeklyLimit:12.5,tasks:['HEL-04','BOL-01']};
+ const base=()=>({disjointPools:true,qualificationChecked:true,sameWork:true,calendarChecked:true,source:'Synthetic',pools:[{...pool}],allocations:[{componentId:'housing',poolId:'pool',hours:100}],shifts:[{componentId:'care',poolId:'pool',pattern:'week',start:0,end:2,staff:2},{componentId:'care',poolId:'pool',pattern:'tail',start:0,end:1,staff:2}]});
+ const s=a.reconcileStaffing(d,base());ok(s.status==='aggregate-staffing-scenario','staffing');ok(s.pools[0].annualHours===310,'annual');ok(s.pools[0].peakStaff===2,'peak');ok(s.pools[0].weeklyShiftHours===4,'week');ok(s.individualRoster===null&&s.legalRestCompliance===null,'not individual');
+ let b=base();b.pools[0].tasks=['BOL-01'];ok(a.reconcileStaffing(d,b).status==='incomplete','skill');
+ b=base();b.pools[0].people=1;ok(a.reconcileStaffing(d,b).status==='staffing-gap-scenario','concurrency');
+ b=base();b.pools[0].people=101;ok(a.reconcileStaffing(d,b).status==='incomplete','duplicate people');
+ b=base();b.shifts.pop();ok(a.reconcileStaffing(d,b).status==='staffing-gap-scenario','tail');
+ b=base();b.allocations[0].hours=99;ok(a.reconcileStaffing(d,b).status==='staffing-gap-scenario','assignment');
+ b=base();b.pools[0].weeklyLimit=null;ok(a.reconcileStaffing(d,b).status==='partial-staffing-scenario','unknown cap');
+ b=base();b.allocations.push({...b.allocations[0]});ok(a.reconcileStaffing(d,b).status==='incomplete','duplicate allocation');
+ b=base();b.shifts[0].staff=3;ok(a.reconcileStaffing(d,b).status==='staffing-gap-scenario','staff');
+ const row={hypothesisId:'F01',taskId:'SAM-05',componentId:'a',sourceBefore:'Synthetic',sourceAfter:'Synthetic',safeguardEvidence:'Synthetic',safeguardChecked:true,sampleUnits:10,beforeMinutes:100,afterMinutes:60,additionalMinutes:10,annualUnits:100,transitionMinutes:50};
+ const sp=()=>({sameQuality:true,sameScope:true,disjointComponents:true,boundary:'Test',period:'Test',rows:[{...row}]});
+ const v=a.compareSimplificationMeasurements(h,sp());ok(v.status==='matched-sample-comparison','comparison');ok(v.sample.value===30,'sample');ok(v.annual.value===300,'annual');ok(v.firstYear.value===250,'transition');ok(v.verifiedSavingsMinutes===null,'not verified');
+ let x=sp();x.rows[0].additionalMinutes=60;ok(a.compareSimplificationMeasurements(h,x).annual.value===-200,'negative');
+ x=sp();x.rows[0].annualUnits=null;ok(a.compareSimplificationMeasurements(h,x).annual.value===null,'unknown');
+ x=sp();x.rows.push({...row});ok(a.compareSimplificationMeasurements(h,x).status==='incomplete','double gain');
+ x=sp();x.rows[0].safeguardChecked=false;ok(a.compareSimplificationMeasurements(h,x).status==='incomplete','quality');
+ x=sp();x.rows[0].taskId='BOL-01';ok(a.compareSimplificationMeasurements(h,x).status==='incomplete','task');
+ const frame=a.testWeeklyFrame(d,s);ok(frame.rows.length===11&&frame.firstFittingWeekly===10,'frame');ok(frame.actualMinimumWeeklyHours===null,'not minimum');ok(a.testWeeklyFrame(d,null).rows.every(x=>x.status==='unknown'),'no staffing');
+ ok(a.testWeeklyFrame(d,{...s,boundary:'wrong'}).status==='incomplete','scope');
+ b=base();b.pools[0].people=1;ok(a.testWeeklyFrame(d,a.reconcileStaffing(d,b)).rows.every(x=>x.status==='gap'),'unrepaired gap');
+ p.rows.find(x=>x.taskId==='MAT-01').mode='unknown';const partial=calc(m,p);ok(a.testWeeklyFrame(partial,null).rows.every(x=>x.status==='unknown'),'missing demand');
+ return n;
+}
+console.log('R33–35: '+regression(a,calc,read('REGJERING-OPPGAVEREGISTER-1000.json'),read('REGJERING-FORENKLINGSREGISTER-R096.json'))+' kontroller bestått');
