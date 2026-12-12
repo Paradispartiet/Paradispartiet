@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "status": "candidate-import-not-extracted",
+  "year": "2025",
+  "targets": [
+    {
+      "table": "14490",
+      "region": "4224",
+      "package": "R27",
+      "scope": "municipal-electricity-consumption",
+      "source": "https://www.ssb.no/statbank/table/14490/"
+    },
+    {
+      "table": "08308",
+      "region": "42",
+      "package": "R27",
+      "scope": "county-electricity-production-not-local",
+      "source": "https://www.ssb.no/statbank/table/08308/"
+    },
+    {
+      "table": "13648",
+      "region": "42",
+      "package": "R28",
+      "scope": "county-crop-yield-not-local",
+      "source": "https://www.ssb.no/statbank/table/13648/"
+    },
+    {
+      "table": "11918",
+      "region": "4224",
+      "package": "R29",
+      "scope": "contracted-fte-not-actual-hours",
+      "source": "https://www.ssb.no/statbank/table/11918/"
+    },
+    {
+      "table": "12540",
+      "region": "4224",
+      "package": "R29",
+      "scope": "employment-time-bands-not-actual-hours",
+      "source": "https://www.ssb.no/statbank/table/12540/"
+    }
+  ],
+  "actualWorkMinutes": null,
+  "physicalSupply": null
+}

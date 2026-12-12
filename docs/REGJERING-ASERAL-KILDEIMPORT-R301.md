@@ -1,0 +1,3 @@
+# R30.1 – kildeimport
+
+Fem tabeller, 2025: 14490 kommunalt strømforbruk, 08308 fylkesproduksjon, 13648 fylkesavling, 11918 kommunale avtalte årsverk, 12540 sysselsatte etter arbeidstidsgruppe. R27–29 får kandidatdata separat fra beregningsmotoren. Fylkesverdier allokeres ikke til Åseral. Årsverk og arbeidstidsgrupper er ikke faktisk arbeidstid. Sammenligner eksakte SSB-celler mot relevante eksisterende JSON-registre med codes/table/value; ikke full global referanserevisjon. Råfiler og SHA-256 bevares. Ukjent bevares, duplikater telles ikke på nytt, endrede celler blokkerer automatisk godkjenning. Ingen nye tall integrert før kontroll av artefakter og avgrensning. CI avventer faktisk import.
