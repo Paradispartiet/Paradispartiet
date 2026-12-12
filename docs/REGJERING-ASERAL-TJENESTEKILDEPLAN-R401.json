@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "region": "4224",
+  "year": "2025",
+  "status": "candidate-import-not-extracted",
+  "targets": [
+    {
+      "table": "11644",
+      "phase": "R36",
+      "scope": "Tildelte institusjonsdøgn, ikke vakttimer",
+      "url": "https://www.ssb.no/statbank/table/11644/"
+    },
+    {
+      "table": "11980",
+      "phase": "R37",
+      "scope": "Elever etter årstrinn og eierform, ikke lærerarbeid",
+      "url": "https://www.ssb.no/statbank/table/11980/"
+    },
+    {
+      "table": "14522",
+      "phase": "R37",
+      "scope": "Barn etter alder og oppholdstid, ikke samtidig bemanning",
+      "url": "https://www.ssb.no/statbank/table/14522/"
+    },
+    {
+      "table": "12012",
+      "phase": "R38",
+      "scope": "Søknader og avslag på kommunal bolig",
+      "url": "https://www.ssb.no/statbank/table/12012/"
+    },
+    {
+      "table": "13140",
+      "phase": "R38",
+      "scope": "Tildelinger av kommunale utleieboliger",
+      "url": "https://www.ssb.no/statbank/table/13140/"
+    },
+    {
+      "table": "13021",
+      "phase": "R38",
+      "scope": "Byggesøknader etter rammevilkår og søknadstype",
+      "url": "https://www.ssb.no/statbank/table/13021/"
+    }
+  ],
+  "actualWorkMinutes": null
+}
