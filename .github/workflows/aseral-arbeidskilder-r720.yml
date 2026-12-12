@@ -1,0 +1,33 @@
+name: Åseral arbeidskilder R72
+on:
+  pull_request:
+    paths:
+      - 'tools/paradis_ssb_workforce_r720.py'
+      - 'tests/paradis_ssb_workforce_r720_test.py'
+      - 'paradis-aseral-work-reference.mjs'
+      - 'tests/paradis-aseral-work-reference.test.mjs'
+      - 'docs/REGJERING-ASERAL-ARBEIDSKILDEPLAN-R720.json'
+      - '.github/workflows/aseral-arbeidskilder-r720.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-work-reference.test.mjs
+      - run: python3 tests/paradis_ssb_workforce_r720_test.py
+  source-import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-aseral-arbeidskilder-r720'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/paradis_ssb_workforce_r720.py --output aseral-r720
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aseral-r720
+          path: aseral-r720/
+          retention-days: 30

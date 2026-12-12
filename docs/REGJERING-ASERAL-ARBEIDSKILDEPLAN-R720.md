@@ -1,0 +1,3 @@
+# R72 – primærkilder til arbeidskraft
+
+R310 har allerede 450 numeriske celler fra 12540, SSB 2025, region 4224. Gjenbrukes uten ny telling. Totalene 515 bosted og 579 arbeidssted samsvarer med R67, men pendling er fortsatt ikke API-verifisert i R67. Arbeidstidsgrupper 515/580, heltid+deltid 514/578; avvik beholdes. Ingen omregning til faktiske årsarbeidstimer eller ledig kapasitet. Fire nye API-tabeller (11616,11617,11615,13472) hentes via eksisterende validerte SSB-import, med rå metadata, spørring, data, celler, nullstatus og SHA-256. Full import og cellekontroll gjenstår; ingen automatisk integrasjon. Utdanning er ikke autorisasjon. 12 isolerte JS-kontroller, tre Python-tester lagt til for CI. Ingen nettleserintegrasjon.
