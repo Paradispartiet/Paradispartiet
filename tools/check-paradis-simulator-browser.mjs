@@ -598,6 +598,18 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await page.locator('#infrastructure-fields [data-production-field="withdrawal"]').count(),1);
    await page.locator('#infrastructure-calculate').click();
    assert.equal(await page.locator('#infrastructure-result dl').count(),0);
+   await page.locator('#nature-add').click();
+   assert.equal(await page.locator('[data-nature-transition]').count(),1);
+   await page.locator('[data-nature-transition]').getByRole('button',{name:'Fjern overgang',exact:true}).click();
+   assert.equal(await page.locator('[data-nature-transition]').count(),0);
+   await page.locator('#nature-calculate').click();
+   assert.equal(await page.locator('#nature-result dl').count(),0);
+   await page.locator('#whole-calculate').click();
+   assert.equal(await page.locator('#whole-result dl').count(),0);
+   assert.ok(await page.locator('#candidate-save').isDisabled());
+   assert.equal(await page.locator('#candidate-goal option').count(),6);
+   await page.locator('#candidate-compare').click();
+   assert.ok((await page.locator('#candidate-result').textContent()).includes('2–50'));
    await page.locator('#society-resource-calculate').click();
    assert.ok((await page.locator('#society-resource-status').textContent()).includes('Beregn jordbruksregnskap'));
    assert.equal(await page.locator('#society-resource-result dl').count(),0);

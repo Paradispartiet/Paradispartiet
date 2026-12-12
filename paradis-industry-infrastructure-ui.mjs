@@ -4,8 +4,8 @@ const el=id=>document.getElementById(id),make=(tag,t)=>{const e=document.createE
 const fmt=v=>v===null?'Ukjent':v.toLocaleString('nb-NO',{maximumFractionDigits:2});
 let society=null,materials=null,industry=null,serial=0;
 const clear=(id)=>{el(id+'-result').replaceChildren();el(id+'-status').textContent='Ikke beregnet.';};
-function clearWater(){clear('infrastructure');}
-function clearIndustry(){industry=null;clear('industry');clearWater();el('infrastructure-industry-link').textContent='Intet aktivt industriregnskap.';}
+function clearWater(){clear('infrastructure');document.dispatchEvent(new CustomEvent('paradis-infrastructure-scenario',{detail:null}));}
+function clearIndustry(){industry=null;clear('industry');document.dispatchEvent(new CustomEvent('paradis-industry-scenario',{detail:null}));clearWater();el('infrastructure-industry-link').textContent='Intet aktivt industriregnskap.';}
 function section(p,title,open=false){const d=make('details');d.open=open;d.append(make('summary',title));p.append(d);return d;}
 function field(p,k,label,kind='number'){
  const l=make('label',label+' '),i=make(kind==='select'?'select':'input');i.dataset.productionField=k;
@@ -49,12 +49,12 @@ el('industry-calculate').addEventListener('click',()=>{
  clearIndustry();const p=plan(ib);for(const [k,a] of Object.entries(lists))p[k]=a.map(x=>({id:x.id,...readAll(x.f),...(k==='processes'?{components:x.components.map(c=>({id:c.id,...readAll(c.f)}))}:{})}));
  const r=reconcileIndustry(p,society,materials);
  const rows=r.totals?[['Maskintimer',r.totals.hours.value,'timer'],['Persontimer',r.totals.personHours.value,'timer'],['Strøm',r.totals.electricityKWh.value,'kWh'],['Vann',r.totals.waterM3.value,'m³'],['R17 arbeidsmargin',r.budget.workMargin,'timer'],['R17 strømmargin',r.budget.powerMargin,'kWh'],...r.capacity.map(x=>[x.label+' · maskinmargin',x.margin,'timer']),...r.productBalances.flatMap(x=>[[x.label+' · lageravvik',x.difference,'enheter'],[x.label+' · leveransemargin',x.deliveryMargin,'enheter']]),...r.materialBalances.flatMap(x=>[[x.id+' · masseavvik',x.differenceKg,'kg'],[x.id+' · R18 råvaremargin',x.materialBudgetMargin,'kg']])]:[];
- if(render('industry',r,rows)){industry=r;el('infrastructure-industry-link').textContent='Industriregnskap tilkoblet – vannbruk kontrolleres.';}
+ if(render('industry',r,rows)){industry=r;document.dispatchEvent(new CustomEvent('paradis-industry-scenario',{detail:r}));el('infrastructure-industry-link').textContent='Industriregnskap tilkoblet – vannbruk kontrolleres.';}
 });
 el('infrastructure-calculate').addEventListener('click',()=>{
  clearWater();const r=reconcileInfrastructure({...plan(wb),source:read(ws),water:readAll(wf)},society,industry);
  const names={raw:'Råvann',treatment:'Vannbehandling',distribution:'Fordeling',return:'Retur fra bruk',sewer:'Avløpsnett',wastewater:'Avløpsrensing',external:'Ytre volum'};
  const marginNames={housing:'Bolig',agriculture:'Jordbruk',industry:'Industri',services:'Tjenester',waterCapacity:'Årskapasitet vannbehandling',sewerCapacity:'Årskapasitet avløpsrensing',industryBudget:'R20 industrivann',work:'R17 arbeidsmargin',power:'R17 strømmargin'};
  const rows=r.totals?[['Vannbruk',r.totals.waterUse.value,'m³'],['Overløp før rensing',r.totals.overflowM3,'m³'],...Object.entries(r.balances).map(([k,v])=>[names[k]+' · volumavvik',v,'m³']),...Object.entries(r.margins).map(([k,v])=>[marginNames[k]+' · margin',v,k==='work'?'timer':k==='power'?'kWh':'m³'])]:[];
- render('infrastructure',r,rows);
+ if(render('infrastructure',r,rows))document.dispatchEvent(new CustomEvent('paradis-infrastructure-scenario',{detail:r}));
 });

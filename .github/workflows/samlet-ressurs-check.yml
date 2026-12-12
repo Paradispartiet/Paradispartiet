@@ -1,0 +1,21 @@
+name: Natur og samfunn R22–R24
+on:
+  pull_request:
+    paths:
+      - 'paradis-whole-resources*.mjs'
+      - 'paradis-industry-infrastructure*.mjs'
+      - 'tests/paradis-whole-resources.test.mjs'
+      - '.github/workflows/samlet-ressurs-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-whole-resources*.mjs'
+      - 'tests/paradis-whole-resources.test.mjs'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-whole-resources.test.mjs && node tests/paradis-industry-infrastructure.test.mjs

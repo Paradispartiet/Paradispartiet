@@ -3,7 +3,7 @@ import {shared} from './paradis-shared-browser.mjs';
 const el=id=>document.getElementById(id),make=(tag,t)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;return e;};
 const host=el('transport-resource-fields'),status=el('transport-resource-status'),result=el('transport-resource-result');
 let society=null,serial=0;
-const clear=()=>{result.replaceChildren();status.textContent='Ikke beregnet.';};
+const clear=()=>{result.replaceChildren();status.textContent='Ikke beregnet.';document.dispatchEvent(new CustomEvent('paradis-transport-scenario',{detail:null}));};
 function section(p,label,open=false){const d=make('details');d.open=open;d.append(make('summary',label));p.append(d);return d;}
 function field(p,k,label,kind='number',options={}){
  const l=make('label',label+' '),i=make(kind==='select'?'select':'input');i.dataset.transportField=k;
@@ -55,6 +55,7 @@ el('transport-resource-calculate').addEventListener('click',()=>{
  for(const [key,items] of Object.entries(lists))p[key]=items.map(x=>({id:x.id,...readAll(x.f),...(key==='legs'?{goods:x.goods.map(y=>readAll(y.f))}:{})}));
  const r=reconcileTransport(p,society);if(r.status==='incomplete'){status.textContent=r.issues.join(' · ');return;}
  status.textContent=({'transport-gap-scenario':'Avvik i transport- eller varebalanse','partial-transport-scenario':'Delvis scenario – ukjente strømmer','reconciled-transport-scenario':'Avstemt årsscenario – ikke dokumentert kapasitet'})[r.status];
+ document.dispatchEvent(new CustomEvent('paradis-transport-scenario',{detail:r}));
  const dl=make('dl');function row(d,k,t,v,u){d.append(make('dt',t));const dd=make('dd',fmt(v)+(v===null?'':' '+u));dd.dataset.transportResult=k;d.append(dd);}
  const names={vehicleKm:['Kjøretøykm','km'],vehicleHours:['Kjøretøytimer','timer'],personHours:['Persontimer inkl. lager','timer'],electricityKWh:['Strøm inkl. lager','kWh'],dieselLitres:['Diesel','liter'],passengerKm:['Persontransportarbeid','personkm'],boardings:['Påstigninger',''],tonneKm:['Godstransportarbeid','tonnkm'],transitLossKg:['Tap under transport','kg']};
  for(const [k,x] of Object.entries(r.totals)){row(dl,k,names[k][0],x.value,names[k][1]);if(x.value===null)row(dl,k+'-known','Kjent delsum',x.knownSubtotal,names[k][1]);}result.append(dl);
