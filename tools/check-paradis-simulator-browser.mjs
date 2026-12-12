@@ -665,6 +665,9 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.waitForFunction(()=>document.querySelector('#technical-trial-status').textContent.startsWith('26 av 49')||document.querySelector('#technical-trial-status').textContent.startsWith('Kildekontroll feilet'));
    assert.ok((await page.locator('#technical-trial-status').textContent()).startsWith('26 av 49'));
    assert.equal(await page.locator('#technical-trial-result > details').count(),5);
+   await page.waitForFunction(()=>document.querySelector('#public-trial-status').textContent.startsWith('34 av 49')||document.querySelector('#public-trial-status').textContent.startsWith('Kildekontroll feilet'));
+   assert.ok((await page.locator('#public-trial-status').textContent()).startsWith('34 av 49'));
+   assert.equal(await page.locator('#public-trial-result > details').count(),5);
    await page.locator('#range-work-calculate').click();
    assert.ok((await page.locator('#range-work-result').textContent()).includes('Bekreft'));
    await page.locator('#candidate-compare').click();
