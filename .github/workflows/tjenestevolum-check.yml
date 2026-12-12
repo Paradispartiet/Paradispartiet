@@ -1,0 +1,20 @@
+name: Tjenestevolum R36–R40
+on:
+  pull_request:
+    paths:
+      - 'paradis-task-evidence*.mjs'
+      - 'tests/paradis-task-evidence.test.mjs'
+      - '.github/workflows/tjenestevolum-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-task-evidence*.mjs'
+      - 'tests/paradis-task-evidence.test.mjs'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-task-evidence.test.mjs
