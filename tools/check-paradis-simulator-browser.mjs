@@ -608,6 +608,8 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await page.locator('#whole-result dl').count(),0);
    assert.ok(await page.locator('#candidate-save').isDisabled());
    assert.equal(await page.locator('#candidate-goal option').count(),6);
+   await page.waitForFunction(()=>document.querySelector('#aseral-trial-status').textContent.startsWith('Kilderegistre avstemt'));
+   assert.ok((await page.locator('#aseral-trial-result').textContent()).includes('345 unike SSB-celler'));
    await page.locator('#candidate-compare').click();
    assert.ok((await page.locator('#candidate-result').textContent()).includes('2–50'));
    await page.locator('#society-resource-calculate').click();
