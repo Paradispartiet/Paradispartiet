@@ -1,0 +1,21 @@
+name: Åseral arbeidsprøve R57
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-delivery-trial*.mjs'
+      - 'tests/paradis-aseral-delivery-trial.test.mjs'
+      - 'docs/REGJERING-ASERAL-LEVERANSEKONTROLL-R570.json'
+      - '.github/workflows/aseral-arbeidsprove-r570-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-aseral-delivery-trial*.mjs'
+      - 'tests/paradis-aseral-delivery-trial.test.mjs'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-work-extension.test.mjs && node tests/paradis-aseral-delivery-trial.test.mjs

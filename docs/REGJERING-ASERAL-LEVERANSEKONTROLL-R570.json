@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "status": "source-context-not-local-measurement",
+  "checked": "2026-12-12",
+  "acute": {
+    "url": "https://www.aseral.kommune.no/tenester/helse-og-omsorg/aseralsheimen-og-butilbod/kommunal-oyeblikkelig-hjelp/",
+    "places": 1,
+    "availableHoursPerDay": 24,
+    "scope": "Publisert tjeneste i 2026; historisk kontinuitet ikke kontrollert. Tilgjengelighet er ikke separat dedikert bemanning."
+  },
+  "waste": {
+    "url": "https://www.aseral.kommune.no/tenester/veg-vatn-og-renovasjon/renovasjon/",
+    "ownershipPct": 50,
+    "scope": "Eierandel er ikke arbeidsandel eller faktisk leveranseandel."
+  },
+  "audit": {
+    "url": "https://www.sk-revisjon.no/wp-content/uploads/2026/01/Aseral-forvaltningsrevisjon-selvkost-31-01-2025-sign.pdf",
+    "pages": [
+      26,
+      28
+    ],
+    "years": [
+      2021,
+      2022,
+      2023
+    ],
+    "registrations": [
+      105,
+      67,
+      25
+    ],
+    "allocatedFtePct": [
+      55,
+      75,
+      75
+    ],
+    "scope": "Fordelt lønn, ikke tidsmåling. Revisor savnet etterprøvbar dokumentasjon for personellbruken i oppmåling. Tallene gjelder historisk selvkost, ikke 2025."
+  },
+  "actualWorkMinutes": null
+}

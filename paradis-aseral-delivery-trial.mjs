@@ -1,0 +1,28 @@
+import {extendAseralTrial,extendedRegisters} from './paradis-aseral-work-extension.mjs';
+import {calculateRangeWork} from './paradis-work-range.mjs';
+export const registers=Object.freeze({...extendedRegisters,localContext:'REGJERING-ASERAL-LEVERANSEKONTROLL-R570.json'});
+const req=(v,m)=>{if(!v)throw Error(m)};
+const fixed=x=>[x,x,x];
+const num=x=>typeof x==='number'&&Number.isFinite(x)&&x>=0;
+const cell=(reg,id,unit)=>{req(reg.region==='4224'&&reg.year==='2025','Kildegrense');const a=reg.rows.filter(x=>x.id===id);req(a.length===1&&a[0].unit.base===unit&&num(a[0].value)&&a[0].codes.Tid==='2025'&&(a[0].codes.Region??a[0].codes.KOKkommuneregion0000)==='4224','Mangler '+id);return a[0].value;};
+const indexed=(reg,table,index,unit)=>{const a=reg.rows.filter(x=>x.table===table&&x.index===index);req(a.length===1&&a[0].unit.base===unit&&num(a[0].value)&&a[0].codes.Tid==='2025'&&(a[0].codes.Region??a[0].codes.KOKkommuneregion0000)==='4224','Mangler '+table+':'+index);return a[0].value;};
+export function extendDeliveryTrial(d){
+ const prev=extendAseralTrial(d),ref=d.localContext;
+ req(ref.status==='source-context-not-local-measurement'&&ref.actualWorkMinutes===null&&ref.acute.places===1&&ref.acute.availableHoursPerDay===24&&ref.waste.ownershipPct===50&&JSON.stringify(ref.audit.registrations)===JSON.stringify([105,67,25])&&JSON.stringify(ref.audit.allocatedFtePct)===JSON.stringify([55,75,75]),'Revider kildegrunnlag');
+ const housing=indexed(d.imported,'12012',0,'antall'),social=cell(d.buildings,'13995:1','antall'),youth=cell(d.buildings,'12063:2','timer'),roads=cell(d.gp,'11814:1','km'),water=cell(d.buildings,'11787:0','antall'),sewer=indexed(d.municipal,'13144',2,'antall'),wasteDays=cell(d.gp,'12241:13','dager');
+ const common={extra:fixed(0),location:'local',purpose:'base'};
+ const v=(id,taskId,label,quantity,unit,factor,source,scope)=>({...common,id,overlap:id,taskId,label,quantity:fixed(quantity),unit,method:'volume',factor,source,scope:'Hypotetisk tidsfaktor; ikke lokal måling. '+scope});
+ const adds=[
+ v('housing-applications','BOL-01','Behandling av kommunale boligsøknader',housing,'søknader',[60,120,240],'SSB 12012','Antatt 1/2/4 persontimer per søknad. Ikke all boligtildeling og boligkartlegging.'),
+ {...common,id:'youth-center',overlap:'youth-center',taskId:'UTD-06',label:'Bemanning ved kommunalt fritidssenter',method:'coverage',unit:'funksjonstimer',quantity:fixed(youth),factor:[1,2,3],source:'SSB 12063:2',scope:'210 åpningstimer, 1/2/3 personer som scenario. Ikke målt eller tilstrekkelig bemanning; adskilt fra bibliotekets åpning og øvrige kulturaktiviteter.'},
+ v('social-cases','SAM-01','Avgrenset oppfølging av sosialhjelpstilfeller',social,'tilfeller',[120,300,600],'SSB 13995:1','Antatt 2/5/10 persontimer per tilfelle i året, ikke all NAV-aktivitet.'),
+ v('road-inspection','TRA-04','Rutinemessig tilsyn av kommunal vei',roads,'km/år',[40,160,360],'SSB 11814:1','4/8/12 tilsynsrunder × 10/20/30 min/km. Ingen brøyting, reparasjon eller separat sykkelvei.'),
+ v('water-plant-check','ENE-02','Rutinetilsyn ved kommunale vannverk',water,'anlegg',[3120,6240,12480],'SSB 11787:0','52 uker × 1/2/4 persontimer per anlegg per uke; valgt lokal utførelse. Ikke krav til prøvetaking, beredskap eller faktisk drift.'),
+ v('sewer-plant-check','ENE-02','Rutinetilsyn ved kommunalt eide avløpsanlegg',sewer,'anlegg',[3120,6240,12480],'SSB 13144:2','52 uker × 1/2/4 persontimer per anlegg per uke; valgt lokal utførelse. Adskilt fra vannverk og fellesoppgaver.')
+ ];
+ const components=[...prev.trial.details,...adds],p={basis:'scenario',period:'2025',region:'4224',population:915,participantsPct:62,hoursPerWeek:12.5,weeks:52,boundary:prev.trial.trials[0].boundary,serviceSpec:'R57: avgrenset lokal tjenesteaktivitet, antatt adskilte komponenter, ikke målt tjenestearbeid.',disjointTime:true,sameService:true,completeBoundary:true,tasks:d.master.tasks.map(t=>{const c=components.filter(x=>x.taskId===t.id);return {taskId:t.id,mode:c.length?'partial':'unknown',components:c};})};
+ const trial=calculateRangeWork(d.master,p);req(trial.status==='partial-range-scenario'&&trial.completeTasks===0&&trial.total.every(v=>v===null),'Ufullstendig arbeidsprøve');
+ const taskRows=prev.taskRows.map(t=>{const c=trial.details.filter(x=>x.taskId===t.id);return {...t,componentIds:c.map(x=>x.id),componentHours:c.length?fixed(0).map((_,i)=>c.reduce((s,x)=>s+x.hours[i],0)):null,status:c.length?'partial-calculated-component':'unresolved'};});
+ const separate={acute:{places:1,serviceHours:365*24,dedicatedStaffScenarios:[1,2,3].map(x=>x*365*24),included:false,actualHours:null,note:'Én KØH-plass og publisert døgnåpen tjeneste. Alternativ hypotetisk dedikert vakt, ikke minimum eller faktisk tillegg til eksisterende omsorg; felles bemanning ikke avstemt.'},waste:{extendedOpeningDays:wasteDays,ownershipPct:50,illustrativeSiteHours:[2,3,4].map(h=>h*wasteDays),included:false,actualAllocatedHours:null,note:'Kun dager med utvidet åpning, hypotetiske timer per dag; 50 % eierandel er ikke fordelingsnøkkel.'},audit:{...ref.audit,included:false,actualHours:null}};
+ return {status:'extended-partial-delivery-trial',previousKnown:prev.known,known:trial.known,trial,additions:trial.details.filter(c=>adds.some(a=>a.id===c.id)),taskRows,componentCount:trial.details.length,calculatedTasks:taskRows.filter(x=>x.componentHours!==null).length,completeTasks:0,measuredTasks:0,separate,actualWorkMinutes:null,fullRequiredHours:null,overallFeasibility:null};
+}
