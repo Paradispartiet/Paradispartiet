@@ -1,0 +1,3 @@
+# R57 – utvidet leveranseprøve
+
+Seks nye delkomponenter for fem oppgaver, totalt 14 komponenter på 13 av 49 oppgaver. Kildevolumer fra SSB 12012,12063,13995,11814,11787,13144. Tidsfaktorene er valgte scenarioantakelser, ikke dokumenterte normer eller målt lokal produktivitet. Vann- og avløpsanlegg adskilt; felles støtte og øvrig drift ukjent. Døgnåpen KØH-plass, 50 % eierandel i renovasjonsselskap og historiske selvkostallokeringer fra revisjonsrapport s.26–28 beholdes separat. Ingen allokering fra eierandel, ingen dobbelttelling av dedikert beredskap. Historiske og aktuelle kilder er kontekst, ikke dokumentert 2025-arbeidstid. Ingen komplett oppgave, målt arbeidstid eller samlet minimum. Kilderegister har URL-er. Full CI og produksjon gjenstår.
