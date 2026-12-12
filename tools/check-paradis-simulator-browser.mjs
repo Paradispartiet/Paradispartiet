@@ -653,6 +653,9 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.waitForFunction(()=>document.querySelector('#aseral-work-trial-status').textContent.startsWith('49 oppgaver behandlet')||document.querySelector('#aseral-work-trial-status').textContent.startsWith('Kildekontroll feilet'));
    assert.ok((await page.locator('#aseral-work-trial-status').textContent()).startsWith('49 oppgaver behandlet'));
    assert.equal(await page.locator('[data-aseral-work-trial-task]').count(),49);
+   await page.waitForFunction(()=>document.querySelector('#aseral-work-extension-status').textContent.startsWith('8 av 49')||document.querySelector('#aseral-work-extension-status').textContent.startsWith('Kildekontroll feilet'));
+   assert.ok((await page.locator('#aseral-work-extension-status').textContent()).startsWith('8 av 49'));
+   assert.equal(await page.locator('#aseral-work-extension-result > details').count(),4);
    await page.locator('#range-work-calculate').click();
    assert.ok((await page.locator('#range-work-result').textContent()).includes('Bekreft'));
    await page.locator('#candidate-compare').click();

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "status": "published-service-schedules-not-actual-hours",
+  "checked": "2026-12-12",
+  "kindergarten": {
+    "effective": "2023-08-15",
+    "daysPerWeek": 5,
+    "hoursPerDay": 9.75,
+    "closedSummerWeeks": 2,
+    "planningDays": 5,
+    "source": "https://www.aseral.kommune.no/tenester/barnehage-og-skule/barnehage/vedtekter/",
+    "scope": "§5; helligdager og ferie kan redusere faktisk åpning."
+  },
+  "library": {
+    "days": [
+      5,
+      7,
+      7,
+      5
+    ],
+    "source": "https://www.aseral.kommune.no/tenester/kultur-idrett-og-fritid/minne-kultursenter/biblioteket/",
+    "scope": "Publisert 2026, illustrativ 2025-proxy."
+  },
+  "careSource": "https://www.ssb.no/helse/metoder-og-dokumentasjon/om-statistikkbanktabellene-for-sjukeheimar-heimetenester-og-andre-omsorgstenester",
+  "fireSource": "https://www.ssb.no/343179/brann-og-ulykkesvern-nokkeltall-k-tabell-06491",
+  "actualWorkMinutes": null
+}
