@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "status": "context-not-local-work-observation",
+  "checked": "2026-12-12",
+  "workshop": {
+    "employees": 6,
+    "source": "https://www.aseral.kommune.no/aktuelt/bedriftsbesok-hos-aseral-mekaniske-verkstad-as.4396.aspx",
+    "scope": "Publisert kommunal bedriftsomtale tilgjengelig i 2026. Ansatte er ikke årsverk; oppdrag lokalt og i andre deler av landet. Ikke 2025-måling eller tilgjengelig kapasitet."
+  },
+  "actualWorkMinutes": null
+}
