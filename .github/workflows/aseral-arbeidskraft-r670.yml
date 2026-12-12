@@ -1,0 +1,21 @@
+name: Åseral arbeidskraftavstemming R67
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-workforce-reconciliation.mjs'
+      - 'tests/paradis-aseral-workforce-reconciliation.test.mjs'
+      - 'docs/REGJERING-ASERAL-*.json'
+      - 'docs/REGJERING-LOKAL-REFERANSE-ASERAL.json'
+      - '.github/workflows/aseral-arbeidskraft-r670.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reconciliation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/paradis-aseral-workforce-reconciliation.test.mjs
