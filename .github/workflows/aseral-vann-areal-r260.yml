@@ -1,0 +1,26 @@
+name: Åseral vann og areal R26
+on:
+  pull_request:
+    paths:
+      - 'tools/paradis_ssb_water_land_r260.py'
+      - 'tests/paradis_ssb_water_land_r260_test.py'
+      - 'docs/REGJERING-ASERAL-VANN-AREAL-KILDEPLAN-R260.json'
+      - '.github/workflows/aseral-vann-areal-r260.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-aseral-vann-areal-r260'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/paradis_ssb_services_test.py && python3 tests/paradis_ssb_water_land_r260_test.py
+      - run: python3 tools/paradis_ssb_water_land_r260.py --output aseral-r260
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aseral-r260
+          path: aseral-r260/
+          retention-days: 30
