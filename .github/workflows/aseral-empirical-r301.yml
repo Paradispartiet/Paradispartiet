@@ -1,0 +1,26 @@
+name: Åseral kraft, mat og arbeid R30.1
+on:
+  pull_request:
+    paths:
+      - 'tools/paradis_ssb_empirical_r301.py'
+      - 'tests/paradis_ssb_empirical_r301_test.py'
+      - 'docs/REGJERING-ASERAL-EMPIRISK-KILDEPLAN-R301.json'
+      - '.github/workflows/aseral-empirical-r301.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-kraft-mat-arbeid-kilder-r301'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/paradis_ssb_services_test.py && python3 tests/paradis_ssb_empirical_r301_test.py
+      - run: python3 tools/paradis_ssb_empirical_r301.py --output aseral-r301
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aseral-r301
+          path: aseral-r301/
+          retention-days: 30
