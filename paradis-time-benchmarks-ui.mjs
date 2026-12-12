@@ -1,0 +1,14 @@
+import {readTimeBenchmarks} from './paradis-time-benchmarks.mjs';
+const el=id=>document.getElementById(id),make=(t,s)=>{const e=document.createElement(t);e.textContent=s;return e;},fmt=v=>v.toLocaleString('nb-NO',{maximumFractionDigits:2});
+(async()=>{try{
+ const a=await Promise.all(['REGJERING-ASERAL-TJENESTEUTTREKK-R410.json','REGJERING-TIDSFAKTORER-R410.json','REGJERING-ASERAL-TJENESTEREFERANSER-R092.json','REGJERING-ASERAL-EMPIRISKE-REFERANSER-R101.json'].map(async p=>{const r=await fetch('docs/'+p);if(!r.ok)throw Error(p);return r.json();}));
+ const r=readTimeBenchmarks(...a),out=el('time-benchmark-result');
+ function section(title,lines){const d=document.createElement('details');d.append(make('summary',title));for(const l of lines)d.append(make('p',l));out.append(d);}
+ section('Omsorg – døgn, ikke vakttimer',[fmt(r.care.institutionAndAcuteDays)+' institusjons- og øyeblikkelig-hjelp-døgn',fmt(r.care.mealServiceDays)+' matombringingstjenestedøgn',fmt(r.care.alarmServiceDays)+' trygghetsalarmdøgn','Ingen summering til unike personer eller vakttimer.']);
+ section('Skole – årsrammer, ikke faktisk arbeid',[r.education.pupils+' elever; '+fmt(r.education.teaching)+' ordinære lærerårstimer',...r.education.teacherScenarios.map(x=>x.annualTeaching+' undervisningstimer/årsverk → '+fmt(x.fte)+' illustrative årsverk / '+fmt(x.annualHours)+' avtalte timer'),'Alternative fagårsrammer, ikke additive og ikke et dokumentert intervall for samlet skolearbeid.']);
+ section('Barnehage – normberegning',[r.kindergarten.children+' barn; '+fmt(r.kindergarten.weightedPlaces)+' alders- og oppholdstidsvektede plasser',fmt(r.kindergarten.normFte)+' normårsverk i grunnbemanning mot '+fmt(r.kindergarten.reportedBasicFte)+' rapporterte årsverk.','Ikke bevis for tilstrekkelig bemanning eller spart arbeid.']);
+ section('Fastlege – ekstern tidsreferanse',[r.gp.consultations+' konsultasjoner i bostedskommune × '+r.gp.referenceMinutes+' minutter → '+fmt(r.gp.consultationScenarioHours)+' illustrative timer',r.gp.practice+' konsultasjoner i praksiskommune → '+fmt(r.gp.practiceScenarioHours)+' alternative timer. Ikke summer.','Selvrapportert studie 2011–2013, ikke lokal måling, allmennlegearbeid eller total konsultasjonstid.']);
+ section('Bolig og byggesaker',[r.housing.applications+' boligsøknader; '+r.housing.allocated+' tildelinger',r.housing.receivedBuilding+' mottatte og '+r.housing.processedBuilding+' behandlede byggesøknader. Ingen automatisk tidsfaktor.']);
+ for(const s of r.sources){const a=make('a',s.id+' – kilde');a.href=s.source;out.append(a,make('p',s.limitation));}
+ el('time-benchmark-status').textContent='449 numeriske kildeceller kontrollert · tre eksterne faktorgrunnlag · ingen målt samlet arbeidstid.';
+}catch(e){el('time-benchmark-status').textContent='Kildekontroll feilet: '+e.message;}})();
