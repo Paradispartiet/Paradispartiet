@@ -44,5 +44,6 @@ const fmt=v=>v===null?'Ukjent':v.toLocaleString('nb-NO',{maximumFractionDigits:2
   for(const g of r.groups)result.append(make('p',g.name+' · lokalt leveransearbeid '+fmt(g.local.value)+' · utenfor '+fmt(g.external.value)));
   result.append(make('p','Arbeidssted, leveranseandel, tjenestekrav og komponentavgrensning er brukeroppgitt. Årsrammen beviser ikke bemanning, kompetanse, sesongdekning eller at en gitt arbeidsuke er tilstrekkelig.'));
  });
+ host.dataset.ready='true';
  status.textContent='49 oppgaver klare for beregning.';
 }catch(e){el('demand-status').textContent='Kunne ikke laste oppgaveregister: '+e.message;}})();
