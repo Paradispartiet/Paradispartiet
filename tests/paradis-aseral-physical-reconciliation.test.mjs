@@ -1,0 +1,10 @@
+import {readFileSync} from 'node:fs';
+import {registers,reconcilePhysical} from '../paradis-aseral-physical-reconciliation.mjs';
+const d=Object.fromEntries(Object.entries(registers).map(([k,p])=>[k,JSON.parse(readFileSync(new URL('../docs/'+p,import.meta.url),'utf8'))]));
+function verify(d,reconcilePhysical){
+ const r=reconcilePhysical(d),same=(a,b)=>Math.abs(a-b)<1e-6;
+ let n=0;const t=(v,m)=>{if(!v)throw Error(m);n++};const bad=(fn,m)=>{const x=JSON.parse(JSON.stringify(d));fn(x);let caught=false;try{reconcilePhysical(x)}catch{caught=true}t(caught,m)};
+ t(r.population===915,'Population');t(r.food.cowMilkLitres===860496,'Milk');t(r.food.goatMilkLitres===null,'Unknown goat milk');t(same(r.food.slaughterKg,161111.7),'Meat');t(same(r.food.woolKg,12050.7),'Wool');t(same(r.food.speciesKg.sheep,79369.3),'Sheep');t(r.food.edibleSupply===null&&r.food.selfSufficiency===null,'No edible supply');t(r.food.areaDaa===9749&&r.food.cultivatedDaa===6412,'Area');t(same(r.electricity.annualKWh,27776976.463),'Electricity');t(same(r.electricity.selectedNormalGWh,1290.5),'Normal');t(same(r.electricity.selectedInstalledMW,298.8),'MW');t(r.electricity.actualGenerationGWh===null&&r.electricity.reserveGWh===null&&r.electricity.peakDemandMW===null,'No generation');t(r.electricity.monthlyKWh.length===12,'Months');t(r.actualWorkMinutes===null&&r.fullRequiredHours===null&&r.overallFeasibility===null,'No work conclusion');
+ bad(x=>x.livestock.year=2024,'Wrong year');bad(x=>x.electricity.months.pop(),'Missing month');bad(x=>x.electricity.months[0].annualContributionKWh.private='0','Wrong sum');bad(x=>x.energy.plants[0].actual2025GWh=0,'Measured generation cannot be silently ignored');bad(x=>x.livestock.datasets[1].fields.push(x.livestock.datasets[1].fields[0]),'Duplicate field');bad(x=>x.population.totalReference.value++,'Population mismatch');bad(x=>x.farm.region='9999','Region');bad(x=>x.electricity.totalKWh='0','Total');return n;
+}
+console.log('R66: '+verify(d,reconcilePhysical)+' controls passed');
