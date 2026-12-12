@@ -1,0 +1,16 @@
+{
+  "region": "4224",
+  "year": 2025,
+  "quarter": 4,
+  "table": "11616",
+  "source": "https://www.ssb.no/en/statbank/table/11616",
+  "status": "published-table-search-extract-manually-transcribed",
+  "apiVerified": false,
+  "counts": {
+    "resident": 515,
+    "incoming": 255,
+    "outgoing": 191,
+    "workplace": 579
+  },
+  "scope": "SSB published table indexed extract, column headers checked; raw API not yet retrieved."
+}

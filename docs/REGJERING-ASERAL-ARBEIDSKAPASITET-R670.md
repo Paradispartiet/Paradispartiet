@@ -1,0 +1,5 @@
+# R67 – arbeidskraftavstemming
+
+SSB 11616, fjerde kvartal 2025, indeksert publisert tabellrad og kolonneoverskrifter kontrollert: 515 bosatte sysselsatte, 255 innpendlere, 191 utpendlere og 579 sysselsatte etter arbeidssted. 324 bosatte arbeider i kommunen etter tabellens avgrensning. 44,041 % av arbeidsstedstotalen er innpendlere. Avvik mot R05s sekundærkilder beholdes (2, 2, -1). Ikke bland sektortotalen 580 med 579. API-råuttrekk gjenstår. Kilde: https://www.ssb.no/en/statbank/table/11616 ; https://www.ssb.no/kommunefakta/aseral .
+
+R092: 39,7 avtalte skoleårsverk, 34,4 ekskl. lange fravær; forskjell 5,3 årsverk, ikke målt fraværstid. 12 barnehageårsverk, 10 grunnbemanning. 31 omsorgsårsverk; valgte avrundede yrkeskategorier summerer til 30, ikke dokumentert manglende årsverk. Ingen sum på tvers av registre. Ingen ledig arbeidstid, autorisasjon, faktisk vaktdekning eller minimumsuke utledes. Neste kildeuttrekk: SSB 12540 (arbeidstidsgrupper), 11615 (utdanning), 11617 (næringspendling), 13472 (sektor). 19 isolerte kontroller. Nettleser/UI gjenstår.
