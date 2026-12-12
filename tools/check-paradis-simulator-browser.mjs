@@ -680,6 +680,9 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.waitForFunction(()=>document.querySelector('#national-calibration-status').textContent.startsWith('21 nasjonale')||document.querySelector('#national-calibration-status').textContent.startsWith('Kildekontroll feilet'));
    assert.ok((await page.locator('#national-calibration-status').textContent()).startsWith('21 nasjonale'));
    assert.equal(await page.locator('#national-calibration-result > details').count(),3);
+   await page.waitForFunction(()=>document.querySelector('#primary-calibration-status').textContent.startsWith('42/42')||document.querySelector('#primary-calibration-status').textContent.startsWith('Kildekontroll feilet'));
+   assert.ok((await page.locator('#primary-calibration-status').textContent()).startsWith('42/42'));
+   assert.equal(await page.locator('#primary-calibration-result > details').count(),3);
    await page.locator('#range-work-calculate').click();
    assert.ok((await page.locator('#range-work-result').textContent()).includes('Bekreft'));
    await page.locator('#candidate-compare').click();

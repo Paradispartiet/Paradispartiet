@@ -1,0 +1,21 @@
+name: Åseral primærkalibrering R65
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-primary-calibration*.mjs'
+      - 'tests/paradis-aseral-primary-calibration.test.mjs'
+      - 'docs/REGJERING-ASERAL-KALIBRERINGSUTTREKK-R650.json'
+      - '.github/workflows/aseral-primaerkalibrering-r650.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-aseral-primary-calibration*.mjs'
+      - 'tests/paradis-aseral-primary-calibration.test.mjs'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-primary-calibration.test.mjs
