@@ -1,0 +1,3740 @@
+{
+  "version": 1,
+  "status": "validated-import-log-numeric-snapshot",
+  "year": 2025,
+  "runId": 49021761016,
+  "jobId": 150784809952,
+  "artifactId": 16637956308,
+  "artifactDigest": "sha256:73446ea992e7d55865a3bd5e396501c7028fec96688ca90590f6dd4703460666",
+  "rawArtifactIndependentlyDownloaded": false,
+  "tables": {
+    "09174": {
+      "cells": 4720,
+      "numeric": 1648,
+      "missing": 3072,
+      "sha256": "4869578cbf089430744de25fd15699bf6e35f68d2a81b5e900b18eac71f30768"
+    },
+    "05940": {
+      "cells": 84,
+      "numeric": 84,
+      "missing": 0,
+      "sha256": "776ad1dc04006b3c506302b42fca04062bdc873107a4c2184f81dc61ec6440dd"
+    }
+  },
+  "codes": {
+    "all": "nr23_6",
+    "farm": "pub2X01_02",
+    "fish": "pub2X03",
+    "industry": "nr23ind",
+    "food": "pub2X10_12",
+    "repair": "pub2X33",
+    "power": "pub2X35",
+    "water": "pub2X36_39",
+    "construction": "pub2X41_43",
+    "retail": "pub2X45_47",
+    "transport": "pub2X49A_52",
+    "post": "pub2X53",
+    "hospitality": "pub2X55_56",
+    "ict": "pub2X58_63",
+    "administration": "pub2X84",
+    "education": "pub2X85",
+    "health": "pub2X86_88",
+    "culture": "pub2X90_97",
+    "government": "nr24_5",
+    "municipal": "nr25_",
+    "defence": "nr2482",
+    "careKindergarten": "A38NP2X87_88",
+    "healthServices": "A38NP2X86"
+  },
+  "rows": [
+    {
+      "table": "09174",
+      "index": 8,
+      "codes": {
+        "NACE": "nr23_6",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Totalt for næringer",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 2632.5,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 10,
+      "codes": {
+        "NACE": "nr23_6",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Totalt for næringer",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 2501.4,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 12,
+      "codes": {
+        "NACE": "nr23_6",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Totalt for næringer",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 4176,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 14,
+      "codes": {
+        "NACE": "nr23_6",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Totalt for næringer",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 3926.9,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 28,
+      "codes": {
+        "NACE": "pub2X01_02",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Jordbruk og skogbruk",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 40.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 30,
+      "codes": {
+        "NACE": "pub2X01_02",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Jordbruk og skogbruk",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 15.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 32,
+      "codes": {
+        "NACE": "pub2X01_02",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Jordbruk og skogbruk",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 80.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 34,
+      "codes": {
+        "NACE": "pub2X01_02",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Jordbruk og skogbruk",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 24.7,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 48,
+      "codes": {
+        "NACE": "pub2X03",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Fiske, fangst og akvakultur",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 21.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 50,
+      "codes": {
+        "NACE": "pub2X03",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Fiske, fangst og akvakultur",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 14.7,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 52,
+      "codes": {
+        "NACE": "pub2X03",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Fiske, fangst og akvakultur",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 38.8,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 54,
+      "codes": {
+        "NACE": "pub2X03",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Fiske, fangst og akvakultur",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 24.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 148,
+      "codes": {
+        "NACE": "nr23ind",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Industri",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 220.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 150,
+      "codes": {
+        "NACE": "nr23ind",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Industri",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 217.5,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 152,
+      "codes": {
+        "NACE": "nr23ind",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Industri",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 360.9,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 154,
+      "codes": {
+        "NACE": "nr23ind",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Industri",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 355.9,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 168,
+      "codes": {
+        "NACE": "pub2X10_12",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬ Nærings-, drikkevare- og tobakksindustri",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 49,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 170,
+      "codes": {
+        "NACE": "pub2X10_12",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬ Nærings-, drikkevare- og tobakksindustri",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 48.7,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 172,
+      "codes": {
+        "NACE": "pub2X10_12",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬ Nærings-, drikkevare- og tobakksindustri",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 80.5,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 174,
+      "codes": {
+        "NACE": "pub2X10_12",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬ Nærings-, drikkevare- og tobakksindustri",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 80.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 408,
+      "codes": {
+        "NACE": "pub2X33",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬ Reparasjon og installasjon av maskiner og utstyr",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 21.8,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 410,
+      "codes": {
+        "NACE": "pub2X33",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬ Reparasjon og installasjon av maskiner og utstyr",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 21.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 412,
+      "codes": {
+        "NACE": "pub2X33",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬ Reparasjon og installasjon av maskiner og utstyr",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 36.5,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 414,
+      "codes": {
+        "NACE": "pub2X33",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬ Reparasjon og installasjon av maskiner og utstyr",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 35.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 428,
+      "codes": {
+        "NACE": "pub2X35",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Elektrisitets-, gass- og varmtvannsforsyning",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 18.8,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 430,
+      "codes": {
+        "NACE": "pub2X35",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Elektrisitets-, gass- og varmtvannsforsyning",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 18.8,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 432,
+      "codes": {
+        "NACE": "pub2X35",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Elektrisitets-, gass- og varmtvannsforsyning",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 30.7,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 434,
+      "codes": {
+        "NACE": "pub2X35",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Elektrisitets-, gass- og varmtvannsforsyning",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 30.7,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 448,
+      "codes": {
+        "NACE": "pub2X36_39",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Vannforsyning, avløp og renovasjon",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 19.6,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 450,
+      "codes": {
+        "NACE": "pub2X36_39",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Vannforsyning, avløp og renovasjon",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 19.6,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 452,
+      "codes": {
+        "NACE": "pub2X36_39",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Vannforsyning, avløp og renovasjon",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 32.3,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 454,
+      "codes": {
+        "NACE": "pub2X36_39",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Vannforsyning, avløp og renovasjon",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 32.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 468,
+      "codes": {
+        "NACE": "pub2X41_43",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Bygge- og anleggsvirksomhet",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 236.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 470,
+      "codes": {
+        "NACE": "pub2X41_43",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Bygge- og anleggsvirksomhet",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 222.4,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 472,
+      "codes": {
+        "NACE": "pub2X41_43",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Bygge- og anleggsvirksomhet",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 380.7,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 474,
+      "codes": {
+        "NACE": "pub2X41_43",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Bygge- og anleggsvirksomhet",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 355.7,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 488,
+      "codes": {
+        "NACE": "pub2X45_47",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Varehandel og reparasjon av motorvogner",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 278.5,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 490,
+      "codes": {
+        "NACE": "pub2X45_47",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Varehandel og reparasjon av motorvogner",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 274.3,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 492,
+      "codes": {
+        "NACE": "pub2X45_47",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Varehandel og reparasjon av motorvogner",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 446.8,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 494,
+      "codes": {
+        "NACE": "pub2X45_47",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Varehandel og reparasjon av motorvogner",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 439.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 548,
+      "codes": {
+        "NACE": "pub2X49A_52",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Transport utenom utenriks sjøfart",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 115.3,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 550,
+      "codes": {
+        "NACE": "pub2X49A_52",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Transport utenom utenriks sjøfart",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 106.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 552,
+      "codes": {
+        "NACE": "pub2X49A_52",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Transport utenom utenriks sjøfart",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 185.4,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 554,
+      "codes": {
+        "NACE": "pub2X49A_52",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Transport utenom utenriks sjøfart",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 169,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 568,
+      "codes": {
+        "NACE": "pub2X53",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Post og distribusjonsvirksomhet",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 13.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 570,
+      "codes": {
+        "NACE": "pub2X53",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Post og distribusjonsvirksomhet",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 12.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 572,
+      "codes": {
+        "NACE": "pub2X53",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Post og distribusjonsvirksomhet",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 20.9,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 574,
+      "codes": {
+        "NACE": "pub2X53",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Post og distribusjonsvirksomhet",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 19.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 588,
+      "codes": {
+        "NACE": "pub2X55_56",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Overnattings- og serveringsvirksomhet",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 83.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 590,
+      "codes": {
+        "NACE": "pub2X55_56",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Overnattings- og serveringsvirksomhet",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 81.6,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 592,
+      "codes": {
+        "NACE": "pub2X55_56",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Overnattings- og serveringsvirksomhet",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 132,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 594,
+      "codes": {
+        "NACE": "pub2X55_56",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Overnattings- og serveringsvirksomhet",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 129.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 608,
+      "codes": {
+        "NACE": "pub2X58_63",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Informasjon og kommunikasjon",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 111.9,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 610,
+      "codes": {
+        "NACE": "pub2X58_63",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Informasjon og kommunikasjon",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 108.9,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 612,
+      "codes": {
+        "NACE": "pub2X58_63",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Informasjon og kommunikasjon",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 186.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 614,
+      "codes": {
+        "NACE": "pub2X58_63",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Informasjon og kommunikasjon",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 180.7,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 728,
+      "codes": {
+        "NACE": "pub2X84",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Offentlig administrasjon og forsvar",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 210.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 730,
+      "codes": {
+        "NACE": "pub2X84",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Offentlig administrasjon og forsvar",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 210.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 732,
+      "codes": {
+        "NACE": "pub2X84",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Offentlig administrasjon og forsvar",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 330,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 734,
+      "codes": {
+        "NACE": "pub2X84",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Offentlig administrasjon og forsvar",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 330,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 748,
+      "codes": {
+        "NACE": "pub2X85",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Undervisning",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 214.8,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 750,
+      "codes": {
+        "NACE": "pub2X85",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Undervisning",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 210.8,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 752,
+      "codes": {
+        "NACE": "pub2X85",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Undervisning",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 319.6,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 754,
+      "codes": {
+        "NACE": "pub2X85",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Undervisning",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 312.3,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 768,
+      "codes": {
+        "NACE": "pub2X86_88",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Helse- og omsorgstjenester",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 540.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 770,
+      "codes": {
+        "NACE": "pub2X86_88",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Helse- og omsorgstjenester",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 516.3,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 772,
+      "codes": {
+        "NACE": "pub2X86_88",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Helse- og omsorgstjenester",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 803.5,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 774,
+      "codes": {
+        "NACE": "pub2X86_88",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Helse- og omsorgstjenester",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 762,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 788,
+      "codes": {
+        "NACE": "pub2X90_97",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Kultur, underholdning og annen tjenesteyting",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 96.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 790,
+      "codes": {
+        "NACE": "pub2X90_97",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Kultur, underholdning og annen tjenesteyting",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 79.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 792,
+      "codes": {
+        "NACE": "pub2X90_97",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Kultur, underholdning og annen tjenesteyting",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 156.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 794,
+      "codes": {
+        "NACE": "pub2X90_97",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Kultur, underholdning og annen tjenesteyting",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 125.4,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 828,
+      "codes": {
+        "NACE": "nr24_5",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬ Offentlig forvaltning",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 820.4,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 830,
+      "codes": {
+        "NACE": "nr24_5",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬ Offentlig forvaltning",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 820.4,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 832,
+      "codes": {
+        "NACE": "nr24_5",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬ Offentlig forvaltning",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 1228.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 834,
+      "codes": {
+        "NACE": "nr24_5",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬ Offentlig forvaltning",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 1228.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 888,
+      "codes": {
+        "NACE": "nr2482",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬¬¬ Forsvar",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 34.3,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 890,
+      "codes": {
+        "NACE": "nr2482",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬¬¬ Forsvar",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 34.3,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 892,
+      "codes": {
+        "NACE": "nr2482",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬¬¬ Forsvar",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 55.7,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 894,
+      "codes": {
+        "NACE": "nr2482",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬¬¬ Forsvar",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 55.7,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 908,
+      "codes": {
+        "NACE": "nr25_",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬¬ Kommuneforvaltning",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 500.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 910,
+      "codes": {
+        "NACE": "nr25_",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬¬ Kommuneforvaltning",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 500.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 912,
+      "codes": {
+        "NACE": "nr25_",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬¬ Kommuneforvaltning",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 728.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 914,
+      "codes": {
+        "NACE": "nr25_",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "¬¬ Kommuneforvaltning",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 728.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 1528,
+      "codes": {
+        "NACE": "A38NP2X86",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Helsetjenester",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 216.4,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 1530,
+      "codes": {
+        "NACE": "A38NP2X86",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Helsetjenester",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 193.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 1532,
+      "codes": {
+        "NACE": "A38NP2X86",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Helsetjenester",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 333.5,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 1534,
+      "codes": {
+        "NACE": "A38NP2X86",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Helsetjenester",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 293.1,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 1548,
+      "codes": {
+        "NACE": "A38NP2X87_88",
+        "ContentsCode": "SysselsattNorm",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Pleie- og omsorgstjenester, barnehager og SFO",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere og selvstendige (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 323.8,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 1550,
+      "codes": {
+        "NACE": "A38NP2X87_88",
+        "ContentsCode": "SysselsatteNormL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Pleie- og omsorgstjenester, barnehager og SFO",
+        "ContentsCode": "Årsverk, heltidsekvivalenter, for lønnstakere (1 000 årsverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "1 000 årsverk",
+        "decimals": 1
+      },
+      "value": 323.2,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 1552,
+      "codes": {
+        "NACE": "A38NP2X87_88",
+        "ContentsCode": "Timeverk",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Pleie- og omsorgstjenester, barnehager og SFO",
+        "ContentsCode": "Utførte timeverk for lønnstakere og selvstendige (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 470,
+      "status": null
+    },
+    {
+      "table": "09174",
+      "index": 1554,
+      "codes": {
+        "NACE": "A38NP2X87_88",
+        "ContentsCode": "TimeverkL",
+        "Tid": "2025"
+      },
+      "labels": {
+        "NACE": "Pleie- og omsorgstjenester, barnehager og SFO",
+        "ContentsCode": "Utførte timeverk for lønnstakere (mill. timeverk)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "mill. timeverk",
+        "decimals": 1
+      },
+      "value": 468.9,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 0,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "111",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Enebolig",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 5,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 1,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "111",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Enebolig",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 3,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 2,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "111",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Enebolig",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 1475,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 3,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "111",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Enebolig",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 921,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 4,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "112",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Enebolig med hybelleilighet, sokkelleilighet o.l.",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 5,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "112",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Enebolig med hybelleilighet, sokkelleilighet o.l.",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 6,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "112",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Enebolig med hybelleilighet, sokkelleilighet o.l.",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 7,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "112",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Enebolig med hybelleilighet, sokkelleilighet o.l.",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 8,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "113",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Våningshus",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 9,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "113",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Våningshus",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 10,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "113",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Våningshus",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 11,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "113",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Våningshus",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 12,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "121",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Del av tomannsbolig, vertikaldelt",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 13,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "121",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Del av tomannsbolig, vertikaldelt",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 14,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "121",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Del av tomannsbolig, vertikaldelt",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 15,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "121",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Del av tomannsbolig, vertikaldelt",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 16,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "122",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Tomannsbolig, horisontaldelt",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 17,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "122",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Tomannsbolig, horisontaldelt",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 18,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "122",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Tomannsbolig, horisontaldelt",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 19,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "122",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Tomannsbolig, horisontaldelt",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 20,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "123",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Del av våninghus  tomannsbustad, vertikaltdelt",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 21,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "123",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Del av våninghus  tomannsbustad, vertikaltdelt",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 22,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "123",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Del av våninghus  tomannsbustad, vertikaltdelt",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 23,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "123",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Del av våninghus  tomannsbustad, vertikaltdelt",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 24,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "124",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Våningshus tomannsbolig, horisontaltdelt",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 25,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "124",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Våningshus tomannsbolig, horisontaltdelt",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 26,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "124",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Våningshus tomannsbolig, horisontaltdelt",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 27,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "124",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Våningshus tomannsbolig, horisontaltdelt",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 28,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "131",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Rekkehus",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 29,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "131",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Rekkehus",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 30,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "131",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Rekkehus",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 31,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "131",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Rekkehus",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 32,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "133",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Kjedehus inkl.atriumhus",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 33,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "133",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Kjedehus inkl.atriumhus",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 34,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "133",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Kjedehus inkl.atriumhus",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 35,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "133",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Kjedehus inkl.atriumhus",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 36,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "135",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Terrassehus",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 37,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "135",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Terrassehus",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 38,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "135",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Terrassehus",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 39,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "135",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Terrassehus",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 40,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "136",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Andre småhus med 3 boliger eller flere",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 41,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "136",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Andre småhus med 3 boliger eller flere",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 42,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "136",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Andre småhus med 3 boliger eller flere",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 43,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "136",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Andre småhus med 3 boliger eller flere",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 44,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "141",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Store frittliggende boligbygg på 2 etasjer",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 45,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "141",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Store frittliggende boligbygg på 2 etasjer",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 4,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 46,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "141",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Store frittliggende boligbygg på 2 etasjer",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 47,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "141",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Store frittliggende boligbygg på 2 etasjer",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 341,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 48,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "142",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Store frittliggende boligbygg på 3 og 4 etasjer",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 49,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "142",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Store frittliggende boligbygg på 3 og 4 etasjer",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 50,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "142",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Store frittliggende boligbygg på 3 og 4 etasjer",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 51,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "142",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Store frittliggende boligbygg på 3 og 4 etasjer",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 52,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "143",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Store frittliggende boligbygg på 5 etasjer eller over",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 53,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "143",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Store frittliggende boligbygg på 5 etasjer eller over",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 54,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "143",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Store frittliggende boligbygg på 5 etasjer eller over",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 55,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "143",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Store frittliggende boligbygg på 5 etasjer eller over",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 56,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "144",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Stort sammenbygd boligbygg på 2 etasjer",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 57,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "144",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Stort sammenbygd boligbygg på 2 etasjer",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 58,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "144",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Stort sammenbygd boligbygg på 2 etasjer",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 59,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "144",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Stort sammenbygd boligbygg på 2 etasjer",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 60,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "145",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Stort sammenbygd boligbygg på 3 og 4 etasjer",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 61,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "145",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Stort sammenbygd boligbygg på 3 og 4 etasjer",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 62,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "145",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Stort sammenbygd boligbygg på 3 og 4 etasjer",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 63,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "145",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Stort sammenbygd boligbygg på 3 og 4 etasjer",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 64,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "146",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Stort sammenbygd boligbygg på 5 etasjer eller over",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 65,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "146",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Stort sammenbygd boligbygg på 5 etasjer eller over",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 66,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "146",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Stort sammenbygd boligbygg på 5 etasjer eller over",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 67,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "146",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Stort sammenbygd boligbygg på 5 etasjer eller over",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 68,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "151",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Bo- og servicesenter",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 69,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "151",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Bo- og servicesenter",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 70,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "151",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Bo- og servicesenter",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 71,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "151",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Bo- og servicesenter",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 72,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "152",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Studenthjem/studentboliger",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 73,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "152",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Studenthjem/studentboliger",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 74,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "152",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Studenthjem/studentboliger",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 75,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "152",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Studenthjem/studentboliger",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 76,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "159",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Annen bygning for bofellesskap",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 77,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "159",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Annen bygning for bofellesskap",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 78,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "159",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Annen bygning for bofellesskap",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 79,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "159",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Annen bygning for bofellesskap",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 80,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "000",
+        "ContentsCode": "Igangsatte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Andre bygg enn boligbygg",
+        "ContentsCode": "Igangsettingstillatelser boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 81,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "000",
+        "ContentsCode": "Fullforte",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Andre bygg enn boligbygg",
+        "ContentsCode": "Fullførte boliger",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "boliger",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 82,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "000",
+        "ContentsCode": "BruksarealIgang",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Andre bygg enn boligbygg",
+        "ContentsCode": "Igangsettingstillatelser bruksareal til boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    },
+    {
+      "table": "05940",
+      "index": 83,
+      "codes": {
+        "Region": "4224",
+        "Byggeareal": "000",
+        "ContentsCode": "BruksarealFullfort",
+        "Tid": "2025"
+      },
+      "labels": {
+        "Region": "Åseral",
+        "Byggeareal": "Andre bygg enn boligbygg",
+        "ContentsCode": "Bruksareal fullførte boliger (m²)",
+        "Tid": "2025"
+      },
+      "unit": {
+        "base": "m²",
+        "decimals": 0
+      },
+      "value": 0,
+      "status": null
+    }
+  ],
+  "actualLocalWorkMinutes": null
+}
