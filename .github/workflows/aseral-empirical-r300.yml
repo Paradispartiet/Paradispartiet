@@ -1,0 +1,20 @@
+name: Åseral empiriske balanser R27–R30
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-empirical*.mjs'
+      - 'tests/paradis-aseral-empirical.test.mjs'
+      - '.github/workflows/aseral-empirical-r300.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-aseral-empirical*.mjs'
+      - 'tests/paradis-aseral-empirical.test.mjs'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-empirical.test.mjs
