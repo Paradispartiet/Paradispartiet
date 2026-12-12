@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "status": "historical-financing-assumptions-not-observed-work",
+  "period": "2019–2022",
+  "source": "https://www.helsedirektoratet.no/tema/sykehjem-og-hjemmetjenester/statlig-finansiering-av-omsorgstjenester/Finansieringsmodell%20for%20omsorgstjenester%202019-2022.pdf/_/attachment/inline/8bb06cf5-7a41-4b36-a7b8-e7b88575bcb8%3A4658ad3583a17bbee5ba3d019e2aed4881c11fd9/Finansieringsmodell%20for%20omsorgstjenester%202019-2022.pdf",
+  "locator": "6.2.4, s.20; 6.2.5, s.21",
+  "directShare": [
+    0.5,
+    0.6,
+    1
+  ],
+  "limitation": "Finansieringsforutsetninger, ikke observerte andeler. 60 % gjelder ambulerende helsetjenester dag/kveld i tabell 7; 50–100 % varierer med tjeneste. Vedtakstid kan avvike fra utført tid, og bemanning per bruker kan variere. Bruk bare som hypotetiske sammenligninger.",
+  "actualWorkMinutes": null
+}

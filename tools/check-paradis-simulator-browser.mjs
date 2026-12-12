@@ -647,6 +647,11 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.locator('#work-benchmark-calculate').click();
    assert.ok((await page.locator('#work-benchmark-result').textContent()).includes('Bekreft'));
    assert.equal(await page.locator('#work-benchmark-fields > details').count(),6);
+   await page.waitForFunction(()=>document.querySelector('#range-work-status').textContent.startsWith('49 oppgaver')||document.querySelector('#range-work-status').textContent.startsWith('Kildekontroll feilet'));
+   assert.ok((await page.locator('#range-work-status').textContent()).startsWith('49 oppgaver'));
+   assert.equal(await page.locator('[data-range-task]').count(),49);
+   await page.locator('#range-work-calculate').click();
+   assert.ok((await page.locator('#range-work-result').textContent()).includes('Bekreft'));
    await page.locator('#candidate-compare').click();
    assert.ok((await page.locator('#candidate-result').textContent()).includes('2–50'));
    await page.locator('#society-resource-calculate').click();
