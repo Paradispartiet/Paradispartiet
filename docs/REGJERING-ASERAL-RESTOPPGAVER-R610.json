@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "status": "context-and-explicit-scenarios",
+  "year": 2025,
+  "checked": "2026-12-12",
+  "defence": {
+    "fte": 24281,
+    "population": 5594340,
+    "source": "https://www.forsvaret.no/om-forsvaret/forsvaret-i-tall",
+    "populationSource": "https://www.ssb.no/statbank/table/10516/",
+    "scope": "Utførte årsverk i Forsvaret, eksklusive førstegangstjeneste, lærlinger og studenter. Ikke hele forsvarssektoren. Befolkningsfordeling og timer per årsverk er hypotetiske, ikke lokal allokering."
+  },
+  "digital": {
+    "source": "https://www.aseral.kommune.no/aktuelt/last-ned-kommuneappen-for-a-folgje-med.2450.aspx",
+    "scope": "Felles anskaffelse gjennom DDV og lokalt innhold. Ingen kilde for leverandørens utviklings- eller driftstimer."
+  },
+  "transport": {
+    "source": "https://www.aseral.kommune.no/tenester/helse-og-omsorg/okonomi-og-sosiale-tenester/tilrettelagt-transport-tt/",
+    "scope": "Tilrettelagt transport finnes; ikke lokalt antall brukere, turer eller sjåførtimer."
+  },
+  "actualWorkMinutes": null
+}
