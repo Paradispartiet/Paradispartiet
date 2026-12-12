@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "region": "4224",
+  "year": "2025",
+  "status": "source-plan-not-extracted",
+  "targets": [
+    {
+      "table": "11787",
+      "purpose": "Vannverk og vannleveranser; kontroll mot R102",
+      "url": "https://www.ssb.no/statbank/table/11787/"
+    },
+    {
+      "table": "11786",
+      "purpose": "Kommunal vannforsyning, supplerende nøkkeltall",
+      "url": "https://www.ssb.no/statbank/table/11786/"
+    },
+    {
+      "table": "13143",
+      "purpose": "Ledningsnett og tilknytning, drikkevann",
+      "url": "https://www.ssb.no/statbank/table/13143/"
+    },
+    {
+      "table": "13144",
+      "purpose": "Ledningsnett og tilknytning, avløp",
+      "url": "https://www.ssb.no/statbank/table/13144/"
+    },
+    {
+      "table": "11793",
+      "purpose": "Rens og rensekrav, kommunalt avløp",
+      "url": "https://www.ssb.no/statbank/table/11793/"
+    },
+    {
+      "table": "09594",
+      "purpose": "Arealbruk og arealressurser",
+      "url": "https://www.ssb.no/statbank/table/09594/"
+    }
+  ],
+  "actualWorkMinutes": null,
+  "physicalSupply": null
+}
