@@ -1,0 +1,401 @@
+{
+  "version": 1,
+  "status": "manual-scenario-quality-review-not-source-reverification",
+  "entries": [
+    {
+      "id": "home-care",
+      "quantityBasis": "local-2025",
+      "timeBasis": "external-time-reference"
+    },
+    {
+      "id": "gp",
+      "quantityBasis": "local-2025",
+      "timeBasis": "external-time-reference"
+    },
+    {
+      "id": "teacher",
+      "quantityBasis": "local-2025",
+      "timeBasis": "external-time-reference"
+    },
+    {
+      "id": "school-cleaning",
+      "quantityBasis": "local-2025",
+      "timeBasis": "external-time-reference"
+    },
+    {
+      "id": "practical-assistance",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "kindergarten-basic",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "meal-preparation",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "housing-applications",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "youth-center",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "social-cases",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "road-inspection",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "water-plant-check",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "sewer-plant-check",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "pump-maintenance",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "private-plan-review",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "institution-active",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "rehab-active",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "acute-active",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "care-review",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "private-care-credit",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "fire-allocated",
+      "quantityBasis": "local-2025",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "library-open",
+      "quantityBasis": "local-other-year",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "washer-manufacturing",
+      "quantityBasis": "local-other-year",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "washer-repair",
+      "quantityBasis": "local-other-year",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "residential-network",
+      "quantityBasis": "local-other-year",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "potato-supply",
+      "quantityBasis": "scaled-reference",
+      "timeBasis": "provisional-factor"
+    },
+    {
+      "id": "seafood-supply",
+      "quantityBasis": "scaled-reference",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "produce-receipt",
+      "quantityBasis": "scaled-reference",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "bus-allocation",
+      "quantityBasis": "scaled-reference",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "upper-school",
+      "quantityBasis": "scaled-reference",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "produce-freight",
+      "quantityBasis": "scaled-reference",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "somatic-contact",
+      "quantityBasis": "scaled-reference",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "waste-handling",
+      "quantityBasis": "scaled-reference",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "food-waste-review",
+      "quantityBasis": "scaled-reference",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "defence-share",
+      "quantityBasis": "scaled-reference",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "produce-customer",
+      "quantityBasis": "design-only",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "digital-support",
+      "quantityBasis": "design-only",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "monthly-accounts",
+      "quantityBasis": "design-only",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "common-room",
+      "quantityBasis": "design-only",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "assortment-review",
+      "quantityBasis": "design-only",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "adult-course",
+      "quantityBasis": "design-only",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "accessible-transport",
+      "quantityBasis": "design-only",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "shared-software",
+      "quantityBasis": "design-only",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "shared-cloud",
+      "quantityBasis": "design-only",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "participant-coordination",
+      "quantityBasis": "design-only",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "credited-learning",
+      "quantityBasis": "design-only",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "independent-review",
+      "quantityBasis": "design-only",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "external-evaluation",
+      "quantityBasis": "design-only",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "housing-build",
+      "quantityBasis": "local-secondary",
+      "timeBasis": "assumed-factor"
+    },
+    {
+      "id": "council-participation",
+      "quantityBasis": "local-term",
+      "timeBasis": "assumed-factor"
+    }
+  ],
+  "risks": [
+    {
+      "id": "care-indirect",
+      "components": [
+        "home-care",
+        "practical-assistance",
+        "care-review"
+      ],
+      "hold": [
+        "care-review"
+      ],
+      "reason": "Indirekte brukertid kan allerede inkludere planarbeid. Kontroller aktiv tid per aktivitet og vakt før separat planarbeid legges til."
+    },
+    {
+      "id": "care-kitchen",
+      "components": [
+        "meal-preparation",
+        "home-care",
+        "practical-assistance"
+      ],
+      "hold": [
+        "meal-preparation"
+      ],
+      "reason": "Felles kjøkken- og hjemmetjenestearbeid kan være inkludert i indirekte tid. Skill tilberedning, levering og pleie i arbeidsloggen."
+    },
+    {
+      "id": "care-duty",
+      "components": [
+        "institution-active",
+        "rehab-active",
+        "acute-active"
+      ],
+      "hold": [],
+      "reason": "Tjenestedøgn er disjunkte, men faktisk felles vakt, samtidighet og reserve er ikke avstemt. Ikke legg dedikert døgnvakt oppå aktiv tid."
+    },
+    {
+      "id": "water-pump",
+      "components": [
+        "water-plant-check",
+        "sewer-plant-check",
+        "pump-maintenance"
+      ],
+      "hold": [
+        "pump-maintenance"
+      ],
+      "reason": "Tilsyn av pumpestasjoner kan inngå i anleggsrunden; skill fysisk objekt og tid per runde."
+    },
+    {
+      "id": "learning-room-support",
+      "components": [
+        "library-open",
+        "digital-support",
+        "adult-course",
+        "common-room"
+      ],
+      "hold": [
+        "digital-support",
+        "adult-course",
+        "common-room"
+      ],
+      "reason": "Aktive oppdrag kan utføres under allerede bemannet åpningstid; avstem sted, vakt og separat personinnsats."
+    },
+    {
+      "id": "retail-shift",
+      "components": [
+        "produce-receipt",
+        "produce-customer",
+        "food-waste-review"
+      ],
+      "hold": [
+        "food-waste-review"
+      ],
+      "reason": "Mottak, utlevering og sortering kan dele samme bemanning; mål oppgaver, ikke dobbelttell eventuell samlet vakt."
+    },
+    {
+      "id": "software-service",
+      "components": [
+        "shared-software",
+        "shared-cloud",
+        "digital-support"
+      ],
+      "hold": [],
+      "reason": "Skill utvikling, produksjonsdrift og brukerstøtte i leverandørens arbeidsregnskap."
+    },
+    {
+      "id": "care-credit",
+      "components": [
+        "private-care-credit",
+        "home-care",
+        "practical-assistance"
+      ],
+      "hold": [
+        "private-care-credit"
+      ],
+      "reason": "Tildelt omsorgsstønad er ikke godkjent innsats; avstem privat/kommunal omsorg og samme tidsintervall."
+    },
+    {
+      "id": "learning-credit",
+      "components": [
+        "credited-learning",
+        "adult-course",
+        "teacher",
+        "upper-school"
+      ],
+      "hold": [
+        "credited-learning"
+      ],
+      "reason": "Deltakerarbeid og instruktørarbeid er ulike personer, men godskriving og overlapper med andre bidrag må verifiseres."
+    },
+    {
+      "id": "coordination",
+      "components": [
+        "participant-coordination",
+        "social-cases",
+        "monthly-accounts",
+        "care-review"
+      ],
+      "hold": [
+        "participant-coordination"
+      ],
+      "reason": "Skille deltakeroppfølging, faglig oppfølging og regnskap; kommunale årsverk er kun separat kontekst."
+    },
+    {
+      "id": "product-cycle",
+      "components": [
+        "washer-manufacturing",
+        "washer-repair"
+      ],
+      "hold": [],
+      "reason": "Reparasjoner og utskifting må gjelde adskilte hendelser; levetid og reparasjonsfrekvens må avstemmes i kohortregnskap."
+    },
+    {
+      "id": "shared-transport",
+      "components": [
+        "bus-allocation",
+        "accessible-transport",
+        "produce-freight"
+      ],
+      "hold": [
+        "accessible-transport"
+      ],
+      "reason": "Person- og vareoppdrag og lokal/ekstern tidsfordeling må skilles; ingen dokumentert ruteplan."
+    }
+  ],
+  "actualWorkMinutes": null
+}

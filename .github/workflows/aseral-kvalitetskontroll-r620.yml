@@ -1,0 +1,22 @@
+name: Åseral kvalitetskontroll R62
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-quality-trial*.mjs'
+      - 'paradis-aseral-remaining-trial.mjs'
+      - 'tests/paradis-aseral-quality-trial.test.mjs'
+      - 'docs/REGJERING-ASERAL-KVALITETSKONTROLL-R620.json'
+      - '.github/workflows/aseral-kvalitetskontroll-r620.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-aseral-quality-trial*.mjs'
+      - 'tests/paradis-aseral-quality-trial.test.mjs'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-remaining-trial.test.mjs && node tests/paradis-aseral-quality-trial.test.mjs
