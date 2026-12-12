@@ -1,0 +1,12 @@
+import {calibrateAseral,registers} from './paradis-aseral-calibration.mjs';
+const el=id=>document.getElementById(id),make=(t,s)=>{const e=document.createElement(t);e.textContent=s;return e;},fmt=v=>v.toLocaleString('nb-NO',{maximumFractionDigits:2});
+(async()=>{try{
+ const d=Object.fromEntries(await Promise.all(Object.entries(registers).map(async([k,p])=>{const r=await fetch('docs/'+p);if(!r.ok)throw Error(p);return [k,await r.json()]})));
+ const r=calibrateAseral(d),out=el('calibration-result'),s=r.school,k=r.kindergarten,c=r.care;
+ const section=(t,lines)=>{const a=make('details','');a.append(make('summary',t));for(const l of lines)a.append(make('p',l));out.append(a);};
+ section('Grunnskole',[fmt(s.teacher)+' lærerårsverk; '+fmt(s.assistants)+' assistentårsverk; '+fmt(s.total)+' totalt og '+fmt(s.adjusted)+' eksklusive lange fravær.',fmt(s.ordinary)+' ordinære årstimer; '+fmt(s.teacherContractProxy)+' timer som kontraktsproxy.',...s.ordinaryScenarios.map(x=>fmt(x.annualTeaching)+' undervisningstimer per årsramme → '+fmt(x.annualHours)+' kontraktstimer for ordinær delkomponent'),'GSI og registerbaserte årsverk har ulike datagrunnlag. Ikke additive.']);
+ section('Barnehage',[fmt(k.basic)+' grunnbemanningsårsverk; '+fmt(k.total)+' totale årsverk; '+fmt(k.normFte)+' beregnet normårsverk.', 'Illustrativ grunnbemanning: '+k.basicScenario.map(fmt).join(' / ')+' t; total: '+k.totalScenario.map(fmt).join(' / ')+' t. Ikke additive.']);
+ section('Omsorg',[fmt(c.selected)+' tildelte timer for valgte hjemmetjenester og praktisk bistand; '+fmt(c.allServiceHours)+' rapportert alle tjenester.',fmt(c.careFte)+' omsorgsårsverk; '+fmt(c.broader)+' bredere kommunal gruppe.', 'Illustrativt omsorgsårsverk: '+c.fteScenario.map(fmt).join(' / ')+' t. Vedtakstid og årsverk er ikke utførte timer. Restarbeid ikke beregnet.']);
+ section('Primærkilder under direkte import',['SSB 09174 – årsverk og utførte timeverk etter næring. Ingen faktor før uttrekk og kontroll.','SSB 05940 – fullførte boliger og bruksareal. Ingen arealverdi før uttrekk og kontroll.']);
+ el('calibration-status').textContent='Lokale referanser avstemt; ingen faktisk arbeidstid målt.';
+}catch(e){el('calibration-status').textContent='Kildekontroll feilet: '+e.message;}})();

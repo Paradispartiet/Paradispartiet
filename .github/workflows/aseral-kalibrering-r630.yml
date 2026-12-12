@@ -1,0 +1,32 @@
+name: Åseral kalibrering R63
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-calibration*.mjs'
+      - 'tests/paradis-aseral-calibration.test.mjs'
+      - 'tools/paradis_ssb_calibration_r630.py'
+      - 'tests/paradis_ssb_calibration_r630_test.py'
+      - '.github/workflows/aseral-kalibrering-r630.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-calibration.test.mjs
+      - run: python3 tests/paradis_ssb_calibration_r630_test.py
+  source-import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-aseral-kalibrering-r630'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/paradis_ssb_calibration_r630.py --output aseral-r630
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aseral-r630
+          path: aseral-r630/
+          retention-days: 30

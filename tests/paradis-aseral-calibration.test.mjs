@@ -1,0 +1,9 @@
+import {readFileSync} from 'node:fs';
+import {calibrateAseral,registers} from '../paradis-aseral-calibration.mjs';
+const d=Object.fromEntries(Object.entries(registers).map(([k,p])=>[k,JSON.parse(readFileSync(new URL('../docs/'+p,import.meta.url),'utf8'))]));
+function regression(run,d){let n=0;const ok=(v,m)=>{if(!v)throw Error(m);n++},r=run(d),near=(a,b)=>Math.abs(a-b)<1e-6;
+ok(r.school.teacher===24.6&&r.school.assistants===10.1,'fte');ok(r.school.total===39.7&&r.school.adjusted===34.4,'school total');ok(r.school.ordinary===12007&&r.school.individual===1140&&r.school.norwegian===912&&r.school.outside===2109,'school hours');ok(near(r.school.teacherContractProxy,41512.5),'contract');ok(r.school.ordinaryScenarios.length===5&&r.school.referenceSum===null,'no sum');
+ok(r.kindergarten.basic===10&&r.kindergarten.total===12,'kindergarten');ok(near(r.kindergarten.normFte,7.325925925925926),'norm');ok(r.kindergarten.otherFteDifference===2&&r.kindergarten.totalScenario[1]===20400,'total scenario');
+ok(r.care.home===9572&&r.care.practical===8625&&r.care.selected===18197,'care');ok(r.care.compensation===1031&&r.care.allServiceHours===24599,'care total');ok(r.care.careFte===31&&r.care.fteScenario[1]===52700,'care fte');ok(r.care.unlistedOrRoundedFte===1,'occupations');ok(r.care.broader===48.7&&r.care.broaderAdjusted===44.4,'broader');ok(r.care.rows.length===11&&r.care.unreconciledRemainder===null,'no residual');ok(r.housing.actualAreaM2===null&&r.national.hoursPerFte===null,'pending');ok(r.actualWorkMinutes===null&&r.verifiedMinimumHours===null&&r.overallFeasibility===null,'not actual');
+const bad=JSON.parse(JSON.stringify(d));bad.school.rows.find(x=>x.id==='school.teachers').unit.base='timer';let fail=false;try{run(bad)}catch{fail=true}ok(fail,'unit');return n;}
+console.log('R63: '+regression(calibrateAseral,d)+' kontroller bestått');
