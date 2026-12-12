@@ -1,0 +1,31 @@
+import {readFileSync} from 'node:fs';
+import {calculateTaskDemand} from '../paradis-task-demand.mjs';
+const m=JSON.parse(readFileSync(new URL('../docs/REGJERING-OPPGAVEREGISTER-1000.json',import.meta.url),'utf8'));
+function regression(calc,m){
+ let n=0;const ok=(v,s)=>{if(!v)throw Error(s);n++};
+ const plan=()=>({basis:'scenario',population:915,period:'2025',boundary:'Test',serviceSpec:'Same',disjointTime:true,completeBoundary:true,sameService:true,participantsPct:62,hoursPerWeek:12.5,weeks:52,rows:m.tasks.map(t=>({taskId:t.id,mode:'zero',zeroReason:'Synthetic test only',components:[]}))});
+ const component=(id,extra={})=>({id,label:'Synthetic',source:'Synthetic test',scopeNote:'Distinct test flow',method:'direct',purpose:'base',workLocation:'local',volume:null,volumeUnit:'',minutesPerUnit:null,coverageHours:null,simultaneousStaff:null,directHours:10,attributionPct:100,...extra});
+ const put=(p,id,components)=>{const r=p.rows.find(x=>x.taskId===id);r.mode='components';r.components=components;return p};
+ let p=plan();put(p,'BOL-01',[component('v',{method:'volume',volume:100,volumeUnit:'husstander/år',minutesPerUnit:30,directHours:null}),component('s',{purpose:'support',directHours:5})]);
+ put(p,'HEL-04',[component('c',{method:'coverage',coverageHours:8760,simultaneousStaff:2,directHours:null,attributionPct:25,workLocation:'outside'}),component('r',{purpose:'reserve',directHours:100})]);
+ put(p,'SAM-03',[component('care',{directHours:200})]);put(p,'SAM-04',[component('learning',{directHours:300})]);
+ const r=calc(m,p);
+ ok(r.status==='complete-task-demand-scenario','complete');ok(r.service.local.value===155,'service local');ok(r.service.external.value===4380,'external');ok(r.service.attributed.value===4535,'all service');ok(r.byType.careSeparateAssessment.local.value===200,'care separate');ok(r.byType.creditedLearning.local.value===300,'learning separate');ok(r.commitments.local.value===655,'total distinct');ok(r.reserveLocalHours.value===100,'reserve subset');ok(r.contributors===567&&r.theoreticalHours===368550,'budget');ok(r.marginHours===367895,'margin');ok(r.requiredWeeklyHours===655/(567*52),'weekly');ok(r.groups.length===9,'groups');ok(r.actualWorkMinutes===null&&r.verifiedMinimumHours===null,'not actual');
+ p=plan();p.rows[0].mode='unknown';let a=calc(m,p);ok(a.status==='partial-task-demand-scenario'&&a.commitments.local.value===null,'unknown');ok(a.commitments.local.knownSubtotal===0,'known subtotal');
+ p=plan();put(p,'BOL-01',[component('a',{directHours:null}),component('b',{directHours:10})]);a=calc(m,p);ok(a.commitments.local.knownSubtotal===10&&a.commitments.local.value===null,'partial components');
+ p=plan();put(p,'BOL-01',[component('x',{workLocation:'unknown'})]);ok(calc(m,p).status==='partial-task-demand-scenario','unknown origin');
+ p=plan();put(p,'BOL-01',[component('a',{directHours:500000})]);ok(calc(m,p).status==='task-budget-gap-scenario','budget gap');
+ p=plan();put(p,'BOL-01',[component('dup')]);put(p,'BOL-02',[component('dup')]);ok(calc(m,p).status==='incomplete','duplicate');
+ p=plan();put(p,'BOL-01',[component('a',{method:'volume',volume:10,volumeUnit:'wrong',minutesPerUnit:30,directHours:null})]);ok(calc(m,p).status==='incomplete','unit');
+ p=plan();put(p,'BOL-01',[component('a',{volume:10})]);ok(calc(m,p).status==='incomplete','double method');
+ p=plan();put(p,'BOL-01',[component('a',{attributionPct:101})]);ok(calc(m,p).status==='incomplete','share');
+ p=plan();p.rows[0].zeroReason='';ok(calc(m,p).status==='incomplete','zero reason');
+ p=plan();p.disjointTime=false;ok(calc(m,p).status==='incomplete','confirm');
+ p=plan();p.rows.pop();ok(calc(m,p).status==='incomplete','all tasks');
+ p=plan();p.participantsPct=0;ok(calc(m,p).requiredWeeklyHours===null,'zero contributors');
+ p=plan();put(p,'BOL-01',[component('a',{method:'coverage',coverageHours:10,simultaneousStaff:1.5,directHours:null})]);ok(calc(m,p).status==='incomplete','staff');
+ p=plan();put(p,'BOL-01',[component('a',{workLocation:'outside',directHours:0})]);ok(calc(m,p).commitments.local.value===0,'zero');
+ p=plan();put(p,'BOL-01',[component('a',{attributionPct:null})]);ok(calc(m,p).status==='partial-task-demand-scenario','unknown share');
+ return n;
+}
+console.log('R32: '+regression(calculateTaskDemand,m)+' kontroller bestått');

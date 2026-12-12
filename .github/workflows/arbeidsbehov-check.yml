@@ -1,0 +1,21 @@
+name: Arbeidsbehov R32
+on:
+  pull_request:
+    paths:
+      - 'paradis-task-demand*.mjs'
+      - 'tests/paradis-task-demand.test.mjs'
+      - 'docs/REGJERING-OPPGAVEREGISTER-1000.json'
+      - '.github/workflows/arbeidsbehov-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-task-demand*.mjs'
+      - 'tests/paradis-task-demand.test.mjs'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-task-demand.test.mjs

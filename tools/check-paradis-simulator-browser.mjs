@@ -614,6 +614,10 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await page.locator('#empirical-result > details').count(),4);
    await page.waitForFunction(()=>document.querySelector('#work-measurement-status').textContent.startsWith('Kildereferanser avstemt'));
    assert.equal(await page.locator('[data-measurement-task]').count(),49);
+   await page.waitForFunction(()=>document.querySelector('#demand-status').textContent.startsWith('49 oppgaver klare'));
+   assert.equal(await page.locator('[data-demand-task]').count(),49);
+   await page.locator('#demand-calculate').click();
+   assert.equal(await page.locator('#demand-result dl').count(),0);
    await page.locator('#candidate-compare').click();
    assert.ok((await page.locator('#candidate-result').textContent()).includes('2–50'));
    await page.locator('#society-resource-calculate').click();
