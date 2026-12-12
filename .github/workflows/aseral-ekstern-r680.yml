@@ -1,0 +1,21 @@
+name: Åseral ekstern avstemming R68
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-external-reconciliation.mjs'
+      - 'tests/paradis-aseral-external-reconciliation.test.mjs'
+      - 'paradis-aseral-*.mjs'
+      - 'docs/REGJERING-*.json'
+      - '.github/workflows/aseral-ekstern-r680.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reconciliation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/paradis-aseral-external-reconciliation.test.mjs
