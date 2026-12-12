@@ -1,0 +1,3 @@
+# R71 – måleplan for overlapp
+
+12 risikogrupper, 11 unike holdte komponenter. Måleplanen er ikke utført måling. Hver gruppe får konkret evidenskrav og avgrensningskriterium. Samme atomære persontidsblokk skal registreres én gang med alle tilhørende komponentkrav; separate personer eller tidsintervaller er separate blokker. Bruk anonymiserte aggregater uten persondata. I et innsendt eller syntetisk avgrenset utvalg beregnes unike minutter, kravminutter og differanse. Risikogruppenes delsummer kan overlappe og summeres aldri. Bekreftelser er brukeroppgitte, ikke uavhengig verifikasjon. Ingen ekstrapolering til år, ingen besparelse eller automatisk lukking. Alle 12 risikoer forblir åpne. 20 isolerte kontroller og integrert R65-prøve i CI. Ingen nye empiriske observasjoner.
