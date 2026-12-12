@@ -1,0 +1,21 @@
+name: Arbeidsramme R33–R35
+on:
+  pull_request:
+    paths:
+      - 'paradis-work-feasibility*.mjs'
+      - 'paradis-task-demand*.mjs'
+      - 'tests/paradis-work-feasibility.test.mjs'
+      - '.github/workflows/arbeidsramme-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-work-feasibility*.mjs'
+      - 'tests/paradis-work-feasibility.test.mjs'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-task-demand.test.mjs && node tests/paradis-work-feasibility.test.mjs
