@@ -1,0 +1,23 @@
+name: Åseral arbeidsprøve R51–R55
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-work-trial*.mjs'
+      - 'tests/paradis-aseral-work-trial.test.mjs'
+      - 'paradis-work-range.mjs'
+      - 'paradis-task-demand.mjs'
+      - 'docs/REGJERING-*.json'
+      - '.github/workflows/aseral-arbeidsprove-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-aseral-work-trial*.mjs'
+      - 'tests/paradis-aseral-work-trial.test.mjs'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-work-trial.test.mjs
