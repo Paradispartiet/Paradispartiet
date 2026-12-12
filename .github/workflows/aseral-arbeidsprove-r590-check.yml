@@ -1,0 +1,21 @@
+name: Åseral arbeidsprøve R59
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-technical-trial*.mjs'
+      - 'tests/paradis-aseral-technical-trial.test.mjs'
+      - 'docs/REGJERING-ASERAL-TEKNISK-KONTEKST-R590.json'
+      - '.github/workflows/aseral-arbeidsprove-r590-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-aseral-technical-trial*.mjs'
+      - 'tests/paradis-aseral-technical-trial.test.mjs'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-supply-trial.test.mjs && node tests/paradis-aseral-technical-trial.test.mjs

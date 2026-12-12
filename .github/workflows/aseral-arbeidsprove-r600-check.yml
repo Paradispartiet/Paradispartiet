@@ -1,0 +1,21 @@
+name: Åseral arbeidsprøve R60
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-public-trial*.mjs'
+      - 'tests/paradis-aseral-public-trial.test.mjs'
+      - 'docs/REGJERING-ASERAL-FELLESTJENESTER-R600.json'
+      - '.github/workflows/aseral-arbeidsprove-r600-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'paradis-aseral-public-trial*.mjs'
+      - 'tests/paradis-aseral-public-trial.test.mjs'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-technical-trial.test.mjs && node tests/paradis-aseral-public-trial.test.mjs
