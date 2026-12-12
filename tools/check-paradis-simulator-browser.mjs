@@ -612,6 +612,8 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.ok((await page.locator('#aseral-trial-result').textContent()).includes('345 unike SSB-celler'));
    await page.waitForFunction(()=>document.querySelector('#empirical-status').textContent.startsWith('Empirisk grunnlag avstemt'));
    assert.equal(await page.locator('#empirical-result > details').count(),4);
+   await page.waitForFunction(()=>document.querySelector('#work-measurement-status').textContent.startsWith('Kildereferanser avstemt'));
+   assert.equal(await page.locator('[data-measurement-task]').count(),49);
    await page.locator('#candidate-compare').click();
    assert.ok((await page.locator('#candidate-result').textContent()).includes('2–50'));
    await page.locator('#society-resource-calculate').click();

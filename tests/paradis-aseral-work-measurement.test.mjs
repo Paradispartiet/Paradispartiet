@@ -1,0 +1,11 @@
+import {readFileSync} from 'node:fs';
+import * as a from '../paradis-aseral-work-measurement.mjs';
+const read=p=>JSON.parse(readFileSync(new URL('../docs/'+p,import.meta.url),'utf8'));
+function regression(a,d,m){
+ let n=0;const ok=(v,s)=>{if(!v)throw Error(s);n++},e=a.readMunicipalEvidence(d);
+ ok(e.contracted===161.3,'contracted');ok(e.adjusted===145.3,'adjusted');ok(e.groups.length===7,'disjoint groups');ok(e.employment[0].total===515,'residence');ok(e.employment[1].total===579,'workplace');ok(e.employment[1].bandDifference===1,'reported discrepancy');ok(e.power['0']===27.8&&e.power['4.1']===7&&e.power['4.2']===12,'power');ok(e.waterStorageM3===830,'water');ok(e.sewerLengthM===106089,'sewer');ok(e.pumps===21,'pumps');ok(e.land.length===7,'land');ok(e.actualWorkMinutes===null,'not measured');
+ ok(Math.abs(a.fteScenario(e,1700,'adjusted').hours-247010)<1e-6,'scenario');ok(a.fteScenario(e,0,'contracted').hours===0,'explicit zero');ok(a.fteScenario(e,1700,'adjusted').actualWorkMinutes===null,'not actual');
+ const plan=()=>({year:2025,region:'4224',boundary:'Test',disjointTime:true,allTasksReviewed:true,rows:m.tasks.map(t=>({taskId:t.id,measurement:null}))});
+ let p=plan(),r=a.reconcileTaskHours(m,p);ok(r.totalHours===null&&r.recordedTasks===0,'unknown');p.rows[0].measurement={componentId:'one',source:'Test',basis:'verified-aggregate-observation',hours:0};r=a.reconcileTaskHours(m,p);ok(r.recordedTasks===1&&r.knownHours===0&&r.totalHours===null,'zero distinct');p.rows[1].measurement={...p.rows[0].measurement};let failed=false;try{a.reconcileTaskHours(m,p)}catch{failed=true}ok(failed,'duplicate');p=plan();for(const [i,t] of p.rows.entries())t.measurement={componentId:'c'+i,source:'Synthetic test',basis:'verified-aggregate-observation',hours:10};r=a.reconcileTaskHours(m,p);ok(r.totalHours===490&&r.missingTasks===0,'complete');ok(r.verifiedMinimumHours===null&&r.overallFeasibility===null,'not feasibility');p=plan();p.rows.pop();failed=false;try{a.reconcileTaskHours(m,p)}catch{failed=true}ok(failed,'missing row');return n;
+}
+console.log('R31: '+regression(a,read('REGJERING-ASERAL-KILDEUTTREKK-R310.json'),read('REGJERING-OPPGAVEREGISTER-1000.json'))+' kontroller bestått');
