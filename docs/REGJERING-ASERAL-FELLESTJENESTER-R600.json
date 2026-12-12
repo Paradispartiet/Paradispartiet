@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "status": "published-context-not-observed-task-hours",
+  "year": 2025,
+  "checked": "2026-12-12",
+  "somatic": {
+    "contactsPer1000": 1674,
+    "region": "NO",
+    "source": "https://www.helsedirektoratet.no/statistikk/samdata-spesialisthelsetjenesten/poliklinisk-aktivitet-inkl-avtalespesialister-somatikk-bostedsomrader",
+    "scope": "Offentlig finansierte somatiske polikliniske kontakter, inklusive avtalespesialister. Ikke unike pasienter, faktisk Åseral-bruk eller liggedøgn."
+  },
+  "housing": {
+    "completed": 7,
+    "source": "https://regiondata.eu/indikator/dwellings?niva=kommune",
+    "primary": "https://www.ssb.no/statbank/table/05940/",
+    "scope": "Sekundær visning av SSB-tabell 05940; Åseral 2025, fullførte boliger, ikke direkte API-verifisert. Antall sier ikke bruksareal eller arbeidstid."
+  },
+  "council": {
+    "members": 17,
+    "term": "2023–2027",
+    "source": "https://www.aseral.kommune.no/tenester/politikk-innsyn-og-planar/politikk/rad-og-utval/kommunestyret/",
+    "scope": "Antall ordinære representanter i kommunens publiserte liste (6+4+3+4), ikke dokumentert oppmøte eller møtefrekvens."
+  },
+  "actualWorkMinutes": null
+}
