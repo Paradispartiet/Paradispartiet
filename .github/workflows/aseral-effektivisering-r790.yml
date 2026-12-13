@@ -1,0 +1,19 @@
+name: Åseral effektivisering R79
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-efficiency.mjs'
+      - 'tests/paradis-aseral-efficiency.test.mjs'
+      - 'docs/REGJERING-ASERAL-EFFEKTIVISERING-R790.json'
+      - 'docs/REGJERING-FORENKLINGSREGISTER-R096.json'
+      - 'docs/REGJERING-OMSTILLINGSSAMORDNING-R074.json'
+      - '.github/workflows/aseral-effektivisering-r790.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-efficiency.test.mjs
