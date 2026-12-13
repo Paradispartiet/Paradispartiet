@@ -1,0 +1,27 @@
+name: Åseral samlet oppgaveregnskap R75
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-*.mjs'
+      - 'tests/paradis-aseral-*.test.mjs'
+      - 'docs/REGJERING-*.json'
+      - '.github/workflows/aseral-samlet-arbeidsregnskap-r750.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ledger:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node tests/paradis-aseral-integrated-assessment.test.mjs
+          node tests/paradis-aseral-overlap.test.mjs
+          node tests/paradis-aseral-work-reference.test.mjs
+          python3 tests/paradis_ssb_workforce_r720_test.py
+          node tests/paradis-aseral-competence-allocation.test.mjs
+          node tests/paradis-aseral-supply-balance.test.mjs
+          node tests/paradis-aseral-work-ledger.test.mjs

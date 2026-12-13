@@ -1,0 +1,21 @@
+name: Åseral fysisk forsyningsbalanse R74
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-supply-balance.mjs'
+      - 'paradis-aseral-physical-reconciliation.mjs'
+      - 'tests/paradis-aseral-supply-balance.test.mjs'
+      - 'docs/REGJERING-ASERAL-*.json'
+      - '.github/workflows/aseral-forsyningsbalanse-r740.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  balance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/paradis-aseral-supply-balance.test.mjs

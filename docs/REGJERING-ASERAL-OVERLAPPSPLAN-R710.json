@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "status": "measurement-plan-no-observations",
+  "region": "4224",
+  "referenceYear": 2025,
+  "risks": [
+    {
+      "id": "care-indirect",
+      "components": [
+        "home-care",
+        "practical-assistance",
+        "care-review"
+      ],
+      "hold": [
+        "care-review"
+      ],
+      "evidenceType": "Aktivitetslogg og vaktregnskap",
+      "criterion": "Skille direkte brukertid, indirekte planarbeid og særskilt faglig gjennomgang.",
+      "observedMinutes": null,
+      "reviewStatus": "unmeasured"
+    },
+    {
+      "id": "care-kitchen",
+      "components": [
+        "meal-preparation",
+        "home-care",
+        "practical-assistance"
+      ],
+      "hold": [
+        "meal-preparation"
+      ],
+      "evidenceType": "Kjøkken-, levering- og pleielogg",
+      "criterion": "Samme persontidsblokk registreres én gang; separate ansatte er separate blokker.",
+      "observedMinutes": null,
+      "reviewStatus": "unmeasured"
+    },
+    {
+      "id": "care-duty",
+      "components": [
+        "institution-active",
+        "rehab-active",
+        "acute-active"
+      ],
+      "hold": [],
+      "evidenceType": "Samordnet vakt- og aktivitetsregnskap",
+      "criterion": "Skill dekket vakt fra aktiv oppgave, samtidighet og arbeid utenfor vakten.",
+      "observedMinutes": null,
+      "reviewStatus": "unmeasured"
+    },
+    {
+      "id": "water-pump",
+      "components": [
+        "water-plant-check",
+        "sewer-plant-check",
+        "pump-maintenance"
+      ],
+      "hold": [
+        "pump-maintenance"
+      ],
+      "evidenceType": "Anonymisert vedlikeholds- og rundelogg",
+      "criterion": "Skill anleggsrunde, separat pumpeoppdrag og feilretting.",
+      "observedMinutes": null,
+      "reviewStatus": "unmeasured"
+    },
+    {
+      "id": "learning-room-support",
+      "components": [
+        "library-open",
+        "digital-support",
+        "adult-course",
+        "common-room"
+      ],
+      "hold": [
+        "digital-support",
+        "adult-course",
+        "common-room"
+      ],
+      "evidenceType": "Åpningstids-, instruktør- og aktivitetslogg",
+      "criterion": "Skill oppgaver under samme bemannede vakt fra ekstra personinnsats.",
+      "observedMinutes": null,
+      "reviewStatus": "unmeasured"
+    },
+    {
+      "id": "retail-shift",
+      "components": [
+        "produce-receipt",
+        "produce-customer",
+        "food-waste-review"
+      ],
+      "hold": [
+        "food-waste-review"
+      ],
+      "evidenceType": "Mottaks-, utleverings- og sorteringslogg",
+      "criterion": "Skill aktiviteter innen samme bemanning fra separate arbeidstimer.",
+      "observedMinutes": null,
+      "reviewStatus": "unmeasured"
+    },
+    {
+      "id": "software-service",
+      "components": [
+        "shared-software",
+        "shared-cloud",
+        "digital-support"
+      ],
+      "hold": [],
+      "evidenceType": "Aggregert leverandørregnskap",
+      "criterion": "Avstem utvikling, produksjonsdrift og brukerstøtte på tvers av faktura og arbeidspakke.",
+      "observedMinutes": null,
+      "reviewStatus": "unmeasured"
+    },
+    {
+      "id": "care-credit",
+      "components": [
+        "private-care-credit",
+        "home-care",
+        "practical-assistance"
+      ],
+      "hold": [
+        "private-care-credit"
+      ],
+      "evidenceType": "Aggregert omsorgs- og godskrivingsregnskap",
+      "criterion": "Skill privat omsorg, kommunal tjeneste og godskrevet tid; ikke registrer personopplysninger.",
+      "observedMinutes": null,
+      "reviewStatus": "unmeasured"
+    },
+    {
+      "id": "learning-credit",
+      "components": [
+        "credited-learning",
+        "adult-course",
+        "teacher",
+        "upper-school"
+      ],
+      "hold": [
+        "credited-learning"
+      ],
+      "evidenceType": "Aggregert opplærings- og godskrivingsregnskap",
+      "criterion": "Skill instruktør og deltaker, og avstem godskrevet tid mot andre bidrag.",
+      "observedMinutes": null,
+      "reviewStatus": "unmeasured"
+    },
+    {
+      "id": "coordination",
+      "components": [
+        "participant-coordination",
+        "social-cases",
+        "monthly-accounts",
+        "care-review"
+      ],
+      "hold": [
+        "participant-coordination"
+      ],
+      "evidenceType": "Aggregert saks- og regnskapsarbeid",
+      "criterion": "Avstem oppgaveoppfølging, faglig planlegging, sosial veiledning og regnskap.",
+      "observedMinutes": null,
+      "reviewStatus": "unmeasured"
+    },
+    {
+      "id": "product-cycle",
+      "components": [
+        "washer-manufacturing",
+        "washer-repair"
+      ],
+      "hold": [],
+      "evidenceType": "Aggregert hendelses- og kohortregnskap",
+      "criterion": "Skill reparasjon og erstatningsproduksjon; samme hendelse skal ikke gi dobbeltført arbeid.",
+      "observedMinutes": null,
+      "reviewStatus": "unmeasured"
+    },
+    {
+      "id": "shared-transport",
+      "components": [
+        "bus-allocation",
+        "accessible-transport",
+        "produce-freight"
+      ],
+      "hold": [
+        "accessible-transport"
+      ],
+      "evidenceType": "Aggregert rute- og oppdragsregnskap",
+      "criterion": "Avstem faktisk personinnsats, delte ruter, tomkjøring og utførelsessted.",
+      "observedMinutes": null,
+      "reviewStatus": "unmeasured"
+    }
+  ],
+  "sample": null,
+  "actualAnnualOverlapMinutes": null
+}
