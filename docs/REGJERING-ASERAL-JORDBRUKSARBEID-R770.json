@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "status": "source-plan-and-published-context-not-local-measurement",
+  "region": "4224",
+  "referenceYear": 2025,
+  "sources": [
+    {
+      "table": "13199",
+      "year": 1999,
+      "region": "4224",
+      "purpose": "Historisk kommunal arbeidsinnsats"
+    },
+    {
+      "table": "13199",
+      "year": 2010,
+      "region": "4224",
+      "purpose": "Historisk kommunal arbeidsinnsats"
+    },
+    {
+      "table": "10271",
+      "year": 2023,
+      "region": "all-published-regions",
+      "purpose": "Fylkesvis arbeidsinnsats og arbeidskrafttype"
+    },
+    {
+      "table": "10272",
+      "year": 2023,
+      "region": "national-table",
+      "purpose": "Arbeidsinnsats etter driftsform"
+    }
+  ],
+  "national2023": {
+    "source": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/statistikk/landbruksundersokinga/artikler/mange-jordbruksbedrifter-driv-med-tilleggsnaeringar",
+    "published": "2024-10-16",
+    "hours": 81200000,
+    "meanHoursPerFarm": 2167,
+    "additionalIndustryHours": 6900000,
+    "uncertaintyHours": 2000000,
+    "precision": "published rounded estimates; sample survey; additional industries separate"
+  },
+  "actualWorkMinutes": null
+}
