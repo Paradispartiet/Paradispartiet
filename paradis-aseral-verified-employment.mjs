@@ -1,0 +1,20 @@
+export function verifiedEmployment(r,municipal){
+ const req=(v,m)=>{if(!v)throw Error(m)},sum=x=>x.reduce((a,b)=>a+b,0);
+ req(r.status==='independent-archive-verified-employment-reference'&&r.region==='4224'&&r.year===2025&&r.actualWorkMinutes===null&&r.source.independentlyDownloaded===true&&r.source.rawComparedCells===572&&r.source.verifiedFiles===16,'Archive boundary');
+ req(r.rows.length===564&&r.missing.length===8&&new Set([...r.rows,...r.missing].map(x=>x.table+':'+x.index)).size===572,'Cells');
+ req(r.rows.every(x=>x.codes.Region==='4224'&&x.codes.Tid==='2025'&&x.unit.base==='personer'&&Number.isSafeInteger(x.value)&&x.value>=0),'Numeric cell');
+ req(r.missing.every(x=>x.table==='11617'&&x.value===null&&x.status===':'&&x.codes.Region==='4224'&&x.codes.Tid==='2025'&&x.codes.NACE2007===(x.index<25?'84':'85')&&x.codes.Alder===(x.index%8<4?'15-74':'20-66')&&x.codes.ContentsCode===(x.index%4===1?'InnpendlKommunen':'ArbeidstedKommunen'))&&r.missing.map(x=>x.index).sort((a,b)=>a-b).join(',')==='17,19,21,23,25,27,29,31','Missing status');
+ const canonical=JSON.stringify([...r.rows].sort((a,b)=>a.table.localeCompare(b.table)||a.index-b.index).map(x=>[x.table,x.index,Object.entries(x.codes).sort(([a],[b])=>a<b?-1:a>b?1:0),x.unit.base,x.unit.decimals,x.value,x.status]));let h=2166136261;for(let i=0;i<canonical.length;i++)h=Math.imul(h^canonical.charCodeAt(i),16777619)>>>0;req(h===786227417&&canonical.length===92169,'Archive fingerprint');
+ for(const [table,t] of Object.entries(r.tables))req(r.rows.filter(x=>x.table===table).length===t.numeric&&[...r.rows,...r.missing].filter(x=>x.table===table).length===t.cells,'Table coverage');
+ const sel=(table,c)=>r.rows.filter(x=>x.table===table&&Object.entries(c).every(([k,v])=>x.codes[k]===v));
+ const get=(table,c)=>{const a=sel(table,c);req(a.length===1,'Cell identity');return a[0].value;};
+ const commuter=age=>{const v=Object.fromEntries(['Bosatt','Innpendlere','Utpendlere','Arbeidssted'].map(code=>[code,sum(['1','2'].map(Kjonn=>get('11616',{Kjonn,Alder:age,ContentsCode:code})))]));req(v.Bosatt+v.Innpendlere-v.Utpendlere===v.Arbeidssted,'Commuting identity');return v;};
+ const all=commuter('15-74'),workingAge=commuter('20-66');req(all.Bosatt===515&&all.Innpendlere===255&&all.Utpendlere===191&&all.Arbeidssted===579,'R67 totals');
+ const education=['SysselsatteBosted','SysselsatteArbSted'].map(code=>{const levels=['1','2','3','4','5'].map(id=>({id,count:sum(sel('11615',{Alder:'15-74',ContentsCode:code,UtdNivaa:id}).map(x=>x.value))}));return {code,levels,total:sum(levels.map(x=>x.count))};});
+ const sector=['SysselEtterBoste','SysselEtterArbste'].map(code=>{const total=get('13472',{NACE2007:'00-99',Sektor:'ALLE',ContentsCode:code}),groups=['6100','6500.6','6500.7','A+B+D+E.5-7','A+B+D+E.0-1+9'].map(id=>({id,count:get('13472',{NACE2007:'00-99',Sektor:id,ContentsCode:code})}));return {code,total,groups,difference:sum(groups.map(x=>x.count))-total};});
+ req(municipal.status==='validated-import-log-numeric-snapshot'&&municipal.year===2025&&municipal.actualWorkMinutes===null,'Municipal source');
+ const fte=(id,code)=>{const a=municipal.rows.filter(x=>x.table==='11918'&&x.codes.KOKkostraomfang0000==='A'&&x.codes.KOKfunksjon0000===id&&x.codes.ContentsCode===code);req(a.length===1&&a[0].unit.base==='antall'&&Number.isFinite(a[0].value),'FTE cell');return a[0].value;};
+ const functions=['FGK1','FGK19','FGK2','FGK20','FGK7','FGK8','FG3'].map(id=>({id,contracted:fte(id,'KOSarsverkA0000'),excludingLongAbsence:fte(id,'KOSarsverkAKOR0000')}));
+ const totalFte={contracted:fte('FG2','KOSarsverkA0000'),excludingLongAbsence:fte('FG2','KOSarsverkAKOR0000')};for(const k of Object.keys(totalFte))req(Math.abs(sum(functions.map(x=>x[k]))-totalFte[k])<1e-6,'FTE sum');
+ return {status:'verified-employment-reference-not-actual-hours',commutingApiVerified:true,all,workingAge,education,sector,municipal:{totalFte,functions,actualPerformedHours:null},actualWorkMinutes:null,qualifiedAvailableHours:null,overallFeasibility:null};
+}
