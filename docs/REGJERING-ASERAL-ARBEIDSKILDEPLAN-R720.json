@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "status": "source-import-plan-not-observation",
+  "region": "4224",
+  "year": "2025",
+  "targets": [
+    {
+      "table": "11616",
+      "purpose": "Pendling, kjønn og alder; kontroll av 515/579 og 191/255"
+    },
+    {
+      "table": "11617",
+      "purpose": "Pendling fordelt etter næring og alder"
+    },
+    {
+      "table": "11615",
+      "purpose": "Fagfelt og utdanningsnivå blant sysselsatte"
+    },
+    {
+      "table": "13472",
+      "purpose": "Næring og sektor; avstem tidligere sektortotal"
+    }
+  ],
+  "reuse": {
+    "table": "12540",
+    "register": "REGJERING-ASERAL-KILDEUTTREKK-R310.json",
+    "numericCells": 450
+  },
+  "actualWorkMinutes": null,
+  "availableHours": null
+}

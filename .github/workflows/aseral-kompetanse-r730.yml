@@ -1,0 +1,21 @@
+name: Åseral kompetansefordeling R73
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-competence-allocation.mjs'
+      - 'tests/paradis-aseral-competence-allocation.test.mjs'
+      - 'docs/REGJERING-OPPGAVEREGISTER-1000.json'
+      - 'docs/REGJERING-ASERAL-TJENESTEREFERANSER-R092.json'
+      - '.github/workflows/aseral-kompetanse-r730.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  allocation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/paradis-aseral-competence-allocation.test.mjs

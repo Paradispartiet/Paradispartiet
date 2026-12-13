@@ -686,6 +686,10 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    await page.waitForFunction(()=>document.querySelector('#integrated-assessment-status').textContent.startsWith('50 delkomponenter')||document.querySelector('#integrated-assessment-status').textContent.startsWith('Kildekontroll feilet'));
    assert.ok((await page.locator('#integrated-assessment-status').textContent()).startsWith('50 delkomponenter'));
    assert.equal(await page.locator('#integrated-assessment-result > details').count(),5);
+   await page.waitForFunction(()=>document.querySelector('#work-ledger-status').textContent.startsWith('49 oppgaver')||document.querySelector('#work-ledger-status').textContent.startsWith('Kildekontroll feilet'));
+   assert.ok((await page.locator('#work-ledger-status').textContent()).startsWith('49 oppgaver'));
+   assert.equal(await page.locator('#work-ledger-result > details').count(),5);
+   assert.equal(await page.locator('#work-ledger-result > details').nth(3).locator('details').count(),49);
    await page.locator('#range-work-calculate').click();
    assert.ok((await page.locator('#range-work-result').textContent()).includes('Bekreft'));
    await page.locator('#candidate-compare').click();
