@@ -1,0 +1,33 @@
+name: Åseral jordbruksarbeid R77
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-farm-work.mjs'
+      - 'tests/paradis-aseral-farm-work.test.mjs'
+      - 'tools/paradis_ssb_farm_work_r770.py'
+      - 'tests/paradis_ssb_farm_work_r770_test.py'
+      - 'docs/REGJERING-ASERAL-JORDBRUKSARBEID-R770.json'
+      - '.github/workflows/aseral-jordbruksarbeid-r770.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-farm-work.test.mjs
+      - run: python3 tests/paradis_ssb_farm_work_r770_test.py
+  source-import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-aseral-jordbruksarbeid-r770'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/paradis_ssb_farm_work_r770.py --output aseral-r770
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aseral-r770
+          path: aseral-r770/
+          retention-days: 30
