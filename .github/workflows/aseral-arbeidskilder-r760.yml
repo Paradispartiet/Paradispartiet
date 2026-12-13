@@ -1,0 +1,17 @@
+name: Åseral verifiserte arbeidskilder R76
+on:
+  pull_request:
+    paths:
+      - 'docs/REGJERING-ASERAL-ARBEIDSKILDER-R760.json'
+      - 'paradis-aseral-verified-employment.mjs'
+      - 'tests/paradis-aseral-verified-employment.test.mjs'
+      - '.github/workflows/aseral-arbeidskilder-r760.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-verified-employment.test.mjs
