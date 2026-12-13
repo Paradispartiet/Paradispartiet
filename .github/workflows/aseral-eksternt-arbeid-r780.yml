@@ -1,0 +1,17 @@
+name: Åseral eksternt arbeid R78
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-external-work.mjs'
+      - 'tests/paradis-aseral-external-work.test.mjs'
+      - 'docs/REGJERING-*.json'
+      - '.github/workflows/aseral-eksternt-arbeid-r780.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  allocation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-external-work.test.mjs

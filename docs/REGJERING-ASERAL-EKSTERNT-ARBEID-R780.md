@@ -1,0 +1,7 @@
+# R78 – regionalt og importert arbeid
+
+R103, R108 og R76 gjenbrukes. Agder 2025: 681000 vogntimer, 579576 polikliniske kontakter, 181812 oppholdsdøgn, 2431,9 avtalte årsverk i videregående opplæring (2247,3 ekskl. lange fravær). Dette er ikke Åserals andel eller utførte arbeidstimer. 255 innpendlere er ikke importert leverandørarbeid. Nasjonale handelsvekter kan ikke konverteres direkte til arbeidstid.
+
+Ny fordelingsmotor: dokumentert total persontid og sammenlignbar total leveranse i hver eksplisitt adskilt leverandørpool, allokering etter oppgaverelevant mengde; samlet tildeling kan ikke overstige leveransen. Direkte arbeid og fullkjedearbeid kan ikke blandes. Fullkjede krever særskilt erklært adskilt geografisk arbeidsavgrensning, ingen lokal tid og bare sluttetterspørsel. Fordelingsresultat er scenario, ikke verifisert fullstendig behov. Ingen automatisk sammenlegging med R75. Ingen faktisk ny lokal leverandørmåling.
+
+Kildeplan for videre empirisk arbeid: SSBs tilgangs-, anvendelses- og kryssløpstabeller https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet ; OECD Trade in Employment 2025 https://www.oecd.org/en/data/datasets/trade-in-employment.html (1995–2022, sysselsettingsindikatorer, ikke automatisk timer). Krever samsvar mellom sluttetterspørsel, næringsklassifikasjon, geografisk produksjonssted, år, prisgrunnlag og arbeidstidsmål. Ingen OECD-tall hentet eller anvendt. 20 isolerte kontroller. Nettleserintegrasjon gjenstår.
