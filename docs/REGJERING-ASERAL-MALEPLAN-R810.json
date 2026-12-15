@@ -9,8 +9,8 @@
       "periods": [
         "2025"
       ],
-      "geography": "municipal",
-      "purpose": "Tildelte uketimer etter tilgang på privat hjelp; ikke utførte timer",
+      "geography": "national-eak",
+      "purpose": "Tildelte uketimer etter tilgang på privat hjelp; ikke utførte timer; kun nasjonal EAK-kategori i API, ikke Åseral",
       "url": "https://www.ssb.no/statbank/table/12657/"
     },
     {
@@ -18,8 +18,8 @@
       "periods": [
         "2025"
       ],
-      "geography": "municipal",
-      "purpose": "Unike tjenestemottakere gjennom året; ikke summer med overlappende 11642",
+      "geography": "national-eak",
+      "purpose": "Unike tjenestemottakere gjennom året; ikke summer med overlappende 11642; kun nasjonal EAK-kategori i API, ikke Åseral",
       "url": "https://www.ssb.no/statbank/table/12652/"
     },
     {
@@ -27,8 +27,8 @@
       "periods": [
         "2025"
       ],
-      "geography": "municipal",
-      "purpose": "Iverksettingstid for vedtak; ikke arbeidstid",
+      "geography": "national-eak",
+      "purpose": "Iverksettingstid for vedtak; ikke arbeidstid; kun nasjonal EAK-kategori i API, ikke Åseral",
       "url": "https://www.ssb.no/statbank/table/12656/"
     },
     {
@@ -708,5 +708,15 @@
   ],
   "actualWorkMinutes": null,
   "verifiedTasks": 0,
-  "contactMade": false
+  "contactMade": false,
+  "revision": {
+    "reason": "Original R81 metadata exposes only EAK Landet in first three tables",
+    "originalArtifact": 16837671158,
+    "localCareSources": [
+      "11642",
+      "11643",
+      "11644"
+    ],
+    "localSubstitution": false
+  }
 }

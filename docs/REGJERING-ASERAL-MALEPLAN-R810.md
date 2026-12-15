@@ -70,3 +70,7 @@ For hver oppgave brukes målekrav fra R051. Alle 49 måleverdier står fortsatt 
 | VER-03 | Kontroll-, klage- og beredskapsfunksjoner | Beredskap og øvelser, faktisk avstemte arbeidstimer og regional andel |
 | VER-04 | Kontroll-, klage- og beredskapsfunksjoner | Evaluerings- og forskningstimer med leveranseandel |
 | VER-05 | Kontroll-, klage- og beredskapsfunksjoner | Dokumentert lokal andel av nasjonale fellesfunksjoner |
+
+## R82 – korrigert geografisk avgrensning
+
+Originalarkiv 16837671158: metadata for 12652, 12656, 12657 inneholder kun Region EAK (Landet). Ny import velger denne koden eksplisitt, aldri som kommunal erstatning. 12451 og 07855 beholdes i original avgrensning. Lokale omsorgsreferanser 11642/11643/11644 beholdes. 228 tidligere vellykkede celler er uavhengig avstemt mot rå JSON-stat; 8 manifestførte SHA256 stemmer. Se R82-register. Nye nasjonale omsorgsdata skal ikke fylles inn i Åserals oppgaveregnskap.

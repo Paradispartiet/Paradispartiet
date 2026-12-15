@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'docs/REGJERING-ASERAL-MALEPLAN-R810.json'
+      - 'docs/REGJERING-ASERAL-ARBEIDSREFERANSER-R820.json'
+      - 'tests/paradis-aseral-reference-r820.test.mjs'
       - 'tools/paradis_ssb_measurement_r810.py'
       - 'tests/paradis_ssb_measurement_r810_test.py'
       - 'tests/paradis-aseral-measurement-r810.test.mjs'
@@ -16,6 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: node tests/paradis-aseral-measurement-r810.test.mjs
+      - run: node tests/paradis-aseral-reference-r820.test.mjs
       - run: python3 tests/paradis_ssb_measurement_r810_test.py
   source-import:
     if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-aseral-maleinnhenting-r810'

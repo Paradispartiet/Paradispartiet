@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "status": "hypotheses-not-observed-savings",
+  "region": "4224",
+  "sourceRegister": "REGJERING-FORENKLINGSREGISTER-R096.json",
+  "rows": [
+    {
+      "id": "F09",
+      "name": "Felles planlagt byggdrift",
+      "packages": [
+        "S01"
+      ],
+      "tasks": [
+        "BOL-03",
+        "ENE-04"
+      ],
+      "measure": "Samme anlegg og standard, persontimer, feil, etterslep og beredskap",
+      "safeguard": "Ingen utsatt sikkerhetskritisk drift",
+      "status": "hypothesis",
+      "actualSavedMinutes": null
+    },
+    {
+      "id": "F10",
+      "name": "Lengre produktlevetid og reparasjon",
+      "packages": [
+        "S04"
+      ],
+      "tasks": [
+        "DIG-01",
+        "DIG-02"
+      ],
+      "measure": "Sammenlign kohorter med lik funksjon, nyproduksjon, reparasjon, transport og reservedeler",
+      "safeguard": "Sikkerhet og funksjon opprettholdes",
+      "status": "hypothesis",
+      "actualSavedMinutes": null
+    },
+    {
+      "id": "F11",
+      "name": "Samordnet varetransport og kjølekjede",
+      "packages": [
+        "S02"
+      ],
+      "tasks": [
+        "MAT-05",
+        "TRA-02"
+      ],
+      "measure": "Like leveranser, sjåfør- og lagerarbeid, svinn, retur og ventetid",
+      "safeguard": "Mattrygghet, leveringspresisjon og tilgjengelighet",
+      "status": "hypothesis",
+      "actualSavedMinutes": null
+    },
+    {
+      "id": "F12",
+      "name": "Bilfri by og tilgjengelig logistikk",
+      "packages": [
+        "S02"
+      ],
+      "tasks": [
+        "TRA-01",
+        "TRA-02",
+        "TRA-03",
+        "TRA-04"
+      ],
+      "measure": "Byspesifikk før/etter: bilrelatert arbeid, kollektiv, gange/sykkel, varelevering, vedlikehold, universell utforming og nødetater",
+      "safeguard": "Bilfri by er modellprinsipp; ikke overfør automatisk til spredtbygde Åseral. Nødvendig adkomst og beredskap ivaretas.",
+      "status": "hypothesis",
+      "actualSavedMinutes": null
+    },
+    {
+      "id": "F13",
+      "name": "Felles digitale grensesnitt og automatisering",
+      "packages": [
+        "S05"
+      ],
+      "tasks": [
+        "DIG-03",
+        "DIG-04",
+        "DIG-05",
+        "SAM-05"
+      ],
+      "measure": "Samme leveranse, kontrollarbeid, feilretting, datadrift, leverandørarbeid og opplæring",
+      "safeguard": "Ingen automatiserte rettighetsavgjørelser; betjent alternativ",
+      "status": "hypothesis",
+      "actualSavedMinutes": null
+    },
+    {
+      "id": "F14",
+      "name": "Felles lokaler uten dobbelt drift",
+      "packages": [
+        "S06"
+      ],
+      "tasks": [
+        "BOL-05",
+        "UTD-05",
+        "UTD-06"
+      ],
+      "measure": "Like åpningstider, kapasitet, tilgang, renhold, tilsyn og konflikt mellom brukere",
+      "safeguard": "Selvstendig tilgang og universell utforming",
+      "status": "hypothesis",
+      "actualSavedMinutes": null
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.digdir.no/finansiering/soknad-om-medfinansiering/1963",
+      "use": "Brutto og netto gevinster skal skilles, tiltak for uttak må beskrives."
+    },
+    {
+      "url": "https://www.digdir.no/rikets-digitale-tilstand/samlet-vurdering-av-maloppnaelse-i-rikets-digitale-tilstand-2024/5859",
+      "use": "Systematisk gevinstrealisering vurdert som mindre god måloppnåelse; ikke lokalt tidsestimat."
+    },
+    {
+      "url": "https://www.oslo.kommune.no/fag-og-utviklingsprosjekter/pilotprosjekt-for-varelevering/",
+      "use": "Varelevering i bilfritt byområde krever areal, adkomst og fungerende logistikk."
+    },
+    {
+      "url": "https://www.oslo.kommune.no/slik-bygger-vi-oslo/bylivsgata-torshov",
+      "use": "Kritisk adkomst for nødetater, varelevering og eiendom inngår i bylivsgatetest."
+    }
+  ],
+  "actualSavedMinutes": null
+}

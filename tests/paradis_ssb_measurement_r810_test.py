@@ -15,4 +15,9 @@ class Test(unittest.TestCase):
         with self.assertRaises(ValueError):query(self.m,["2024"],"municipal")
     def test_wrong_boundary(self):
         with self.assertRaises(ValueError):query(self.m,["2025"],"national")
+    def test_national_eak(self):
+        m={"variables":[{"code":"Region","values":["EAK"],"valueTexts":["Landet"]},*self.m["variables"][1:]]}
+        self.assertEqual(query(m,["2025"],"national-eak")["query"][0]["selection"]["values"],["EAK"])
+        with self.assertRaises(ValueError):query(m,["2025"],"municipal")
+        with self.assertRaises(ValueError):query(self.m,["2025"],"national-eak")
 if __name__=="__main__":unittest.main()
