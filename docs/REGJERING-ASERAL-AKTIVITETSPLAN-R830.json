@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "status": "classification-plan-not-observed-work",
+  "region": "4224",
+  "year": 2025,
+  "categories": [
+    {
+      "id": "direct",
+      "label": "Direkte leveranse",
+      "definition": "Utført tjeneste eller fysisk produksjon."
+    },
+    {
+      "id": "preparation",
+      "label": "Faglig for- og etterarbeid",
+      "definition": "Planlegging, dokumentasjon og kvalitetskontroll."
+    },
+    {
+      "id": "travel",
+      "label": "Reise og intern logistikk",
+      "definition": "Reise som støtter leveransen; ikke transporttjenesten selv."
+    },
+    {
+      "id": "administration",
+      "label": "Administrasjon og samordning",
+      "definition": "Ledelse, økonomi, personal og koordinering."
+    },
+    {
+      "id": "operations",
+      "label": "Drift og vedlikehold",
+      "definition": "Utstyr, renhold og systemdrift som støtter leveransen."
+    },
+    {
+      "id": "reserve",
+      "label": "Vakt og beredskap",
+      "definition": "Bundet reserve uten annen samtidig registrert aktivitet."
+    },
+    {
+      "id": "training",
+      "label": "Opplæring og veiledning",
+      "definition": "Utført kompetansearbeid, ikke godskrevet deltakelse."
+    },
+    {
+      "id": "other",
+      "label": "Øvrig eller uklassifisert",
+      "definition": "Ufordelt arbeid, ukjent er ikke null."
+    }
+  ],
+  "rules": [
+    "Hver persontidsperiode telles én gang; aktivitet er ikke KOSTRA-funksjon.",
+    "Direkte leveranse er relativ til oppgaven. Ingen automatisk vurdering av nødvendighet.",
+    "Eksterne leverandører og husholdninger separat. Ingen persondata.",
+    "Vakt med aktivt arbeid telles én gang. Samme periode og avgrensning."
+  ],
+  "actualWorkMinutes": null
+}
