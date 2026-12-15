@@ -1,0 +1,35 @@
+name: Åseral måleinnhenting R81
+on:
+  pull_request:
+    paths:
+      - 'docs/REGJERING-ASERAL-MALEPLAN-R810.json'
+      - 'docs/REGJERING-ASERAL-ARBEIDSREFERANSER-R820.json'
+      - 'tests/paradis-aseral-reference-r820.test.mjs'
+      - 'tools/paradis_ssb_measurement_r810.py'
+      - 'tests/paradis_ssb_measurement_r810_test.py'
+      - 'tests/paradis-aseral-measurement-r810.test.mjs'
+      - '.github/workflows/aseral-maleinnhenting-r810.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/paradis-aseral-measurement-r810.test.mjs
+      - run: node tests/paradis-aseral-reference-r820.test.mjs
+      - run: python3 tests/paradis_ssb_measurement_r810_test.py
+  source-import:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'feat/regjering-aseral-maleinnhenting-r810'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/paradis_ssb_measurement_r810.py --output aseral-r810
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aseral-r810
+          path: aseral-r810/
+          retention-days: 30
