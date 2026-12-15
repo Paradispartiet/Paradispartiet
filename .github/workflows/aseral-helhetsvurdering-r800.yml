@@ -1,0 +1,23 @@
+name: Åseral helhetsvurdering R80
+on:
+  pull_request:
+    paths:
+      - 'paradis-aseral-*.mjs'
+      - 'tests/paradis-aseral-*.test.mjs'
+      - 'docs/REGJERING-ASERAL-*.json'
+      - '.github/workflows/aseral-helhetsvurdering-r800.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  assessment:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          node tests/paradis-aseral-work-ledger.test.mjs
+          node tests/paradis-aseral-verified-employment.test.mjs
+          node tests/paradis-aseral-farm-work.test.mjs
+          node tests/paradis-aseral-external-work.test.mjs
+          node tests/paradis-aseral-efficiency.test.mjs
+          node tests/paradis-aseral-final-assessment.test.mjs

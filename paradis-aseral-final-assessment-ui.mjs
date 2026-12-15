@@ -1,0 +1,9 @@
+import {assessmentRegisters,buildFinalAssessment} from './paradis-aseral-final-assessment.mjs';
+const el=id=>document.getElementById(id),make=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e;},fmt=n=>n.toLocaleString('nb-NO',{maximumFractionDigits:1});
+(async()=>{try{const cache=new Map(),load=p=>{if(!cache.has(p))cache.set(p,fetch('docs/'+p).then(r=>{if(!r.ok)throw Error(p);return r.json();}));return cache.get(p);};const d=Object.fromEntries(await Promise.all(Object.entries(assessmentRegisters).map(async([set,reg])=>[set,Object.fromEntries(await Promise.all(Object.entries(reg).map(async([k,p])=>[k,await load(p)])))])));const r=buildFinalAssessment(d),out=el('final-assessment-result');
+const section=(title,lines)=>{const a=make('details','');a.append(make('summary',title));for(const line of lines)a.append(make('p',line));out.append(a);};
+section('Tre arbeidsrammer (567 antatte deltakere, 52 uker)',r.frames.map(f=>fmt(f.weekly)+' t/uke: '+fmt(f.assumedCapacity)+' t/år. Delvis lokalt scenario '+f.partialLocalHours.map(fmt).join(' / ')+' t ('+f.partialLocalPct.map(fmt).join(' / ')+' %). Ingen verifisert ledig kapasitet.'));
+section('Ni uavklarte vilkår',r.gates.map(g=>g.label+': '+g.reason));
+section('Kontrollerte referanser, ikke dagens arbeidsbehov',r.history.map(x=>x.year+' Åseral jordbruk: '+fmt(x.hours)+' timer').concat(['Agder 2023: '+fmt(r.regionalFarm2023)+' timer (utvalg).','Norge 2023: '+fmt(r.nationalFarm2023)+' timer (utvalg).','API-verifisert pendling: '+r.employment.incoming+' inn, '+r.employment.outgoing+' ut.','Kommunale avtalte årsverk: '+fmt(r.employment.municipalFte.contracted)+'; ekskl. lange fravær: '+fmt(r.employment.municipalFte.excludingLongAbsence)+'.','14 effektiviseringshypoteser; ingen målt gevinst.']));
+el('final-assessment-status').textContent='Minimumsuke ukjent · 9 uavklarte vilkår';
+}catch(e){el('final-assessment-status').textContent='Kildekontroll feilet: '+e.message;}})();
