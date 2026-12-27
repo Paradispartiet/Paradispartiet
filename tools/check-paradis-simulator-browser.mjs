@@ -692,7 +692,8 @@ for(const [engine,launcher,sizes] of [['chromium',chromium,[[390,844],[1440,900]
    assert.equal(await page.locator('#work-ledger-result > details').nth(3).locator('details').count(),49);
    await page.waitForFunction(()=>document.querySelector('#final-assessment-status').textContent.startsWith('Minimumsuke ukjent')||document.querySelector('#final-assessment-status').textContent.startsWith('Kildekontroll feilet'));
    assert.ok((await page.locator('#final-assessment-status').textContent()).startsWith('Minimumsuke ukjent'));
-   assert.equal(await page.locator('#final-assessment-result > details').count(),3);
+   assert.equal(await page.locator('#final-assessment-result > details').count(),4);
+   assert.match(await page.locator('#final-assessment-result > details').nth(3).textContent(),/392 aktivitetsfelt er ukjent/);
    await page.locator('#range-work-calculate').click();
    assert.ok((await page.locator('#range-work-result').textContent()).includes('Bekreft'));
    await page.locator('#candidate-compare').click();
