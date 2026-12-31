@@ -720,8 +720,8 @@ function initIllustratedSite() {
 };
   const usedOnPage = new Set();
   const HOME_PROJECT_BANNERS = {
-    "Oslo Old Boys": "Oslooldboys.html",
-    "Lesebiblioteket": "Lesebiblioteket.html"
+    "GlassHus": "GlassHus.html",
+    "Bilfri by": "BilfriBy.html"
   };
   const HOME_PROJECT_PAGES = new Set(Object.values(HOME_PROJECT_BANNERS));
   // Bare illustrasjoner med en tydelig forklaringsoppgave vises. De andre er arkivert.
